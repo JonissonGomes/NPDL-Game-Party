@@ -11,6 +11,8 @@ import {
 import { assignRandomTeams, buildBalancedDeck } from '../engine/deck';
 import { createGameState, transitionGame } from '../engine/machine';
 import { getRanking } from '../engine/scoring';
+import { ownsPack, PACKS, packCards, SEASONAL, seasonalCards } from '../monetization/catalog';
+import { readPreference } from '../monetization/preferences';
 import type {
   AvatarConfig,
   Card,
@@ -192,11 +194,17 @@ export const useGameStore = create<GameStore>((set, get) => ({
 
   startNewMatch: async () => {
     const s = get();
+    let owned: string[] = [];
+    try {
+      const saved: unknown = JSON.parse(await readPreference('owned_products') ?? '[]');
+      if (Array.isArray(saved)) owned = saved.filter((id): id is string => typeof id === 'string');
+    } catch { /* Free themes remain available. */ }
     const matchConfig: MatchConfig = {
       ...s.config,
       mode: s.mode,
       deckSize: s.mode === 'quick' ? 20 : s.config.deckSize,
-      selectedThemes: [...s.selectedThemes],
+      selectedThemes: s.selectedThemes.filter((id) =>
+        !PACKS.some((p) => p.id === id) || ownsPack(owned, id)),
     };
 
     let participants: Participant[];
@@ -236,10 +244,12 @@ export const useGameStore = create<GameStore>((set, get) => ({
       1,
       Math.ceil(matchConfig.deckSize / Math.max(1, matchConfig.selectedThemes.length)),
     );
-    const cardsByTheme = await drawUnusedCardsByThemes(
-      matchConfig.selectedThemes,
-      neededPerTheme,
-    );
+    const packIds = matchConfig.selectedThemes.filter((id) => PACKS.some((p) => p.id === id));
+    const seasonalIds = matchConfig.selectedThemes.filter((id) => SEASONAL.some((t) => t.id === id));
+    const regularThemes = matchConfig.selectedThemes.filter((id) => !packIds.includes(id) && !seasonalIds.includes(id));
+    const cardsByTheme = await drawUnusedCardsByThemes(regularThemes, neededPerTheme);
+    for (const id of packIds) cardsByTheme[id] = packCards(id);
+    for (const id of seasonalIds) cardsByTheme[id] = seasonalCards(id);
     const deck = buildBalancedDeck(
       cardsByTheme,
       matchConfig.deckSize,

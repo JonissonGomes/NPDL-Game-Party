@@ -1,8 +1,9 @@
 import { useFocusEffect } from '@react-navigation/native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
-import React, { useCallback, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import {
   Modal,
+  Pressable,
   ScrollView,
   StyleSheet,
   Text,
@@ -13,6 +14,9 @@ import { PartyBackground } from '../components/ui/PartyBackground';
 import { IllustratedCard } from '../components/ui/IllustratedCard';
 import { PartyButton } from '../components/ui/PartyButton';
 import { ScreenHeader } from '../components/ui/ScreenHeader';
+import { useCommerce } from '../monetization/CommerceProvider';
+import { readPreference, writePreference } from '../monetization/preferences';
+import { ownsPack, PACKS, SEASONAL } from '../monetization/catalog';
 import { OFFICIAL_THEMES, type ThemeInfo } from '../data/themes';
 import { createCustomTheme, getCustomThemes } from '../db/cardsRepo';
 import type { RootStackParamList } from '../navigation/types';
@@ -24,6 +28,19 @@ type Props = NativeStackScreenProps<RootStackParamList, 'ThemesSetup'>;
 const THEME_COLORS = ['#A7E7CD', '#FFC591', '#B7CBFF', '#F5B5D2', '#E1C6F5', '#FFD475'];
 
 export function ThemesSetupScreen({ navigation }: Props) {
+  const { owned } = useCommerce();
+  const [favorites, setFavorites] = useState<string[]>([]);
+  useEffect(() => {
+    void readPreference('favorite_themes').then((raw) => {
+      const parsed: unknown = JSON.parse(raw ?? '[]');
+      if (Array.isArray(parsed)) setFavorites(parsed.filter((v): v is string => typeof v === 'string'));
+    }).catch(() => {});
+  }, []);
+  const toggleFavorite = (id: string) => {
+    const next = favorites.includes(id) ? favorites.filter((f) => f !== id) : [...favorites, id];
+    setFavorites(next);
+    void writePreference('favorite_themes', JSON.stringify(next)).catch(() => {});
+  };
   const { selectedThemes, toggleTheme, customPartyCards } = useGameStore();
   const [customThemes, setCustomThemes] = useState<ThemeInfo[]>([]);
   const [showCreateModal, setShowCreateModal] = useState(false);
@@ -36,7 +53,8 @@ export function ThemesSetupScreen({ navigation }: Props) {
 
   useFocusEffect(loadCustom);
 
-  const allThemes: readonly ThemeInfo[] = [...OFFICIAL_THEMES, ...customThemes];
+  const allThemes: readonly ThemeInfo[] = [...OFFICIAL_THEMES, ...customThemes]
+    .sort((a, b) => Number(favorites.includes(b.id)) - Number(favorites.includes(a.id)));
 
   const handleSaveCustomTheme = async () => {
     const words = newThemeWords
@@ -64,16 +82,38 @@ export function ThemesSetupScreen({ navigation }: Props) {
           {allThemes.map((theme, index) => {
             const isSelected = selectedThemes.includes(theme.id);
             return (
-                <IllustratedCard
-                  key={theme.id}
-                  title={theme.name}
-                  color={THEME_COLORS[index % THEME_COLORS.length]}
-                  variant={index % 5}
-                  selected={isSelected}
-                  onPress={() => toggleTheme(theme.id)}
-                />
+                <View key={theme.id} style={styles.themeRow}>
+                  <View style={styles.flex1}>
+                    <IllustratedCard title={theme.name}
+                      color={THEME_COLORS[index % THEME_COLORS.length]}
+                      variant={index % 5} selected={isSelected}
+                      onPress={() => toggleTheme(theme.id)} />
+                  </View>
+                  <Pressable style={styles.favorite} accessibilityRole="button"
+                    accessibilityLabel={`Favoritar ${theme.name}`}
+                    accessibilityState={{ selected: favorites.includes(theme.id) }}
+                    onPress={() => toggleFavorite(theme.id)}>
+                    <Text style={styles.star}>{favorites.includes(theme.id) ? '★' : '☆'}</Text>
+                  </Pressable>
+                </View>
             );
           })}
+        <Text style={styles.hint}>Pacotes extras</Text>
+        {PACKS.map((pack, index) => (
+          <IllustratedCard key={pack.id} title={pack.name}
+            subtitle={ownsPack(owned, pack.id) ? pack.description : 'Disponível na loja'}
+            color={THEME_COLORS[(index + 3) % THEME_COLORS.length]} variant={index + 2}
+            selected={selectedThemes.includes(pack.id)}
+            onPress={() => ownsPack(owned, pack.id)
+              ? toggleTheme(pack.id) : navigation.navigate('Shop')} />
+        ))}
+        <Text style={styles.hint}>Temas sazonais gratuitos</Text>
+        {SEASONAL.map((theme, index) => (
+          <IllustratedCard key={theme.id} title={theme.name}
+            color={THEME_COLORS[index]} variant={index}
+            selected={selectedThemes.includes(theme.id)}
+            onPress={() => toggleTheme(theme.id)} />
+        ))}
 
         <View style={styles.extraRow}>
           <PartyButton
@@ -166,6 +206,9 @@ const styles = StyleSheet.create({
   flex1: {
     flex: 1,
   },
+  themeRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  favorite: { width: 44, height: 44, borderRadius: 22, backgroundColor: COLORS.white, alignItems: 'center', justifyContent: 'center' },
+  star: { fontSize: 24, color: COLORS.ink },
   footer: {
     padding: 16,
   },

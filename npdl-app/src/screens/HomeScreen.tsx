@@ -1,10 +1,11 @@
 import { useFocusEffect } from '@react-navigation/native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import React, { useCallback } from 'react';
-import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Alert, Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { IllustratedCard } from '../components/ui/IllustratedCard';
 import { PartyBackground } from '../components/ui/PartyBackground';
 import { PartyButton } from '../components/ui/PartyButton';
+import { HomeBanner } from '../monetization/HomeBanner';
 import type { RootStackParamList } from '../navigation/types';
 import { useGameStore } from '../store/useGameStore';
 import { COLORS, FONTS } from '../theme/tokens';
@@ -21,6 +22,26 @@ export function HomeScreen({ navigation }: Props) {
   };
   const handleResume = async () => {
     if (await resumeSavedMatch()) navigation.navigate('GameSession');
+  };
+  const startInstant = () => {
+    const launch = async () => {
+      const store = useGameStore.getState();
+      store.setMode('quick');
+      store.setTeamSetupMode('manual');
+      useGameStore.setState({ selectedThemes: ['Animais', 'Objetos'], customPartyCards: [] });
+      try {
+        await store.startNewMatch();
+        navigation.navigate('GameSession');
+      } catch {
+        Alert.alert('Não foi possível iniciar', 'Tente novamente.');
+      }
+    };
+    if (hasSavedMatch) {
+      Alert.alert('Substituir partida salva?', 'A partida atual será substituída.', [
+        { text: 'Cancelar', style: 'cancel' },
+        { text: 'Iniciar', onPress: () => void launch() },
+      ]);
+    } else void launch();
   };
 
   return (
@@ -49,16 +70,24 @@ export function HomeScreen({ navigation }: Props) {
             onPress={() => void handleResume()} />
         ) : null}
         <Text style={styles.sectionTitle} accessibilityRole="header">Escolha o modo</Text>
+        <PartyButton label="Festa instantânea" subtitle="Times e temas prontos"
+          variant="yellow" size="lg" onPress={startInstant} />
         <IllustratedCard title="Em times" subtitle="2 a 4 times, 3 rodadas"
           color="#FFD475" variant={1} onPress={() => handleMode('team')} />
         <IllustratedCard title="Cada um por si" subtitle="2 a 10 jogadores"
           color="#A7E7CD" variant={2} onPress={() => handleMode('solo')} />
         <IllustratedCard title="Partida rápida" subtitle="1 rodada, 20 cartas"
           color="#B7CBFF" variant={3} onPress={() => handleMode('quick')} />
+        <Text style={styles.sectionTitle} accessibilityRole="header">Mais jogos</Text>
+        <IllustratedCard title="Jogos da festa" subtitle="Mímica, desenho, blefe e mais"
+          color="#F5B5D2" variant={4} onPress={() => navigation.navigate('PartyGames')} />
         <View style={styles.links}>
           <PartyButton label="Como jogar" style={styles.link} onPress={() => navigation.navigate('HowToPlay')} />
           <PartyButton label="Histórico" style={styles.link} onPress={() => navigation.navigate('History')} />
         </View>
+        <PartyButton label="Loja da festa" onPress={() => navigation.navigate('Shop')} />
+        <PartyButton label="Coleção e conquistas" onPress={() => navigation.navigate('Collection')} />
+        <HomeBanner />
       </ScrollView>
     </PartyBackground>
   );

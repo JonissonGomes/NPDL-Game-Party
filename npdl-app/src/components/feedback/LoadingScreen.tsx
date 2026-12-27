@@ -1,15 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { Animated, Easing, StyleSheet, Text, View } from 'react-native';
 import { COLORS, FONTS } from '../../theme/tokens';
-
-const FACES = [
-  require('../../../assets/loading/1-original.png'),
-  require('../../../assets/loading/2-roxa.png'),
-  require('../../../assets/loading/3-piscadinha.png'),
-  require('../../../assets/loading/4-dentuca.png'),
-  require('../../../assets/loading/5-oculos.png'),
-  require('../../../assets/loading/6-festa.png'),
-];
+import { FACE_ASSETS as FACES } from '../../party/faceAssets';
 
 export const LOADING_CYCLE_MS = 2400;
 

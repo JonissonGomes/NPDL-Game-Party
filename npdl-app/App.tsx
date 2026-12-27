@@ -4,6 +4,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { LoadingScreen, LOADING_CYCLE_MS } from './src/components/feedback/LoadingScreen';
 import { getDatabase } from './src/db/schema';
 import { AppNavigator } from './src/navigation/AppNavigator';
+import { CommerceProvider } from './src/monetization/CommerceProvider';
 import { initAudio } from './src/services/audio';
 import { useSettingsStore } from './src/store/useSettingsStore';
 
@@ -41,7 +42,7 @@ export default function App() {
     <SafeAreaProvider>
       <StatusBar barStyle="dark-content" />
       {startup === 'ready' ? (
-        <AppNavigator />
+        <CommerceProvider><AppNavigator /></CommerceProvider>
       ) : (
         <LoadingScreen reducedMotion={reducedMotion} failed={startup === 'failed'}
           onRetry={() => {

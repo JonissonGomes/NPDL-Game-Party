@@ -7,12 +7,19 @@ import { useSettingsStore } from '../src/store/useSettingsStore';
 jest.mock('../src/navigation/AppNavigator', () => ({
   AppNavigator: () => null,
 }));
+jest.mock('../src/monetization/CommerceProvider', () => ({
+  CommerceProvider: ({ children }: { children: React.ReactNode }) => children,
+}));
+jest.mock('../src/components/feedback/LoadingScreen', () => ({
+  LoadingScreen: () => null,
+  LOADING_CYCLE_MS: 2400,
+}));
 jest.mock('react-native-safe-area-context', () => ({
   SafeAreaProvider: ({ children }: { children: React.ReactNode }) => children,
 }));
 
 test('shows the loading faces before opening the game', async () => {
-  jest.useFakeTimers();
+  jest.useFakeTimers({ doNotFake: ['setImmediate', 'nextTick'] });
   useSettingsStore.setState({ userReducedMotion: false });
   let tree!: ReactTestRenderer.ReactTestRenderer;
   await ReactTestRenderer.act(async () => {

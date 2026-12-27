@@ -8,5 +8,8 @@ export type RootStackParamList = {
   CustomCards: undefined;
   RulesSetup: undefined;
   GameSession: undefined;
+  Shop: undefined;
+  PartyGames: undefined;
+  Collection: undefined;
 };
 

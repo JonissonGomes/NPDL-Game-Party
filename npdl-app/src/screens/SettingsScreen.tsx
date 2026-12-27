@@ -4,6 +4,7 @@ import { ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 import { PartyBackground } from '../components/ui/PartyBackground';
 import { PartyButton } from '../components/ui/PartyButton';
 import { ScreenHeader } from '../components/ui/ScreenHeader';
+import { useCommerce } from '../monetization/CommerceProvider';
 import type { RootStackParamList } from '../navigation/types';
 import { useSettingsStore } from '../store/useSettingsStore';
 import { COLORS, FONTS } from '../theme/tokens';
@@ -11,6 +12,7 @@ import { COLORS, FONTS } from '../theme/tokens';
 type Props = NativeStackScreenProps<RootStackParamList, 'Settings'>;
 
 export function SettingsScreen({ navigation }: Props) {
+  const { privacyRequired, openPrivacy } = useCommerce();
   const {
     soundEnabled,
     hapticsEnabled,
@@ -27,6 +29,7 @@ export function SettingsScreen({ navigation }: Props) {
       <ScreenHeader title="Ajustes" onBack={() => navigation.goBack()} />
 
       <ScrollView contentContainerStyle={styles.body}>
+        {privacyRequired ? <PartyButton label="Privacidade de anúncios" onPress={() => void openPrivacy()} /> : null}
         <View style={styles.card}>
           <View style={styles.row}>
             <View style={styles.textWrap}>
