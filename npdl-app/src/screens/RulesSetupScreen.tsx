@@ -134,7 +134,7 @@ const styles = StyleSheet.create({
     gap: 10,
   },
   legend: {
-    color: COLORS.white,
+    color: COLORS.ink,
     fontFamily: FONTS.bold,
     fontWeight: '700',
     fontSize: 18,

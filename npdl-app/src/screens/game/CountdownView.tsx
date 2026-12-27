@@ -53,7 +53,7 @@ const styles = StyleSheet.create({
     fontSize: 150,
     fontFamily: FONTS.bold,
     fontWeight: '700',
-    color: COLORS.yellow,
+    color: COLORS.blue,
   },
 });
 

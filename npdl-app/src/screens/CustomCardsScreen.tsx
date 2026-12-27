@@ -143,13 +143,13 @@ const styles = StyleSheet.create({
     fontSize: 18,
   },
   counterCard: {
-    backgroundColor: 'rgba(255,255,255,0.16)',
+    backgroundColor: '#E2D8F7',
     borderRadius: 20,
     padding: 16,
     gap: 10,
   },
   counterText: {
-    color: COLORS.white,
+    color: COLORS.ink,
     fontFamily: FONTS.bold,
     fontWeight: '700',
     fontSize: 18,

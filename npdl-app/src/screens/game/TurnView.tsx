@@ -283,11 +283,11 @@ const styles = StyleSheet.create({
     lineHeight: 76,
     fontFamily: FONTS.bold,
     fontWeight: '700',
-    color: COLORS.white,
+    color: COLORS.ink,
     textAlign: 'center',
   },
   clockAlert: {
-    color: COLORS.yellow,
+    color: COLORS.red,
   },
   barTrack: {
     height: 16,

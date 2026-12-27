@@ -120,7 +120,7 @@ const styles = StyleSheet.create({
   title: {
     flex: 1,
     textAlign: 'center',
-    color: COLORS.white,
+    color: COLORS.ink,
     fontFamily: FONTS.bold,
     fontWeight: '700',
     fontSize: 24,
@@ -132,7 +132,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   closeText: {
-    color: COLORS.white,
+    color: COLORS.ink,
     fontSize: 24,
     fontWeight: '700',
   },
@@ -154,7 +154,7 @@ const styles = StyleSheet.create({
   },
   cellSelected: {
     borderWidth: 4,
-    borderColor: COLORS.yellow,
+    borderColor: COLORS.blue,
   },
   footer: {
     padding: 16,

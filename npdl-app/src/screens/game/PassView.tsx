@@ -93,7 +93,7 @@ const styles = StyleSheet.create({
     gap: 18,
   },
   ruleText: {
-    color: COLORS.white,
+    color: COLORS.ink,
     fontFamily: FONTS.medium,
     fontSize: 18,
     textAlign: 'center',
@@ -130,7 +130,7 @@ const styles = StyleSheet.create({
     marginTop: 6,
   },
   deckCount: {
-    color: COLORS.white,
+    color: COLORS.ink,
     fontFamily: FONTS.medium,
     fontSize: 16,
     textAlign: 'center',

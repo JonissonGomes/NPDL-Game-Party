@@ -77,9 +77,7 @@ export function PartyButton({
           backgroundColor: bg,
           minHeight,
           opacity: disabled ? 0.5 : 1,
-          transform: [{ translateY: pressed && !disabled ? 4 : 0 }],
-          shadowOpacity: pressed && !disabled ? 0.1 : 0.28,
-          elevation: pressed && !disabled ? 1 : 6,
+          transform: [{ scale: pressed && !disabled ? 0.98 : 1 }],
         },
         style,
       ]}>
@@ -108,16 +106,13 @@ export function PartyButton({
 
 const styles = StyleSheet.create({
   base: {
-    borderRadius: 20,
+    borderRadius: 28,
     paddingHorizontal: 18,
     paddingVertical: 12,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     gap: 14,
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 6 },
-    shadowRadius: 0,
   },
   icon: {
     fontSize: 34,

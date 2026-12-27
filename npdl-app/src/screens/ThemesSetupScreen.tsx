@@ -10,6 +10,7 @@ import {
   View,
 } from 'react-native';
 import { PartyBackground } from '../components/ui/PartyBackground';
+import { IllustratedCard } from '../components/ui/IllustratedCard';
 import { PartyButton } from '../components/ui/PartyButton';
 import { ScreenHeader } from '../components/ui/ScreenHeader';
 import { OFFICIAL_THEMES, type ThemeInfo } from '../data/themes';
@@ -19,6 +20,8 @@ import { useGameStore } from '../store/useGameStore';
 import { COLORS, FONTS } from '../theme/tokens';
 
 type Props = NativeStackScreenProps<RootStackParamList, 'ThemesSetup'>;
+
+const THEME_COLORS = ['#A7E7CD', '#FFC591', '#B7CBFF', '#F5B5D2', '#E1C6F5', '#FFD475'];
 
 export function ThemesSetupScreen({ navigation }: Props) {
   const { selectedThemes, toggleTheme, customPartyCards } = useGameStore();
@@ -57,24 +60,20 @@ export function ThemesSetupScreen({ navigation }: Props) {
       <ScreenHeader title="Temas" onBack={() => navigation.goBack()} />
 
       <ScrollView contentContainerStyle={styles.body}>
-        <Text style={styles.hint}>Toque para marcar um ou mais temas.</Text>
-
-        <View style={styles.grid}>
-          {allThemes.map((theme) => {
+        <Text style={styles.hint}>Toque para escolher um ou mais temas.</Text>
+          {allThemes.map((theme, index) => {
             const isSelected = selectedThemes.includes(theme.id);
             return (
-              <View key={theme.id} style={styles.gridCell}>
-                <PartyButton
-                  label={`${isSelected ? '✓ ' : ''}${theme.name}`}
-                  icon={theme.icon}
+                <IllustratedCard
+                  key={theme.id}
+                  title={theme.name}
+                  color={THEME_COLORS[index % THEME_COLORS.length]}
+                  variant={index % 5}
                   selected={isSelected}
-                  style={styles.themeBtn}
                   onPress={() => toggleTheme(theme.id)}
                 />
-              </View>
             );
           })}
-        </View>
 
         <View style={styles.extraRow}>
           <PartyButton
@@ -155,21 +154,10 @@ const styles = StyleSheet.create({
     gap: 14,
   },
   hint: {
-    color: COLORS.white,
+    color: COLORS.inkMuted,
     fontFamily: FONTS.medium,
     fontSize: 16,
-    textAlign: 'center',
-  },
-  grid: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 12,
-  },
-  gridCell: {
-    width: '48%',
-  },
-  themeBtn: {
-    minHeight: 88,
+    textAlign: 'left',
   },
   extraRow: {
     flexDirection: 'row',

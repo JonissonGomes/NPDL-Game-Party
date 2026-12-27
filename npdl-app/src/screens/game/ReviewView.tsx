@@ -74,7 +74,7 @@ const styles = StyleSheet.create({
     gap: 10,
   },
   hint: {
-    color: COLORS.white,
+    color: COLORS.inkMuted,
     fontFamily: FONTS.medium,
     fontSize: 16,
     textAlign: 'center',
