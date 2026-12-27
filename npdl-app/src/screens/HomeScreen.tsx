@@ -1,8 +1,7 @@
 import { useFocusEffect } from '@react-navigation/native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import React, { useCallback } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { PartyMascot } from '../components/illustration/PartyMascot';
+import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { IllustratedCard } from '../components/ui/IllustratedCard';
 import { PartyBackground } from '../components/ui/PartyBackground';
 import { PartyButton } from '../components/ui/PartyButton';
@@ -41,7 +40,8 @@ export function HomeScreen({ navigation }: Props) {
             <Text style={styles.heroSub}>Dicas, palavras e muita mímica.</Text>
           </View>
           <View pointerEvents="none" style={styles.heroArt}>
-            <PartyMascot variant={0} width={142} height={120} />
+            <Image source={require('../../assets/loading/1-original.png')}
+              resizeMode="cover" style={styles.logo} />
           </View>
         </View>
         {hasSavedMatch ? (
@@ -75,7 +75,8 @@ const styles = StyleSheet.create({
   eyebrow: { color: '#E6DCFF', fontFamily: FONTS.bold, fontSize: 11, letterSpacing: 1.4 },
   heroTitle: { color: COLORS.white, fontFamily: FONTS.bold, fontWeight: '700', fontSize: 29, lineHeight: 32 },
   heroSub: { color: COLORS.white, fontFamily: FONTS.medium, fontSize: 15, lineHeight: 19 },
-  heroArt: { alignSelf: 'flex-end', marginRight: 2 },
+  heroArt: { alignSelf: 'center', marginRight: 12 },
+  logo: { width: 108, height: 108, borderRadius: 24 },
   sectionTitle: { color: COLORS.ink, fontFamily: FONTS.bold, fontWeight: '700', fontSize: 25, marginTop: 4 },
   links: { flexDirection: 'row', gap: 10, marginTop: 2 },
   link: { flex: 1 },

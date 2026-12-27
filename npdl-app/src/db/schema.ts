@@ -2,6 +2,7 @@ import { open, type DB } from '@op-engineering/op-sqlite';
 import { ALL_SEED_CARDS, SEED_VERSION } from '../data/themes';
 
 let dbInstance: DB | null = null;
+let initialization: Promise<DB> | null = null;
 
 function normalizeText(text: string): string {
   return text
@@ -12,14 +13,20 @@ function normalizeText(text: string): string {
     .replace(/\s+/g, ' ');
 }
 
-  export async function getDatabase(): Promise<DB> {
-    if (dbInstance) {
+export function getDatabase(): Promise<DB> {
+  if (!initialization) {
+    initialization = (async () => {
+      dbInstance = open({ name: 'npdl_party.db' });
+      await initSchemaAndSeed(dbInstance);
       return dbInstance;
-    }
-    dbInstance = open({ name: 'npdl_party.db' });
-    await initSchemaAndSeed(dbInstance);
-    return dbInstance;
+    })().catch((error: unknown) => {
+      initialization = null;
+      dbInstance = null;
+      throw error;
+    });
   }
+  return initialization;
+}
 
 async function initSchemaAndSeed(db: DB): Promise<void> {
   await db.execute(`
