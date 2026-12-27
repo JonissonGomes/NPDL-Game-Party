@@ -1,0 +1,3663 @@
+[
+  {
+    "id": "esportes-0001",
+    "texto": "Futebol",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0002",
+    "texto": "Futsal",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0003",
+    "texto": "Futebol de Areia",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0004",
+    "texto": "Futevôlei",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0005",
+    "texto": "Futebol Americano",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0006",
+    "texto": "Rugby",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0007",
+    "texto": "Gol",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0008",
+    "texto": "Pênalti",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0009",
+    "texto": "Escanteio",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0010",
+    "texto": "Impedimento",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0011",
+    "texto": "Falta",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0012",
+    "texto": "Cartão Amarelo",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0013",
+    "texto": "Cartão Vermelho",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0014",
+    "texto": "VAR",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0015",
+    "texto": "Goleiro",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0016",
+    "texto": "Zagueiro",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0017",
+    "texto": "Lateral",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0018",
+    "texto": "Volante",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0019",
+    "texto": "Meia",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0020",
+    "texto": "Atacante",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0021",
+    "texto": "Centroavante",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0022",
+    "texto": "Capitão do Time",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0023",
+    "texto": "Técnico",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0024",
+    "texto": "Gandula",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0025",
+    "texto": "Trave",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0026",
+    "texto": "Travessão",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0027",
+    "texto": "Rede do Gol",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0028",
+    "texto": "Chuteira",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0029",
+    "texto": "Caneleira",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0030",
+    "texto": "Luva de Goleiro",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0031",
+    "texto": "Uniforme",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0032",
+    "texto": "Braçadeira",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0033",
+    "texto": "Apito do Juiz",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0034",
+    "texto": "Bandeirinha",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0035",
+    "texto": "Prorrogação",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0036",
+    "texto": "Disputa de Pênaltis",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0037",
+    "texto": "Copa do Mundo",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0038",
+    "texto": "Libertadores",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0039",
+    "texto": "Champions League",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0040",
+    "texto": "Brasileirão",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0041",
+    "texto": "Copa do Brasil",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0042",
+    "texto": "Bola de Ouro",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0043",
+    "texto": "Drible",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0044",
+    "texto": "Chapéu",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0045",
+    "texto": "Caneta",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0046",
+    "texto": "Bicicleta",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0047",
+    "texto": "Voleio",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0048",
+    "texto": "Cabeceio",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0049",
+    "texto": "Falta Direta",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0050",
+    "texto": "Barreira",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0051",
+    "texto": "Tiro de Meta",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0052",
+    "texto": "Arremesso Lateral",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0053",
+    "texto": "Olé",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0054",
+    "texto": "Virada",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0055",
+    "texto": "Goleada",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0056",
+    "texto": "Hat-trick",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0057",
+    "texto": "Clássico",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0058",
+    "texto": "Torcida",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0059",
+    "texto": "Arquibancada",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0060",
+    "texto": "Bandeirão",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0061",
+    "texto": "Vuvuzela",
+    "tema": "Esportes",
+    "subcategoria": "Futebol e Variações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0062",
+    "texto": "Basquete",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0063",
+    "texto": "Basquete 3x3",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0064",
+    "texto": "Vôlei",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0065",
+    "texto": "Vôlei de Praia",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0066",
+    "texto": "Handebol",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0067",
+    "texto": "Polo Aquático",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0068",
+    "texto": "Beisebol",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0069",
+    "texto": "Softbol",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0070",
+    "texto": "Críquete",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0071",
+    "texto": "Hóquei no Gelo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0072",
+    "texto": "Hóquei sobre Grama",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0073",
+    "texto": "Lacrosse",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0074",
+    "texto": "Atletismo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0075",
+    "texto": "Corrida de 100 metros",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0076",
+    "texto": "Maratona",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0077",
+    "texto": "Meia Maratona",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0078",
+    "texto": "Corrida com Barreiras",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0079",
+    "texto": "Revezamento",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0080",
+    "texto": "Marcha Atlética",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0081",
+    "texto": "Salto em Altura",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0082",
+    "texto": "Salto em Distância",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0083",
+    "texto": "Salto Triplo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0084",
+    "texto": "Salto com Vara",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0085",
+    "texto": "Arremesso de Peso",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0086",
+    "texto": "Lançamento de Disco",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0087",
+    "texto": "Lançamento de Dardo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0088",
+    "texto": "Lançamento de Martelo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0089",
+    "texto": "Decatlo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0090",
+    "texto": "Heptatlo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0091",
+    "texto": "Natação",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0092",
+    "texto": "Nado Livre",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0093",
+    "texto": "Nado Costas",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0094",
+    "texto": "Nado Peito",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0095",
+    "texto": "Nado Borboleta",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0096",
+    "texto": "Medley",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0097",
+    "texto": "Nado Artístico",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0098",
+    "texto": "Saltos Ornamentais",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0099",
+    "texto": "Ginástica Artística",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0100",
+    "texto": "Ginástica Rítmica",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0101",
+    "texto": "Ginástica de Trampolim",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0102",
+    "texto": "Barra Fixa",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0103",
+    "texto": "Barras Assimétricas",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0104",
+    "texto": "Argolas",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0105",
+    "texto": "Cavalo com Alças",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0106",
+    "texto": "Solo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0107",
+    "texto": "Trave de Equilíbrio",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0108",
+    "texto": "Fita de Ginástica",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0109",
+    "texto": "Arco",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0110",
+    "texto": "Maças",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0111",
+    "texto": "Ciclismo de Estrada",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0112",
+    "texto": "Ciclismo de Pista",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0113",
+    "texto": "Mountain Bike",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0114",
+    "texto": "BMX",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0115",
+    "texto": "Triatlo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0116",
+    "texto": "Remo Olímpico",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0117",
+    "texto": "Canoagem",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0118",
+    "texto": "Vela",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0119",
+    "texto": "Windsurf",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0120",
+    "texto": "Kitesurf",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0121",
+    "texto": "Esgrima",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0122",
+    "texto": "Florete",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0123",
+    "texto": "Espada",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0124",
+    "texto": "Sabre",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0125",
+    "texto": "Tiro com Arco",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0126",
+    "texto": "Tiro Esportivo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0127",
+    "texto": "Hipismo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0128",
+    "texto": "Adestramento",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0129",
+    "texto": "Salto Equestre",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0130",
+    "texto": "Levantamento de Peso",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0131",
+    "texto": "Halterofilismo",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0132",
+    "texto": "Pentatlo Moderno",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0133",
+    "texto": "Escalada Esportiva",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0134",
+    "texto": "Breaking",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0135",
+    "texto": "Olimpíadas",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0136",
+    "texto": "Paralimpíadas",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0137",
+    "texto": "Tocha Olímpica",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0138",
+    "texto": "Pódio",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0139",
+    "texto": "Medalha de Ouro",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0140",
+    "texto": "Medalha de Prata",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0141",
+    "texto": "Medalha de Bronze",
+    "tema": "Esportes",
+    "subcategoria": "Olímpicos e Coletivos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "esportes-0142",
+    "texto": "Boxe",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0143",
+    "texto": "Muay Thai",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0144",
+    "texto": "Kickboxing",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0145",
+    "texto": "Karatê",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0146",
+    "texto": "Judô",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0147",
+    "texto": "Jiu-Jitsu",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0148",
+    "texto": "Taekwondo",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0149",
+    "texto": "Luta Livre",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0150",
+    "texto": "Wrestling",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0151",
+    "texto": "MMA",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0152",
+    "texto": "UFC",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0153",
+    "texto": "Capoeira",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0154",
+    "texto": "Kung Fu",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0155",
+    "texto": "Wushu",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0156",
+    "texto": "Aikido",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0157",
+    "texto": "Krav Magá",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0158",
+    "texto": "Sumô",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0159",
+    "texto": "Esgrima Histórica",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0160",
+    "texto": "Sambo",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0161",
+    "texto": "Savate",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0162",
+    "texto": "Silat",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0163",
+    "texto": "Nocaute",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0164",
+    "texto": "K O",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0165",
+    "texto": "Knockdown",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0166",
+    "texto": "Uppercut",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0167",
+    "texto": "Jab",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0168",
+    "texto": "Direto",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0169",
+    "texto": "Cruzado",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0170",
+    "texto": "Gancho",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0171",
+    "texto": "Chute Rodado",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0172",
+    "texto": "Rasteira",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0173",
+    "texto": "Ippon",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0174",
+    "texto": "Armlock",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0175",
+    "texto": "Mata-leão",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0176",
+    "texto": "Triângulo",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0177",
+    "texto": "Guarda",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0178",
+    "texto": "Kimono",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0179",
+    "texto": "Faixa Preta",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0180",
+    "texto": "Faixa Branca",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0181",
+    "texto": "Ringue",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0182",
+    "texto": "Octógono",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0183",
+    "texto": "Tatame",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0184",
+    "texto": "Saco de Pancada",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0185",
+    "texto": "Luva de Boxe",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0186",
+    "texto": "Protetor Bucal",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0187",
+    "texto": "Bandagem",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0188",
+    "texto": "Cinturão",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0189",
+    "texto": "Pesagem",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0190",
+    "texto": "Gongo",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0191",
+    "texto": "Round",
+    "tema": "Esportes",
+    "subcategoria": "Lutas e Artes Marciais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0192",
+    "texto": "Tênis",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0193",
+    "texto": "Tênis de Mesa",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0194",
+    "texto": "Ping-pong",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0195",
+    "texto": "Badminton",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0196",
+    "texto": "Squash",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0197",
+    "texto": "Padel",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0198",
+    "texto": "Beach Tennis",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0199",
+    "texto": "Pickleball",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0200",
+    "texto": "Golfe",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0201",
+    "texto": "Minigolfe",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0202",
+    "texto": "Sinuca",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0203",
+    "texto": "Bilhar",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0204",
+    "texto": "Snooker",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0205",
+    "texto": "Boliche",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0206",
+    "texto": "Bocha",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0207",
+    "texto": "Dardos",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0208",
+    "texto": "Tiro ao Alvo",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0209",
+    "texto": "Arco e Flecha",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0210",
+    "texto": "Xadrez",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0211",
+    "texto": "Damas",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0212",
+    "texto": "Gamão",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0213",
+    "texto": "Pôquer",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0214",
+    "texto": "Bridge",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0215",
+    "texto": "Cubo Mágico",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0216",
+    "texto": "eSports",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0217",
+    "texto": "Raquete",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0218",
+    "texto": "Peteca",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0219",
+    "texto": "Bola de Tênis",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0220",
+    "texto": "Taco de Golfe",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0221",
+    "texto": "Caddie",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0222",
+    "texto": "Hole in One",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0223",
+    "texto": "Ace",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0224",
+    "texto": "Tie-break",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0225",
+    "texto": "Match Point",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0226",
+    "texto": "Grand Slam",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0227",
+    "texto": "Wimbledon",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0228",
+    "texto": "Roland Garros",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0229",
+    "texto": "US Open",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0230",
+    "texto": "Australian Open",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0231",
+    "texto": "Mesa de Sinuca",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0232",
+    "texto": "Giz de Taco",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0233",
+    "texto": "Pino de Boliche",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0234",
+    "texto": "Strike",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0235",
+    "texto": "Spare",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0236",
+    "texto": "Canaleta",
+    "tema": "Esportes",
+    "subcategoria": "Raquete, Mesa e Precisão",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0237",
+    "texto": "Fórmula 1",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0238",
+    "texto": "Fórmula E",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0239",
+    "texto": "Stock Car",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0240",
+    "texto": "NASCAR",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0241",
+    "texto": "Rally",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0242",
+    "texto": "Rally Dakar",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0243",
+    "texto": "Motocross",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0244",
+    "texto": "MotoGP",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0245",
+    "texto": "Kart",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0246",
+    "texto": "Dragster",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0247",
+    "texto": "Pit Stop",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0248",
+    "texto": "Pole Position",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0249",
+    "texto": "Volta Mais Rápida",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0250",
+    "texto": "Bandeira Quadriculada",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0251",
+    "texto": "Bandeira Amarela",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0252",
+    "texto": "Safety Car",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0253",
+    "texto": "Surfe",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0254",
+    "texto": "Bodyboard",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0255",
+    "texto": "Longboard",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0256",
+    "texto": "Stand Up Paddle",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0257",
+    "texto": "Wakeboard",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0258",
+    "texto": "Esqui Aquático",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0259",
+    "texto": "Skate",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0260",
+    "texto": "Skate Street",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0261",
+    "texto": "Skate Park",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0262",
+    "texto": "Patins Inline",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0263",
+    "texto": "Patinação Artística",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0264",
+    "texto": "Patinação de Velocidade",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0265",
+    "texto": "Esqui Alpino",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0266",
+    "texto": "Esqui Cross-country",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0267",
+    "texto": "Snowboard",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0268",
+    "texto": "Bobsled",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0269",
+    "texto": "Luge",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0270",
+    "texto": "Skeleton",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0271",
+    "texto": "Curling",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0272",
+    "texto": "Salto de Esqui",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0273",
+    "texto": "Biatlo",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0274",
+    "texto": "Paraquedismo",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0275",
+    "texto": "Asa-delta",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0276",
+    "texto": "Parapente",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0277",
+    "texto": "Bungee Jump",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0278",
+    "texto": "Rapel",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0279",
+    "texto": "Alpinismo",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0280",
+    "texto": "Montanhismo",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0281",
+    "texto": "Rafting",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0282",
+    "texto": "Caiaque",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0283",
+    "texto": "Mergulho",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0284",
+    "texto": "Apneia",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0285",
+    "texto": "Slackline",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0286",
+    "texto": "Parkour",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0287",
+    "texto": "Crossfit",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0288",
+    "texto": "Musculação",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0289",
+    "texto": "Supino",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0290",
+    "texto": "Agachamento",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0291",
+    "texto": "Levantamento Terra",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0292",
+    "texto": "Barra",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0293",
+    "texto": "Flexão",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0294",
+    "texto": "Abdominal",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0295",
+    "texto": "Polichinelo",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0296",
+    "texto": "Burpee",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0297",
+    "texto": "Corrida de Rua",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0298",
+    "texto": "Corrida de Aventura",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0299",
+    "texto": "Orientação",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0300",
+    "texto": "Rodeio",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0301",
+    "texto": "Vaquejada",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0302",
+    "texto": "Turfe",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0303",
+    "texto": "Pólo",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0304",
+    "texto": "Regata",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0305",
+    "texto": "Iatismo",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0306",
+    "texto": "Tubo de Onda",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0307",
+    "texto": "Ollie",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0308",
+    "texto": "Kickflip",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0309",
+    "texto": "Manobra Aérea",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0310",
+    "texto": "Meia-pipe",
+    "tema": "Esportes",
+    "subcategoria": "Motor, Aventura e Neve",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "esportes-0311",
+    "texto": "Salto Ornamental",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0312",
+    "texto": "Plataforma 10 metros",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0313",
+    "texto": "Trampolim 3 metros",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0314",
+    "texto": "Polo de Bicicleta",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0315",
+    "texto": "Ciclismo BMX Freestyle",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0316",
+    "texto": "Ciclismo Downhill",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0317",
+    "texto": "Ciclismo Gravel",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0318",
+    "texto": "Ciclismo Indoor",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0319",
+    "texto": "Spinning",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0320",
+    "texto": "Corrida de Obstáculos",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0321",
+    "texto": "Spartan Race",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0322",
+    "texto": "Ironman",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0323",
+    "texto": "Ultramaratona",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0324",
+    "texto": "Trail Run",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0325",
+    "texto": "Corrida de Montanha",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0326",
+    "texto": "Caminhada Esportiva",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0327",
+    "texto": "Trekking",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0328",
+    "texto": "Escalada em Rocha",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0329",
+    "texto": "Escalada Boulder",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0330",
+    "texto": "Escalada Guiada",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0331",
+    "texto": "Montanhismo Alpino",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0332",
+    "texto": "Espeleologia Esportiva",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0333",
+    "texto": "Canyoning",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0334",
+    "texto": "Rapel em Cachoeira",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0335",
+    "texto": "Tirolesa Esportiva",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0336",
+    "texto": "Arvorismo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0337",
+    "texto": "Rafting Classe 4",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0338",
+    "texto": "Canoagem Slalom",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0339",
+    "texto": "Canoagem Velocidade",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0340",
+    "texto": "Caiaque Polo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0341",
+    "texto": "Stand Up Paddle Race",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0342",
+    "texto": "Remo Costeiro",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0343",
+    "texto": "Vela Oceânica",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0344",
+    "texto": "Regata de Veleiros",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0345",
+    "texto": "Windsurf Slalom",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0346",
+    "texto": "Kitesurf Freestyle",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0347",
+    "texto": "Foil Surf",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0348",
+    "texto": "Wing Foil",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0349",
+    "texto": "Bodyboard Drop Knee",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0350",
+    "texto": "Skimboard",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0351",
+    "texto": "Surf de Remo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0352",
+    "texto": "Mergulho Livre",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0353",
+    "texto": "Mergulho com Cilindro",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0354",
+    "texto": "Pesca Submarina",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0355",
+    "texto": "Natação em Águas Abertas",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0356",
+    "texto": "Maratona Aquática",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0357",
+    "texto": "Nado Sincronizado",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0358",
+    "texto": "Salto com Esqui",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0359",
+    "texto": "Combinado Nórdico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0360",
+    "texto": "Esqui Freestyle",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0361",
+    "texto": "Esqui Moguls",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0362",
+    "texto": "Snowboard Halfpipe",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0363",
+    "texto": "Snowboard Cross",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0364",
+    "texto": "Patinação no Gelo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0365",
+    "texto": "Patinação Artística em Duplas",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0366",
+    "texto": "Dança no Gelo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0367",
+    "texto": "Hóquei em Patins",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0368",
+    "texto": "Patinação de Velocidade em Pista Curta",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0369",
+    "texto": "Curling em Duplas",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0370",
+    "texto": "Bobsled Duplo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0371",
+    "texto": "Skeleton Olímpico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0372",
+    "texto": "Biathlon de Inverno",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0373",
+    "texto": "Corrida de Trenó",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0374",
+    "texto": "Esgrima de Sabre",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0375",
+    "texto": "Esgrima de Florete",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0376",
+    "texto": "Esgrima de Espada",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0377",
+    "texto": "Tiro ao Prato",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0378",
+    "texto": "Tiro com Carabina",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0379",
+    "texto": "Tiro com Pistola",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0380",
+    "texto": "Tiro com Arco Recurvo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0381",
+    "texto": "Tiro com Arco Composto",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0382",
+    "texto": "Hipismo CCE",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0383",
+    "texto": "Hipismo Enduro",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0384",
+    "texto": "Hipismo Volteio",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0385",
+    "texto": "Hipismo Rédeas",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0386",
+    "texto": "Polo Equestre",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0387",
+    "texto": "Turfe Clássico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0388",
+    "texto": "Trotting",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0389",
+    "texto": "Vaquejada de Arena",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0390",
+    "texto": "Laço Comprido",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0391",
+    "texto": "Team Roping",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0392",
+    "texto": "Montaria em Touros",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0393",
+    "texto": "Montaria em Cavalos",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0394",
+    "texto": "Rodeio Americano",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0395",
+    "texto": "Beisebol MLB",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0396",
+    "texto": "Softbol Feminino",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0397",
+    "texto": "Críquete Test",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0398",
+    "texto": "Críquete T20",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0399",
+    "texto": "Rugby Sevens",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0400",
+    "texto": "Rugby Union",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0401",
+    "texto": "Rugby League",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0402",
+    "texto": "Futebol Gaélico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0403",
+    "texto": "Hurling",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0404",
+    "texto": "Futebol Australiano",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0405",
+    "texto": "Floorball",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0406",
+    "texto": "Corfebol",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0407",
+    "texto": "Netball",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0408",
+    "texto": "Tchoukball",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0409",
+    "texto": "Sepak Takraw",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0410",
+    "texto": "Peteca Oficial",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0411",
+    "texto": "Frescobol",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0412",
+    "texto": "Tamboréu",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0413",
+    "texto": "Raquetinha",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0414",
+    "texto": "Frontenis",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0415",
+    "texto": "Pelota Basca",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0416",
+    "texto": "Squash Duplas",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0417",
+    "texto": "Racquetball",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0418",
+    "texto": "Badminton Duplas",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0419",
+    "texto": "Tênis em Cadeira de Rodas",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0420",
+    "texto": "Basquete em Cadeira de Rodas",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0421",
+    "texto": "Rugby em Cadeira de Rodas",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0422",
+    "texto": "Futebol de Cegos",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0423",
+    "texto": "Goalball",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0424",
+    "texto": "Bocha Paralímpica",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0425",
+    "texto": "Vôlei Sentado",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0426",
+    "texto": "Atletismo Paralímpico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0427",
+    "texto": "Natação Paralímpica",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0428",
+    "texto": "Paracanoagem",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0429",
+    "texto": "Paratriatlo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0430",
+    "texto": "Halterofilismo Paralímpico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0431",
+    "texto": "Judô Paralímpico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0432",
+    "texto": "Esgrima em Cadeira de Rodas",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0433",
+    "texto": "Tiro Esportivo Paralímpico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0434",
+    "texto": "Tiro com Arco Paralímpico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0435",
+    "texto": "Tênis de Mesa Paralímpico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0436",
+    "texto": "Powerlifting",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0437",
+    "texto": "Strongman",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0438",
+    "texto": "Crossfit Games",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0439",
+    "texto": "Calistenia",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0440",
+    "texto": "Street Workout",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0441",
+    "texto": "Ginástica Aeróbica",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0442",
+    "texto": "Ginástica Acrobática",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0443",
+    "texto": "Ginástica para Todos",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0444",
+    "texto": "Patinação Artística sobre Rodas",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0445",
+    "texto": "Hóquei sobre Patins",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0446",
+    "texto": "Roller Derby",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0447",
+    "texto": "Skate Vertical",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0448",
+    "texto": "Skate Mega Rampa",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0449",
+    "texto": "Longboard Downhill",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0450",
+    "texto": "BMX Flatland",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0451",
+    "texto": "Trial Bike",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0452",
+    "texto": "Motocross Freestyle",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0453",
+    "texto": "Enduro de Regularidade",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0454",
+    "texto": "Enduro FIM",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0455",
+    "texto": "Hard Enduro",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0456",
+    "texto": "Supermoto",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0457",
+    "texto": "Speedway",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0458",
+    "texto": "Drifting",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0459",
+    "texto": "Time Attack",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0460",
+    "texto": "Arrancada",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0461",
+    "texto": "Kart Shifter",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0462",
+    "texto": "Fórmula 3",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0463",
+    "texto": "Fórmula 2",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0464",
+    "texto": "Fórmula Indy",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0465",
+    "texto": "WEC Endurance",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0466",
+    "texto": "24 Horas de Le Mans",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0467",
+    "texto": "WTCR Turismo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0468",
+    "texto": "Superbike",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0469",
+    "texto": "Moto2",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0470",
+    "texto": "Moto3",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0471",
+    "texto": "Dakar Motos",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0472",
+    "texto": "Dakar Caminhões",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0473",
+    "texto": "Rally WRC",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0474",
+    "texto": "Rally dos Sertões",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0475",
+    "texto": "Baja 1000",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0476",
+    "texto": "Xadrez Blitz",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0477",
+    "texto": "Xadrez Rápido",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0478",
+    "texto": "Xadrez Clássico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0479",
+    "texto": "Damas Internacionais",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0480",
+    "texto": "Go Tabuleiro",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0481",
+    "texto": "Shogi",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0482",
+    "texto": "Mahjong Esportivo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0483",
+    "texto": "League of Legends",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0484",
+    "texto": "Counter-Strike",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0485",
+    "texto": "Valorant",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0486",
+    "texto": "Dota 2",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0487",
+    "texto": "Rocket League",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0488",
+    "texto": "FIFA eSports",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0489",
+    "texto": "Fortnite Competitivo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0490",
+    "texto": "Free Fire Competitivo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0491",
+    "texto": "Rainbow Six",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0492",
+    "texto": "Street Fighter",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0493",
+    "texto": "Tekken",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0494",
+    "texto": "Smash Bros",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0495",
+    "texto": "Gran Turismo eSports",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0496",
+    "texto": "iRacing",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0497",
+    "texto": "Arco Olímpico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0498",
+    "texto": "Skeet Olímpico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0499",
+    "texto": "Fossa Olímpica",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0500",
+    "texto": "Pentatlo Antigo",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0501",
+    "texto": "Decatlo Olímpico",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0502",
+    "texto": "Heptatlo Feminino",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0503",
+    "texto": "Salto Duplo Carpado",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0504",
+    "texto": "Duplo Twist Carpado",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0505",
+    "texto": "Mortal para Trás",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0506",
+    "texto": "Parada de Mãos",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0507",
+    "texto": "Esquadro na Argola",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0508",
+    "texto": "Cruz na Argola",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0509",
+    "texto": "Cavalo com Alças Tesoura",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0510",
+    "texto": "Trave Mortal",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0511",
+    "texto": "Barra Fixa Solta",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0512",
+    "texto": "Saída de Barra",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0513",
+    "texto": "Revezamento 4x100",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0514",
+    "texto": "Revezamento 4x400",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0515",
+    "texto": "Salto Triplo Passada",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0516",
+    "texto": "Vara de Fibra",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0517",
+    "texto": "Dardo Lançamento",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0518",
+    "texto": "Martelo Giro",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0519",
+    "texto": "Peso Arremesso",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0520",
+    "texto": "Disco Rotação",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0521",
+    "texto": "Barreira 110m",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0522",
+    "texto": "Barreira 400m",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "esportes-0523",
+    "texto": "Obstáculos 3000m",
+    "tema": "Esportes",
+    "subcategoria": "Modalidades e Termos",
+    "dificuldade": "medio"
+  }
+]

@@ -1,0 +1,3656 @@
+[
+  {
+    "id": "objetos-0001",
+    "texto": "Sofá",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0002",
+    "texto": "Poltrona",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0003",
+    "texto": "Cadeira",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0004",
+    "texto": "Mesa",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0005",
+    "texto": "Cama",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0006",
+    "texto": "Colchão",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0007",
+    "texto": "Travesseiro",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0008",
+    "texto": "Edredom",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0009",
+    "texto": "Lençol",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0010",
+    "texto": "Cobertor",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0011",
+    "texto": "Guarda-roupa",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0012",
+    "texto": "Armário",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0013",
+    "texto": "Cômoda",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0014",
+    "texto": "Estante",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0015",
+    "texto": "Prateleira",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0016",
+    "texto": "Escrivaninha",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0017",
+    "texto": "Criado-mudo",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0018",
+    "texto": "Espelho",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0019",
+    "texto": "Tapete",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0020",
+    "texto": "Cortina",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0021",
+    "texto": "Persiana",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0022",
+    "texto": "Tapete de Entrada",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0023",
+    "texto": "Lustre",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0024",
+    "texto": "Abajur",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0025",
+    "texto": "Luminária",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0026",
+    "texto": "Ventilador",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0027",
+    "texto": "Ar-condicionado",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0028",
+    "texto": "Aquecedor",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0029",
+    "texto": "Umidificador",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0030",
+    "texto": "Relógio de Parede",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0031",
+    "texto": "Quadro",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0032",
+    "texto": "Porta-retrato",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0033",
+    "texto": "Vaso",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0034",
+    "texto": "Lixeira",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0035",
+    "texto": "Cabide",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0036",
+    "texto": "Cesto de Roupa",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0037",
+    "texto": "Tábua de Passar",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0038",
+    "texto": "Ferro de Passar",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0039",
+    "texto": "Aspirador de Pó",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0040",
+    "texto": "Vassoura",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0041",
+    "texto": "Rodo",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0042",
+    "texto": "Pá de Lixo",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0043",
+    "texto": "Balde",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0044",
+    "texto": "Esfregão",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0045",
+    "texto": "Pano de Chão",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0046",
+    "texto": "Flanela",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0047",
+    "texto": "Espanador",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0048",
+    "texto": "Escada",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0049",
+    "texto": "Banquinho",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0050",
+    "texto": "Pufe",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0051",
+    "texto": "Rede",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0052",
+    "texto": "Beliche",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0053",
+    "texto": "Berço",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0054",
+    "texto": "Cadeirão",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0055",
+    "texto": "Aparador",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0056",
+    "texto": "Rack",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0057",
+    "texto": "Painel de TV",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0058",
+    "texto": "Cristaleira",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0059",
+    "texto": "Sapateira",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0060",
+    "texto": "Gaveta",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0061",
+    "texto": "Maçaneta",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0062",
+    "texto": "Fechadura",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0063",
+    "texto": "Chave",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0064",
+    "texto": "Chaveiro",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0065",
+    "texto": "Cadeado",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0066",
+    "texto": "Campainha",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0067",
+    "texto": "Interfone",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0068",
+    "texto": "Tapete de Banho",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0069",
+    "texto": "Box",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0070",
+    "texto": "Chuveiro",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0071",
+    "texto": "Torneira",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0072",
+    "texto": "Pia",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0073",
+    "texto": "Vaso Sanitário",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0074",
+    "texto": "Descarga",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0075",
+    "texto": "Saboneteira",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0076",
+    "texto": "Porta-escova",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0077",
+    "texto": "Toalha",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0078",
+    "texto": "Roupão",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0079",
+    "texto": "Secador de Cabelo",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0080",
+    "texto": "Chapinha",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0081",
+    "texto": "Babyliss",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0082",
+    "texto": "Escova de Cabelo",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0083",
+    "texto": "Pente",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0084",
+    "texto": "Escova de Dentes",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0085",
+    "texto": "Fio Dental",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0086",
+    "texto": "Barbeador",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0087",
+    "texto": "Pinça",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0088",
+    "texto": "Cortador de Unha",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0089",
+    "texto": "Lixa de Unha",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0090",
+    "texto": "Balança",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Móveis",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0091",
+    "texto": "Geladeira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0092",
+    "texto": "Freezer",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0093",
+    "texto": "Fogão",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0094",
+    "texto": "Forno",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0095",
+    "texto": "Micro-ondas",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0096",
+    "texto": "Airfryer",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0097",
+    "texto": "Liquidificador",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0098",
+    "texto": "Batedeira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0099",
+    "texto": "Processador",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0100",
+    "texto": "Espremedor",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0101",
+    "texto": "Cafeteira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0102",
+    "texto": "Chaleira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0103",
+    "texto": "Torradeira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0104",
+    "texto": "Sanduicheira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0105",
+    "texto": "Grill",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0106",
+    "texto": "Panela",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0107",
+    "texto": "Panela de Pressão",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0108",
+    "texto": "Frigideira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0109",
+    "texto": "Caçarola",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0110",
+    "texto": "Assadeira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0111",
+    "texto": "Forma de Bolo",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0112",
+    "texto": "Forma de Gelo",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0113",
+    "texto": "Escorredor",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0114",
+    "texto": "Peneira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0115",
+    "texto": "Funil",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0116",
+    "texto": "Ralador",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0117",
+    "texto": "Abridor de Lata",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0118",
+    "texto": "Abridor de Garrafa",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0119",
+    "texto": "Saca-rolhas",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0120",
+    "texto": "Descascador",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0121",
+    "texto": "Espátula",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0122",
+    "texto": "Concha",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0123",
+    "texto": "Escumadeira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0124",
+    "texto": "Pegador",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0125",
+    "texto": "Colher de Pau",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0126",
+    "texto": "Faca",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0127",
+    "texto": "Garfo",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0128",
+    "texto": "Colher",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0129",
+    "texto": "Colher de Chá",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0130",
+    "texto": "Prato",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0131",
+    "texto": "Tigela",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0132",
+    "texto": "Cumbuca",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0133",
+    "texto": "Copo",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0134",
+    "texto": "Taça",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0135",
+    "texto": "Xícara",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0136",
+    "texto": "Caneca",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0137",
+    "texto": "Garrafa Térmica",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0138",
+    "texto": "Jarra",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0139",
+    "texto": "Cantil",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0140",
+    "texto": "Marmita",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0141",
+    "texto": "Pote",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0142",
+    "texto": "Tupperware",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0143",
+    "texto": "Rolo de Massa",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0144",
+    "texto": "Tábua de Corte",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0145",
+    "texto": "Luva Térmica",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0146",
+    "texto": "Avental",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0147",
+    "texto": "Pano de Prato",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0148",
+    "texto": "Esponja",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0149",
+    "texto": "Detergente",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0150",
+    "texto": "Palito de Dente",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0151",
+    "texto": "Guardanapo",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0152",
+    "texto": "Toalha de Mesa",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0153",
+    "texto": "Jogo Americano",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0154",
+    "texto": "Descanso de Panela",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0155",
+    "texto": "Saleiro",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0156",
+    "texto": "Açucareiro",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0157",
+    "texto": "Manteigueira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0158",
+    "texto": "Queijeira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0159",
+    "texto": "Bule",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0160",
+    "texto": "Moedor de Café",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0161",
+    "texto": "Coqueteleira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0162",
+    "texto": "Bandeja",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0163",
+    "texto": "Fruteira",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0164",
+    "texto": "Garrafão",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0165",
+    "texto": "Filtro de Barro",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0166",
+    "texto": "Purificador",
+    "tema": "Objetos",
+    "subcategoria": "Cozinha",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0167",
+    "texto": "Celular",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0168",
+    "texto": "Smartphone",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0169",
+    "texto": "Tablet",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0170",
+    "texto": "Notebook",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0171",
+    "texto": "Computador",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0172",
+    "texto": "Monitor",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0173",
+    "texto": "Teclado",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0174",
+    "texto": "Mouse",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0175",
+    "texto": "Mousepad",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0176",
+    "texto": "Webcam",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0177",
+    "texto": "Microfone",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0178",
+    "texto": "Fone de Ouvido",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0179",
+    "texto": "Caixa de Som",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0180",
+    "texto": "Televisão",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0181",
+    "texto": "Controle Remoto",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0182",
+    "texto": "Videogame",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0183",
+    "texto": "Joystick",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0184",
+    "texto": "Roteador",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0185",
+    "texto": "Modem",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0186",
+    "texto": "Pendrive",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0187",
+    "texto": "Cartão de Memória",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0188",
+    "texto": "HD Externo",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0189",
+    "texto": "SSD",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0190",
+    "texto": "Carregador",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0191",
+    "texto": "Cabo USB",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0192",
+    "texto": "Adaptador",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0193",
+    "texto": "Tomada",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0194",
+    "texto": "Extensão",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0195",
+    "texto": "Filtro de Linha",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0196",
+    "texto": "Pilha",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0197",
+    "texto": "Bateria",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0198",
+    "texto": "Power Bank",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0199",
+    "texto": "Impressora",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0200",
+    "texto": "Scanner",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0201",
+    "texto": "Projetor",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0202",
+    "texto": "Câmera Fotográfica",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0203",
+    "texto": "Filmadora",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0204",
+    "texto": "Tripé",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0205",
+    "texto": "Drone",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0206",
+    "texto": "Smartwatch",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0207",
+    "texto": "Kindle",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0208",
+    "texto": "Calculadora",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0209",
+    "texto": "Radio",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0210",
+    "texto": "Vitrola",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0211",
+    "texto": "Disco de Vinil",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0212",
+    "texto": "Fita Cassete",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0213",
+    "texto": "CD",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0214",
+    "texto": "DVD",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0215",
+    "texto": "Blu-ray",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0216",
+    "texto": "Antena",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0217",
+    "texto": "Parabólica",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0218",
+    "texto": "GPS",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0219",
+    "texto": "Walkie-talkie",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0220",
+    "texto": "Megafone",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0221",
+    "texto": "Microscópio",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0222",
+    "texto": "Telescópio",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0223",
+    "texto": "Binóculo",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0224",
+    "texto": "Lupa",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0225",
+    "texto": "Óculos VR",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0226",
+    "texto": "Anel de Luz",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0227",
+    "texto": "Microchip",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0228",
+    "texto": "Placa-mãe",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0229",
+    "texto": "Processador CPU",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0230",
+    "texto": "Cooler",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0231",
+    "texto": "Gabinete",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0232",
+    "texto": "Nobreak",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0233",
+    "texto": "Estabilizador",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0234",
+    "texto": "Leitor de Código",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0235",
+    "texto": "Maquininha de Cartão",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0236",
+    "texto": "Urna Eletrônica",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0237",
+    "texto": "Semáforo",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0238",
+    "texto": "Radar",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0239",
+    "texto": "Satélite",
+    "tema": "Objetos",
+    "subcategoria": "Tecnologia",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0240",
+    "texto": "Lápis",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0241",
+    "texto": "Lapiseira",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0242",
+    "texto": "Grafite",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0243",
+    "texto": "Borracha",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0244",
+    "texto": "Apontador",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0245",
+    "texto": "Caneta",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0246",
+    "texto": "Caneta Marca-texto",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0247",
+    "texto": "Canetinha",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0248",
+    "texto": "Giz de Cera",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0249",
+    "texto": "Lápis de Cor",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0250",
+    "texto": "Tinta Guache",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0251",
+    "texto": "Pincel",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0252",
+    "texto": "Aquarela",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0253",
+    "texto": "Caderno",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0254",
+    "texto": "Fichário",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0255",
+    "texto": "Agenda",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0256",
+    "texto": "Bloco de Notas",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0257",
+    "texto": "Post-it",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0258",
+    "texto": "Folha Sulfite",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0259",
+    "texto": "Cartolina",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0260",
+    "texto": "Papel Crepom",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0261",
+    "texto": "Papel Alumínio",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0262",
+    "texto": "Régua",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0263",
+    "texto": "Esquadro",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0264",
+    "texto": "Transferidor",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0265",
+    "texto": "Compasso",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0266",
+    "texto": "Tesoura",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0267",
+    "texto": "Cola Branca",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0268",
+    "texto": "Cola Bastão",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0269",
+    "texto": "Cola Quente",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0270",
+    "texto": "Fita Adesiva",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0271",
+    "texto": "Durex",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0272",
+    "texto": "Fita Crepe",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0273",
+    "texto": "Fita Isolante",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0274",
+    "texto": "Grampeador",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0275",
+    "texto": "Grampo",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0276",
+    "texto": "Clipes",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0277",
+    "texto": "Elástico",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0278",
+    "texto": "Perfurador",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0279",
+    "texto": "Carimbo",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0280",
+    "texto": "Almofada de Carimbo",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0281",
+    "texto": "Pasta",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0282",
+    "texto": "Envelope",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0283",
+    "texto": "Mochila",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0284",
+    "texto": "Estojo",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0285",
+    "texto": "Lancheira",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0286",
+    "texto": "Quadro Branco",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0287",
+    "texto": "Quadro Negro",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0288",
+    "texto": "Apagador",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0289",
+    "texto": "Giz",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0290",
+    "texto": "Pincel Atômico",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0291",
+    "texto": "Globo Terrestre",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0292",
+    "texto": "Mapa",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0293",
+    "texto": "Dicionário",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0294",
+    "texto": "Livro",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0295",
+    "texto": "Revista",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0296",
+    "texto": "Jornal",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0297",
+    "texto": "Gibi",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0298",
+    "texto": "Marcador de Página",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0299",
+    "texto": "Prancheta",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0300",
+    "texto": "Calculadora Científica",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0301",
+    "texto": "Tubo de Ensaio",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0302",
+    "texto": "Bequer",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0303",
+    "texto": "Pipeta",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0304",
+    "texto": "Jaleco",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0305",
+    "texto": "Crachá",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0306",
+    "texto": "Pasta Catálogo",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0307",
+    "texto": "Pasta Sanfonada",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0308",
+    "texto": "Estilete",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0309",
+    "texto": "Base de Corte",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0310",
+    "texto": "Furador de Papel",
+    "tema": "Objetos",
+    "subcategoria": "Escola e Escritório",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0311",
+    "texto": "Camiseta",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0312",
+    "texto": "Camisa",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0313",
+    "texto": "Blusa",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0314",
+    "texto": "Regata",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0315",
+    "texto": "Suéter",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0316",
+    "texto": "Moletom",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0317",
+    "texto": "Jaqueta",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0318",
+    "texto": "Casaco",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0319",
+    "texto": "Sobretudo",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0320",
+    "texto": "Terno",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0321",
+    "texto": "Paletó",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0322",
+    "texto": "Colete",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0323",
+    "texto": "Calça",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0324",
+    "texto": "Calça Jeans",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0325",
+    "texto": "Shorts",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0326",
+    "texto": "Bermuda",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0327",
+    "texto": "Saia",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0328",
+    "texto": "Vestido",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0329",
+    "texto": "Macacão",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0330",
+    "texto": "Pijama",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0331",
+    "texto": "Camisola",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0332",
+    "texto": "Meia",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0333",
+    "texto": "Meia-calça",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0334",
+    "texto": "Cueca",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0335",
+    "texto": "Calcinha",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0336",
+    "texto": "Sutiã",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0337",
+    "texto": "Biquíni",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0338",
+    "texto": "Maiô",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0339",
+    "texto": "Sunga",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0340",
+    "texto": "Tênis",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0341",
+    "texto": "Sapato",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0342",
+    "texto": "Sandália",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0343",
+    "texto": "Chinelo",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0344",
+    "texto": "Bota",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0345",
+    "texto": "Coturno",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0346",
+    "texto": "Salto Alto",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0347",
+    "texto": "Sapatilha",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0348",
+    "texto": "Pantufa",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0349",
+    "texto": "Galocha",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0350",
+    "texto": "Boné",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0351",
+    "texto": "Chapéu",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0352",
+    "texto": "Boina",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0353",
+    "texto": "Touca",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0354",
+    "texto": "Gorro",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0355",
+    "texto": "Cachecol",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0356",
+    "texto": "Luva",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0357",
+    "texto": "Cinto",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0358",
+    "texto": "Suspensório",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0359",
+    "texto": "Gravata",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0360",
+    "texto": "Gravata Borboleta",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0361",
+    "texto": "Óculos de Grau",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0362",
+    "texto": "Óculos de Sol",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0363",
+    "texto": "Relógio de Pulso",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0364",
+    "texto": "Pulseira",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0365",
+    "texto": "Anel",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0366",
+    "texto": "Aliança",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0367",
+    "texto": "Brinco",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0368",
+    "texto": "Colar",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0369",
+    "texto": "Corrente",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0370",
+    "texto": "Pingente",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0371",
+    "texto": "Tiara",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0372",
+    "texto": "Presilha",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0373",
+    "texto": "Xuxinha",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0374",
+    "texto": "Piranha de Cabelo",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0375",
+    "texto": "Carteira",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0376",
+    "texto": "Bolsa",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0377",
+    "texto": "Mochila de Couro",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0378",
+    "texto": "Mala",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0379",
+    "texto": "Pochete",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0380",
+    "texto": "Guarda-chuva",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0381",
+    "texto": "Sombrinha",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0382",
+    "texto": "Capa de Chuva",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0383",
+    "texto": "Leque",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0384",
+    "texto": "Máscara",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0385",
+    "texto": "Viseira",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0386",
+    "texto": "Bandana",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0387",
+    "texto": "Lenço",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0388",
+    "texto": "Broche",
+    "tema": "Objetos",
+    "subcategoria": "Vestuário e Acessórios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "objetos-0389",
+    "texto": "Martelo",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0390",
+    "texto": "Prego",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0391",
+    "texto": "Parafuso",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0392",
+    "texto": "Porca",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0393",
+    "texto": "Arruela",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0394",
+    "texto": "Chave de Fenda",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0395",
+    "texto": "Chave Phillips",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0396",
+    "texto": "Chave Inglesa",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0397",
+    "texto": "Chave de Boca",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0398",
+    "texto": "Alicate",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0399",
+    "texto": "Serrote",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0400",
+    "texto": "Serra Elétrica",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0401",
+    "texto": "Furadeira",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0402",
+    "texto": "Parafusadeira",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0403",
+    "texto": "Lixadeira",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0404",
+    "texto": "Trena",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0405",
+    "texto": "Nível",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0406",
+    "texto": "Prumo",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0407",
+    "texto": "Espátula de Pedreiro",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0408",
+    "texto": "Colher de Pedreiro",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0409",
+    "texto": "Pá",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0410",
+    "texto": "Enxada",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0411",
+    "texto": "Rastelo",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0412",
+    "texto": "Machado",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0413",
+    "texto": "Foice",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0414",
+    "texto": "Picareta",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0415",
+    "texto": "Carrinho de Mão",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0416",
+    "texto": "Mangueira",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0417",
+    "texto": "Regador",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0418",
+    "texto": "Vaso de Planta",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0419",
+    "texto": "Lanterna",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0420",
+    "texto": "Isqueiro",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0421",
+    "texto": "Fósforo",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0422",
+    "texto": "Vela",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0423",
+    "texto": "Lampião",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0424",
+    "texto": "Bússola",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0425",
+    "texto": "Ampulheta",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0426",
+    "texto": "Cronômetro",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0427",
+    "texto": "Termômetro",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0428",
+    "texto": "Estetoscópio",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0429",
+    "texto": "Seringa",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0430",
+    "texto": "Curativo",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0431",
+    "texto": "Band-aid",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0432",
+    "texto": "Gaze",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0433",
+    "texto": "Esparadrapo",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0434",
+    "texto": "Muleta",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0435",
+    "texto": "Cadeira de Rodas",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0436",
+    "texto": "Andador",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0437",
+    "texto": "Gesso",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0438",
+    "texto": "Apito",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0439",
+    "texto": "Algemas",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0440",
+    "texto": "Distintivo",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0441",
+    "texto": "Troféu",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0442",
+    "texto": "Medalha",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0443",
+    "texto": "Dado",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0444",
+    "texto": "Baralho",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0445",
+    "texto": "Dominó",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0446",
+    "texto": "Tabuleiro",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0447",
+    "texto": "Peão",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0448",
+    "texto": "Pião",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0449",
+    "texto": "Pipa",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0450",
+    "texto": "Ioiô",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0451",
+    "texto": "Bolinha de Gude",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0452",
+    "texto": "Bambolê",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0453",
+    "texto": "Corda de Pular",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0454",
+    "texto": "Patins",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0455",
+    "texto": "Skate",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0456",
+    "texto": "Patinete",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0457",
+    "texto": "Bicicleta",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0458",
+    "texto": "Capacete",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0459",
+    "texto": "Buzina",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0460",
+    "texto": "Sino",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0461",
+    "texto": "Violão",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0462",
+    "texto": "Guitarra",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0463",
+    "texto": "Bateria Musical",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0464",
+    "texto": "Teclado Musical",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0465",
+    "texto": "Flauta",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0466",
+    "texto": "Saxofone",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0467",
+    "texto": "Trompete",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0468",
+    "texto": "Violino",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0469",
+    "texto": "Pandeiro",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0470",
+    "texto": "Berimbau",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0471",
+    "texto": "Tambor",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0472",
+    "texto": "Triângulo",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0473",
+    "texto": "Acordeon",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0474",
+    "texto": "Gaita",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0475",
+    "texto": "Harpa",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0476",
+    "texto": "Baqueta",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0477",
+    "texto": "Palheta",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0478",
+    "texto": "Partitura",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0479",
+    "texto": "Microfone de Palco",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0480",
+    "texto": "Baú",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0481",
+    "texto": "Cofre",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0482",
+    "texto": "Âncora",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0483",
+    "texto": "Bóia",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0484",
+    "texto": "Colete Salva-vidas",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0485",
+    "texto": "Remo",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0486",
+    "texto": "Vara de Pesca",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0487",
+    "texto": "Anzol",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0488",
+    "texto": "Rede de Pesca",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0489",
+    "texto": "Binóculo Naval",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0490",
+    "texto": "Barraca",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0491",
+    "texto": "Saco de Dormir",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0492",
+    "texto": "Canivete",
+    "tema": "Objetos",
+    "subcategoria": "Ferramentas e Diversos",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "objetos-0493",
+    "texto": "Regador de Metal",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0494",
+    "texto": "Vaso de Cerâmica",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0495",
+    "texto": "Tesoura de Poda",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0496",
+    "texto": "Cadeira de Praia",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0497",
+    "texto": "Guarda-sol",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0498",
+    "texto": "Churrasqueira",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0499",
+    "texto": "Grelha",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0500",
+    "texto": "Espeto de Churrasco",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0501",
+    "texto": "Tábua de Carne",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0502",
+    "texto": "Saca-rolha Elétrico",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0503",
+    "texto": "Afiador de Facas",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0504",
+    "texto": "Moedor de Pimenta",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0505",
+    "texto": "Saleiro de Mesa",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0506",
+    "texto": "Porta-guardanapo",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0507",
+    "texto": "Cesto de Pão",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0508",
+    "texto": "Boleira",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0509",
+    "texto": "Suqueira",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0510",
+    "texto": "Garrafa de Café",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0511",
+    "texto": "Copo Medidor",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0512",
+    "texto": "Balança de Cozinha",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0513",
+    "texto": "Termômetro Culinário",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0514",
+    "texto": "Maçarico Culinário",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0515",
+    "texto": "Rolo de Papel Alumínio",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0516",
+    "texto": "Filme Plástico",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0517",
+    "texto": "Saco de Lixo",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0518",
+    "texto": "Prendedor de Roupa",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0519",
+    "texto": "Varal de Chão",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0520",
+    "texto": "Cesto Organizador",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0521",
+    "texto": "Cabideiro",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "objetos-0522",
+    "texto": "Sapateira Giratória",
+    "tema": "Objetos",
+    "subcategoria": "Casa e Jardim",
+    "dificuldade": "medio"
+  }
+]

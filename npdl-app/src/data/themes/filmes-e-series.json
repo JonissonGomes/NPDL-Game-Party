@@ -1,0 +1,3670 @@
+[
+  {
+    "id": "filmes-e-series-0001",
+    "texto": "O Rei Leão",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0002",
+    "texto": "Toy Story",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0003",
+    "texto": "Procurando Nemo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0004",
+    "texto": "Shrek",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0005",
+    "texto": "Frozen",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0006",
+    "texto": "A Bela e a Fera",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0007",
+    "texto": "Aladdin",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0008",
+    "texto": "Mulan",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0009",
+    "texto": "Cinderela",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0010",
+    "texto": "Branca de Neve",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0011",
+    "texto": "A Pequena Sereia",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0012",
+    "texto": "Pinóquio",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0013",
+    "texto": "Dumbo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0014",
+    "texto": "Bambi",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0015",
+    "texto": "Peter Pan",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0016",
+    "texto": "101 Dálmatas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0017",
+    "texto": "Hércules",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0018",
+    "texto": "Tarzan",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0019",
+    "texto": "Monstros SA",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0020",
+    "texto": "Os Incríveis",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0021",
+    "texto": "Carros",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0022",
+    "texto": "Ratatouille",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0023",
+    "texto": "Wall-E",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0024",
+    "texto": "Up Altas Aventuras",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0025",
+    "texto": "Divertida Mente",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0026",
+    "texto": "Viva a Vida é uma Festa",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0027",
+    "texto": "Soul",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0028",
+    "texto": "Luca",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0029",
+    "texto": "Encanto",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0030",
+    "texto": "Moana",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0031",
+    "texto": "Enrolados",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0032",
+    "texto": "Valente",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0033",
+    "texto": "Zootopia",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0034",
+    "texto": "Detona Ralph",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0035",
+    "texto": "Operação Big Hero",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0036",
+    "texto": "Madagascar",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0037",
+    "texto": "A Era do Gelo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0038",
+    "texto": "Kung Fu Panda",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0039",
+    "texto": "Como Treinar o Seu Dragão",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0040",
+    "texto": "Meu Malvado Favorito",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0041",
+    "texto": "Minions",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0042",
+    "texto": "Homem-Aranha no Aranhaverso",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0043",
+    "texto": "Gato de Botas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0044",
+    "texto": "O Estranho Mundo de Jack",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0045",
+    "texto": "A Noiva Cadáver",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0046",
+    "texto": "Coraline",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0047",
+    "texto": "A Viagem de Chihiro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0048",
+    "texto": "Meu Amigo Totoro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0049",
+    "texto": "O Castelo Animado",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0050",
+    "texto": "Your Name",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0051",
+    "texto": "Akira",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0052",
+    "texto": "E T O Extraterrestre",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0053",
+    "texto": "De Volta para o Futuro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0054",
+    "texto": "Jurassic Park",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0055",
+    "texto": "Tubarão",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0056",
+    "texto": "Indiana Jones",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0057",
+    "texto": "Star Wars",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0058",
+    "texto": "O Mágico de Oz",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0059",
+    "texto": "E o Vento Levou",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0060",
+    "texto": "Casablanca",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0061",
+    "texto": "Cantando na Chuva",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0062",
+    "texto": "Psicose",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0063",
+    "texto": "Um Corpo que Cai",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0064",
+    "texto": "O Poderoso Chefão",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0065",
+    "texto": "Scarface",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0066",
+    "texto": "Taxi Driver",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0067",
+    "texto": "Rocky Um Lutador",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0068",
+    "texto": "Karate Kid",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0069",
+    "texto": "Os Caça-Fantasmas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0070",
+    "texto": "Os Goonies",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0071",
+    "texto": "Esqueceram de Mim",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0072",
+    "texto": "Matilda",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0073",
+    "texto": "Jumanji",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0074",
+    "texto": "Abracadabra",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0075",
+    "texto": "A Família Addams",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0076",
+    "texto": "O Máskara",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0077",
+    "texto": "Ace Ventura",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0078",
+    "texto": "Debi e Loide",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0079",
+    "texto": "As Branquelas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0080",
+    "texto": "Vovó Zona",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0081",
+    "texto": "Click",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0082",
+    "texto": "O Show de Truman",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0083",
+    "texto": "Forrest Gump",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0084",
+    "texto": "Náufrago",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0085",
+    "texto": "À Espera de um Milagre",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0086",
+    "texto": "Um Sonho de Liberdade",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0087",
+    "texto": "Clube da Luta",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0088",
+    "texto": "Seven",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0089",
+    "texto": "Pulp Fiction",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0090",
+    "texto": "Kill Bill",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0091",
+    "texto": "Bastardos Inglórios",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0092",
+    "texto": "Django Livre",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0093",
+    "texto": "Matrix",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0094",
+    "texto": "O Senhor dos Anéis",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0095",
+    "texto": "O Hobbit",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0096",
+    "texto": "Harry Potter",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0097",
+    "texto": "Animais Fantásticos",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0098",
+    "texto": "Piratas do Caribe",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0099",
+    "texto": "Titanic",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0100",
+    "texto": "Avatar",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0101",
+    "texto": "Gladiador",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0102",
+    "texto": "Coração Valente",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0103",
+    "texto": "Tróia",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0104",
+    "texto": "300",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0105",
+    "texto": "O Sexto Sentido",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0106",
+    "texto": "O Iluminado",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0107",
+    "texto": "O Exorcista",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0108",
+    "texto": "Halloween",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0109",
+    "texto": "Pânico",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0110",
+    "texto": "A Hora do Pesadelo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0111",
+    "texto": "Sexta-Feira 13",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0112",
+    "texto": "Jogos Mortais",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0113",
+    "texto": "Invocação do Mal",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0114",
+    "texto": "It A Coisa",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0115",
+    "texto": "Corra",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0116",
+    "texto": "Um Lugar Silencioso",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0117",
+    "texto": "Alien",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0118",
+    "texto": "Predador",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0119",
+    "texto": "Exterminador do Futuro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0120",
+    "texto": "RoboCop",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0121",
+    "texto": "Blade Runner",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0122",
+    "texto": "Mad Max",
+    "tema": "Filmes e séries",
+    "subcategoria": "Clássicos e Animações",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0123",
+    "texto": "Vingadores",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0124",
+    "texto": "Homem de Ferro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0125",
+    "texto": "Capitão América",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0126",
+    "texto": "Thor",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0127",
+    "texto": "Hulk",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0128",
+    "texto": "Viúva Negra",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0129",
+    "texto": "Pantera Negra",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0130",
+    "texto": "Doutor Estranho",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0131",
+    "texto": "Homem-Aranha",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0132",
+    "texto": "Guardiões da Galáxia",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0133",
+    "texto": "Homem-Formiga",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0134",
+    "texto": "Capitã Marvel",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0135",
+    "texto": "Deadpool",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0136",
+    "texto": "Wolverine",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0137",
+    "texto": "X-Men",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0138",
+    "texto": "Quarteto Fantástico",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0139",
+    "texto": "Batman",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0140",
+    "texto": "Superman",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0141",
+    "texto": "Mulher-Maravilha",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0142",
+    "texto": "Aquaman",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0143",
+    "texto": "Flash",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0144",
+    "texto": "Coringa",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0145",
+    "texto": "Esquadrão Suicida",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0146",
+    "texto": "Liga da Justiça",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0147",
+    "texto": "Shazam",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0148",
+    "texto": "Velozes e Furiosos",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0149",
+    "texto": "Missão Impossível",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0150",
+    "texto": "007",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0151",
+    "texto": "John Wick",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0152",
+    "texto": "Duro de Matar",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0153",
+    "texto": "Máquina Mortífera",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0154",
+    "texto": "Rambo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0155",
+    "texto": "Busca Implacável",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0156",
+    "texto": "Top Gun",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0157",
+    "texto": "Interestelar",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0158",
+    "texto": "A Origem",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0159",
+    "texto": "Gravidade",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0160",
+    "texto": "Perdido em Marte",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0161",
+    "texto": "Duna",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0162",
+    "texto": "O Quinto Elemento",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0163",
+    "texto": "Homens de Preto",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0164",
+    "texto": "Transformers",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0165",
+    "texto": "Círculo de Fogo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0166",
+    "texto": "Godzilla",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0167",
+    "texto": "King Kong",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0168",
+    "texto": "Planeta dos Macacos",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0169",
+    "texto": "Jogos Vorazes",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0170",
+    "texto": "Divergente",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0171",
+    "texto": "Maze Runner",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0172",
+    "texto": "Crepúsculo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0173",
+    "texto": "Cinquenta Tons",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0174",
+    "texto": "Diário de uma Paixão",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0175",
+    "texto": "A Culpa é das Estrelas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0176",
+    "texto": "Como Eu Era Antes de Você",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0177",
+    "texto": "Simplesmente Acontece",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0178",
+    "texto": "Questão de Tempo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0179",
+    "texto": "10 Coisas que Odeio em Você",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0180",
+    "texto": "Meninas Malvadas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0181",
+    "texto": "As Patricinhas de Beverly Hills",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0182",
+    "texto": "Legalmente Loira",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0183",
+    "texto": "O Diabo Veste Prada",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0184",
+    "texto": "Comer Rezar Amar",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0185",
+    "texto": "La La Land",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0186",
+    "texto": "Nasce uma Estrela",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0187",
+    "texto": "Bohemian Rhapsody",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0188",
+    "texto": "Rocketman",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0189",
+    "texto": "Elvis",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0190",
+    "texto": "Barbie",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0191",
+    "texto": "Oppenheimer",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0192",
+    "texto": "Tudo em Todo o Lugar",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0193",
+    "texto": "Parasita",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0194",
+    "texto": "A Forma da Água",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0195",
+    "texto": "Whiplash",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0196",
+    "texto": "Cisne Negro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0197",
+    "texto": "O Lobo de Wall Street",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0198",
+    "texto": "A Rede Social",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0199",
+    "texto": "Prenda-me se For Capaz",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0200",
+    "texto": "Ilha do Medo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0201",
+    "texto": "Os Infiltrados",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0202",
+    "texto": "Cães de Aluguel",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0203",
+    "texto": "Cidade de Deus",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0204",
+    "texto": "Tropa de Elite",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0205",
+    "texto": "Central do Brasil",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0206",
+    "texto": "O Auto da Compadecida",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0207",
+    "texto": "Bacurau",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0208",
+    "texto": "Que Horas Ela Volta",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0209",
+    "texto": "Minha Mãe é uma Peça",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0210",
+    "texto": "Se Eu Fosse Você",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0211",
+    "texto": "O Palhaço",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0212",
+    "texto": "Estômago",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0213",
+    "texto": "Carandiru",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0214",
+    "texto": "2 Filhos de Francisco",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0215",
+    "texto": "Cazuza O Tempo Não Pára",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0216",
+    "texto": "Lisbela e o Prisioneiro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0217",
+    "texto": "O Homem que Copiava",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0218",
+    "texto": "Saneamento Básico",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0219",
+    "texto": "Bingo O Rei das Manhãs",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0220",
+    "texto": "Aquarius",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0221",
+    "texto": "Ainda Estou Aqui",
+    "tema": "Filmes e séries",
+    "subcategoria": "Heróis, Ação e Ficção",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "filmes-e-series-0222",
+    "texto": "Friends",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0223",
+    "texto": "How I Met Your Mother",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0224",
+    "texto": "The Big Bang Theory",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0225",
+    "texto": "Two and a Half Men",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0226",
+    "texto": "The Office",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0227",
+    "texto": "Parks and Recreation",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0228",
+    "texto": "Brooklyn Nine-Nine",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0229",
+    "texto": "Modern Family",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0230",
+    "texto": "Seinfeld",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0231",
+    "texto": "Um Maluco no Pedaço",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0232",
+    "texto": "Eu a Patroa e as Crianças",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0233",
+    "texto": "Todo Mundo Odeia o Chris",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0234",
+    "texto": "Chaves",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0235",
+    "texto": "Chapolin",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0236",
+    "texto": "Kenan e Kel",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0237",
+    "texto": "Drake e Josh",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0238",
+    "texto": "iCarly",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0239",
+    "texto": "Hannah Montana",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0240",
+    "texto": "Os Feiticeiros de Waverly Place",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0241",
+    "texto": "Stranger Things",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0242",
+    "texto": "Dark",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0243",
+    "texto": "La Casa de Papel",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0244",
+    "texto": "Round 6",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0245",
+    "texto": "Black Mirror",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0246",
+    "texto": "Westworld",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0247",
+    "texto": "Lost",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0248",
+    "texto": "Prison Break",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0249",
+    "texto": "24 Horas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0250",
+    "texto": "Breaking Bad",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0251",
+    "texto": "Better Call Saul",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0252",
+    "texto": "Narcos",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0253",
+    "texto": "Peaky Blinders",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0254",
+    "texto": "Vikings",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0255",
+    "texto": "Game of Thrones",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0256",
+    "texto": "A Casa do Dragão",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0257",
+    "texto": "The Witcher",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0258",
+    "texto": "O Senhor dos Anéis Os Anéis de Poder",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0259",
+    "texto": "The Mandalorian",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0260",
+    "texto": "The Last of Us",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0261",
+    "texto": "The Walking Dead",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0262",
+    "texto": "Supernatural",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0263",
+    "texto": "Arquivo X",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0264",
+    "texto": "Buffy",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0265",
+    "texto": "Diários de um Vampiro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0266",
+    "texto": "Teen Wolf",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0267",
+    "texto": "Smallville",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0268",
+    "texto": "Arrow",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0269",
+    "texto": "The Flash",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0270",
+    "texto": "Demolidor",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0271",
+    "texto": "The Boys",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0272",
+    "texto": "Invencível",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0273",
+    "texto": "Sherlock",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0274",
+    "texto": "House",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0275",
+    "texto": "Greys Anatomy",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0276",
+    "texto": "The Good Doctor",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0277",
+    "texto": "ER Plantão Médico",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0278",
+    "texto": "Law and Order",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0279",
+    "texto": "CSI",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0280",
+    "texto": "Criminal Minds",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0281",
+    "texto": "Bones",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0282",
+    "texto": "Mindhunter",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0283",
+    "texto": "Dexter",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0284",
+    "texto": "You",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0285",
+    "texto": "Dahmer",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0286",
+    "texto": "Hannibal",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0287",
+    "texto": "True Detective",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0288",
+    "texto": "Fargo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0289",
+    "texto": "Succession",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0290",
+    "texto": "The Crown",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0291",
+    "texto": "Downton Abbey",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0292",
+    "texto": "Bridgerton",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0293",
+    "texto": "Outlander",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0294",
+    "texto": "Gossip Girl",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0295",
+    "texto": "Pretty Little Liars",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0296",
+    "texto": "Euphoria",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0297",
+    "texto": "Sex Education",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0298",
+    "texto": "Elite",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0299",
+    "texto": "Riverdale",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0300",
+    "texto": "Glee",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0301",
+    "texto": "High School Musical",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0302",
+    "texto": "Cobra Kai",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0303",
+    "texto": "Wednesday",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0304",
+    "texto": "Wandinha",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0305",
+    "texto": "Emily em Paris",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0306",
+    "texto": "Ted Lasso",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0307",
+    "texto": "The Bear",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0308",
+    "texto": "Fleabag",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0309",
+    "texto": "White Lotus",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0310",
+    "texto": "Severance",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0311",
+    "texto": "Ruptura",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0312",
+    "texto": "Fallout",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0313",
+    "texto": "Arcane",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0314",
+    "texto": "One Piece",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0315",
+    "texto": "Avatar A Lenda de Aang",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0316",
+    "texto": "Rick and Morty",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0317",
+    "texto": "Os Simpsons",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0318",
+    "texto": "Uma Família da Pesada",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0319",
+    "texto": "South Park",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0320",
+    "texto": "Futurama",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0321",
+    "texto": "BoJack Horseman",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0322",
+    "texto": "Bob Esponja",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0323",
+    "texto": "Hora de Aventura",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0324",
+    "texto": "Apenas um Show",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0325",
+    "texto": "O Incrível Mundo de Gumball",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0326",
+    "texto": "Steven Universo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0327",
+    "texto": "Gravity Falls",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0328",
+    "texto": "Phineas e Ferb",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0329",
+    "texto": "Pica-Pau",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0330",
+    "texto": "Tom e Jerry",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0331",
+    "texto": "Scooby-Doo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0332",
+    "texto": "Pernalonga",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0333",
+    "texto": "Os Flintstones",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0334",
+    "texto": "Os Jetsons",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0335",
+    "texto": "Caverna do Dragão",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0336",
+    "texto": "Thundercats",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0337",
+    "texto": "He-Man",
+    "tema": "Filmes e séries",
+    "subcategoria": "Séries Internacionais",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0338",
+    "texto": "Dragon Ball",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0339",
+    "texto": "Dragon Ball Z",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0340",
+    "texto": "Naruto",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0341",
+    "texto": "Naruto Shippuden",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0342",
+    "texto": "One Piece Anime",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0343",
+    "texto": "Bleach",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0344",
+    "texto": "Death Note",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0345",
+    "texto": "Attack on Titan",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0346",
+    "texto": "Demon Slayer",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0347",
+    "texto": "Jujutsu Kaisen",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0348",
+    "texto": "My Hero Academia",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0349",
+    "texto": "Fullmetal Alchemist",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0350",
+    "texto": "Hunter x Hunter",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0351",
+    "texto": "Cavaleiros do Zodíaco",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0352",
+    "texto": "Yu Yu Hakusho",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0353",
+    "texto": "Sakura Card Captors",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0354",
+    "texto": "Sailor Moon",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0355",
+    "texto": "Pokémon",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0356",
+    "texto": "Digimon",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0357",
+    "texto": "Yu-Gi-Oh",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0358",
+    "texto": "Beyblade",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0359",
+    "texto": "Cowboy Bebop",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0360",
+    "texto": "Neon Genesis Evangelion",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0361",
+    "texto": "Spy x Family",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0362",
+    "texto": "Chainsaw Man",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0363",
+    "texto": "Solo Leveling",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0364",
+    "texto": "Haikyuu",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0365",
+    "texto": "Captain Tsubasa",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0366",
+    "texto": "Inuyasha",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0367",
+    "texto": "Castelo Rá-Tim-Bum",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0368",
+    "texto": "Cocoricó",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0369",
+    "texto": "Sítio do Picapau Amarelo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0370",
+    "texto": "Mundo da Lua",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0371",
+    "texto": "TV Colosso",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0372",
+    "texto": "Avenida Brasil",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0373",
+    "texto": "O Clone",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0374",
+    "texto": "Senhora do Destino",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0375",
+    "texto": "Caminho das Índias",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0376",
+    "texto": "A Usurpadora",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0377",
+    "texto": "Maria do Bairro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0378",
+    "texto": "Rebelde",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0379",
+    "texto": "Carrossel",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0380",
+    "texto": "Chiquititas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0381",
+    "texto": "Malhação",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0382",
+    "texto": "A Grande Família",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0383",
+    "texto": "Toma Lá Dá Cá",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0384",
+    "texto": "Sai de Baixo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0385",
+    "texto": "Os Normais",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0386",
+    "texto": "Tapas e Beijos",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0387",
+    "texto": "Sob Nova Direção",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0388",
+    "texto": "Carga Pesada",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0389",
+    "texto": "O Bem-Amado",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0390",
+    "texto": "Roque Santeiro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0391",
+    "texto": "Tieta",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0392",
+    "texto": "Vale Tudo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0393",
+    "texto": "A Viagem",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0394",
+    "texto": "Mulheres de Areia",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0395",
+    "texto": "O Rei do Gado",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0396",
+    "texto": "Terra Nostra",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0397",
+    "texto": "Chocolate com Pimenta",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0398",
+    "texto": "Alma Gêmea",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0399",
+    "texto": "O Cravo e a Rosa",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0400",
+    "texto": "Cheias de Charme",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0401",
+    "texto": "Cordel Encantado",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0402",
+    "texto": "Pantanal",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0403",
+    "texto": "Renascer",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0404",
+    "texto": "Bom Dia Verônica",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0405",
+    "texto": "3 Por Cento",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0406",
+    "texto": "Sintonia",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0407",
+    "texto": "Cidade Invisível",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0408",
+    "texto": "Impuros",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0409",
+    "texto": "Dom",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0410",
+    "texto": "Sob Pressão",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0411",
+    "texto": "Cine Holliúdy",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0412",
+    "texto": "Os Outros",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0413",
+    "texto": "Cangaço Novo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0414",
+    "texto": "Turma da Mônica",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0415",
+    "texto": "Irmão do Jorel",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0416",
+    "texto": "O Show da Luna",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0417",
+    "texto": "Galinha Pintadinha",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0418",
+    "texto": "Peixonauta",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0419",
+    "texto": "Meu Amigãozão",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0420",
+    "texto": "Bananas de Pijamas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0421",
+    "texto": "Teletubbies",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0422",
+    "texto": "Power Rangers",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0423",
+    "texto": "Jaspion",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0424",
+    "texto": "Changeman",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0425",
+    "texto": "Ultraman",
+    "tema": "Filmes e séries",
+    "subcategoria": "Animes e Novelas/Séries BR",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "filmes-e-series-0426",
+    "texto": "O Auto da Compadecida 2",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0427",
+    "texto": "Tropa de Elite 2",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0428",
+    "texto": "Lisbela",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0429",
+    "texto": "Ó Paí Ó",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0430",
+    "texto": "Meu Nome Não é Johnny",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0431",
+    "texto": "Bruna Surfistinha",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0432",
+    "texto": "Cazuza",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0433",
+    "texto": "Tim Maia Filme",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0434",
+    "texto": "Elis",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0435",
+    "texto": "Chacrinha",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0436",
+    "texto": "Hebe",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0437",
+    "texto": "Mussum O Filmis",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0438",
+    "texto": "Turma da Mônica Laços",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0439",
+    "texto": "Turma da Mônica Lições",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0440",
+    "texto": "Dona Flor e Seus Dois Maridos",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0441",
+    "texto": "Tieta do Agreste",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0442",
+    "texto": "Bye Bye Brasil",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0443",
+    "texto": "Pixote",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0444",
+    "texto": "Macunaíma",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0445",
+    "texto": "Terra em Transe",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0446",
+    "texto": "Vidas Secas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0447",
+    "texto": "O Pagador de Promessas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0448",
+    "texto": "O Quatrilho",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0449",
+    "texto": "Carlota Joaquina",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0450",
+    "texto": "Bicho de Sete Cabeças",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0451",
+    "texto": "Caramuru",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0452",
+    "texto": "Abril Despedaçado",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0453",
+    "texto": "Que Que Isso Companheiro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0454",
+    "texto": "O Ano em que Meus Pais Saíram de Férias",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0455",
+    "texto": "Hoje Eu Quero Voltar Sozinho",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0456",
+    "texto": "Praia do Futuro",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0457",
+    "texto": "Tatuagem",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0458",
+    "texto": "Boi Neon",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0459",
+    "texto": "A Vida Invisível",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0460",
+    "texto": "Marte Um",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0461",
+    "texto": "Retratos Fantasmas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0462",
+    "texto": "O Agente Secreto",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0463",
+    "texto": "O Lobo Atrás da Porta",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0464",
+    "texto": "O Som ao Redor",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0465",
+    "texto": "Febre do Rato",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0466",
+    "texto": "Amarelo Manga",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0467",
+    "texto": "Baixio das Bestas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0468",
+    "texto": "Casa Grande",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0469",
+    "texto": "Trabalhar Cansa",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0470",
+    "texto": "Era Uma Vez em Hollywood",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0471",
+    "texto": "Bastardos",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0472",
+    "texto": "O Regresso",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0473",
+    "texto": "Birdman",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0474",
+    "texto": "Spotlight",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0475",
+    "texto": "Moonlight",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0476",
+    "texto": "Green Book",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0477",
+    "texto": "1917",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0478",
+    "texto": "Nomadland",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0479",
+    "texto": "CODA",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0480",
+    "texto": "Drive My Car",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0481",
+    "texto": "Anatomia de uma Queda",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0482",
+    "texto": "Zona de Interesse",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0483",
+    "texto": "Pobres Criaturas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0484",
+    "texto": "Duna Parte 2",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0485",
+    "texto": "Divertida Mente 2",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0486",
+    "texto": "Deadpool e Wolverine",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0487",
+    "texto": "Coringa 2",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0488",
+    "texto": "Gladiador 2",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0489",
+    "texto": "Wicked",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0490",
+    "texto": "Moana 2",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0491",
+    "texto": "Mufasa",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0492",
+    "texto": "Sonic 3",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0493",
+    "texto": "Nosferatu",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0494",
+    "texto": "Anora",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0495",
+    "texto": "O Brutalista",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0496",
+    "texto": "Conclave",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0497",
+    "texto": "Emilia Pérez",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0498",
+    "texto": "Substância",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0499",
+    "texto": "A Substância",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0500",
+    "texto": "Challengers",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0501",
+    "texto": "Rivais",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0502",
+    "texto": "Furiosa",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0503",
+    "texto": "Planeta dos Macacos O Reinado",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0504",
+    "texto": "Godzilla e Kong",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0505",
+    "texto": "Kung Fu Panda 4",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0506",
+    "texto": "Meu Malvado Favorito 4",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0507",
+    "texto": "Garfield Fora de Casa",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0508",
+    "texto": "Robô Selvagem",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0509",
+    "texto": "Flow",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0510",
+    "texto": "Wallace e Gromit",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0511",
+    "texto": "A Fuga das Galinhas",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0512",
+    "texto": "Por Água Abaixo",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0513",
+    "texto": "O Espanta Tubarões",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0514",
+    "texto": "Os Sem-Floresta",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0515",
+    "texto": "Bee Movie",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0516",
+    "texto": "Megamente",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0517",
+    "texto": "A Origem dos Guardiões",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0518",
+    "texto": "Os Croods",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0519",
+    "texto": "Trolls",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0520",
+    "texto": "Sing",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0521",
+    "texto": "Pets A Vida Secreta dos Bichos",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0522",
+    "texto": "Super Mario Bros O Filme",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0523",
+    "texto": "Detetive Pikachu",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "filmes-e-series-0524",
+    "texto": "O Lorax",
+    "tema": "Filmes e séries",
+    "subcategoria": "Filmes Variados",
+    "dificuldade": "medio"
+  }
+]

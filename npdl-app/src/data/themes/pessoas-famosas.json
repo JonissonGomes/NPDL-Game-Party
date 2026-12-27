@@ -1,0 +1,4650 @@
+[
+  {
+    "id": "pessoas-famosas-0001",
+    "texto": "Anitta",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0002",
+    "texto": "Ivete Sangalo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0003",
+    "texto": "Roberto Carlos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0004",
+    "texto": "Caetano Veloso",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0005",
+    "texto": "Gilberto Gil",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0006",
+    "texto": "Chico Buarque",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0007",
+    "texto": "Elis Regina",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0008",
+    "texto": "Tim Maia",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0009",
+    "texto": "Jorge Ben Jor",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0010",
+    "texto": "Rita Lee",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0011",
+    "texto": "Raul Seixas",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0012",
+    "texto": "Cazuza",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0013",
+    "texto": "Renato Russo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0014",
+    "texto": "Marisa Monte",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0015",
+    "texto": "Gal Costa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0016",
+    "texto": "Maria Bethânia",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0017",
+    "texto": "Milton Nascimento",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0018",
+    "texto": "Djavan",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0019",
+    "texto": "Alcione",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0020",
+    "texto": "Zeca Pagodinho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0021",
+    "texto": "Seu Jorge",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0022",
+    "texto": "Lulu Santos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0023",
+    "texto": "Alceu Valença",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0024",
+    "texto": "Elba Ramalho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0025",
+    "texto": "Dominguinhos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0026",
+    "texto": "Luiz Gonzaga",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0027",
+    "texto": "Cartola",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0028",
+    "texto": "Adoniran Barbosa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0029",
+    "texto": "Pixinguinha",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0030",
+    "texto": "Tom Jobim",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0031",
+    "texto": "Vinicius de Moraes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0032",
+    "texto": "Chico Science",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0033",
+    "texto": "Cássia Eller",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0034",
+    "texto": "Chorão",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0035",
+    "texto": "Pitty",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0036",
+    "texto": "Iza",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0037",
+    "texto": "Ludmilla",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0038",
+    "texto": "Pabllo Vittar",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0039",
+    "texto": "Gloria Groove",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0040",
+    "texto": "Jão",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0041",
+    "texto": "Luísa Sonza",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0042",
+    "texto": "Luan Santana",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0043",
+    "texto": "Gusttavo Lima",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0044",
+    "texto": "Marília Mendonça",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0045",
+    "texto": "Maiara",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0046",
+    "texto": "Maraisa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0047",
+    "texto": "Zezé Di Camargo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0048",
+    "texto": "Chitãozinho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0049",
+    "texto": "Xororó",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0050",
+    "texto": "Leonardo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0051",
+    "texto": "Sérgio Reis",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0052",
+    "texto": "Almir Sater",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0053",
+    "texto": "Daniel",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0054",
+    "texto": "Michel Teló",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0055",
+    "texto": "Wesley Safadão",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0056",
+    "texto": "Xand Avião",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0057",
+    "texto": "João Gomes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0058",
+    "texto": "Alok",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0059",
+    "texto": "Vintage Culture",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0060",
+    "texto": "Emicida",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0061",
+    "texto": "Mano Brown",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0062",
+    "texto": "Criolo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0063",
+    "texto": "Sabotage",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0064",
+    "texto": "Racionais",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0065",
+    "texto": "Planet Hemp",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0066",
+    "texto": "Skank",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0067",
+    "texto": "Jota Quest",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0068",
+    "texto": "Paralamas do Sucesso",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0069",
+    "texto": "Titãs",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0070",
+    "texto": "Legião Urbana",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0071",
+    "texto": "Engenheiros do Hawaii",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0072",
+    "texto": "Barão Vermelho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0073",
+    "texto": "Capital Inicial",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0074",
+    "texto": "Ira",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0075",
+    "texto": "Charlie Brown Jr",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0076",
+    "texto": "Natiruts",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0077",
+    "texto": "O Rappa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0078",
+    "texto": "Nando Reis",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0079",
+    "texto": "Frejat",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0080",
+    "texto": "Ney Matogrosso",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0081",
+    "texto": "Fagner",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0082",
+    "texto": "Belchior",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0083",
+    "texto": "Zé Ramalho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0084",
+    "texto": "Geraldo Azevedo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0085",
+    "texto": "Fábio Jr",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0086",
+    "texto": "Wando",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0087",
+    "texto": "Reginaldo Rossi",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0088",
+    "texto": "Gretchen",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0089",
+    "texto": "Xuxa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0090",
+    "texto": "Angélica",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0091",
+    "texto": "Eliana",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0092",
+    "texto": "Sandy",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0093",
+    "texto": "Junior",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0094",
+    "texto": "Ivete",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0095",
+    "texto": "Claudia Leitte",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0096",
+    "texto": "Bell Marques",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0097",
+    "texto": "Carlinhos Brown",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0098",
+    "texto": "Daniela Mercury",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0099",
+    "texto": "Margareth Menezes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0100",
+    "texto": "Olodum",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0101",
+    "texto": "Belo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0102",
+    "texto": "Thiaguinho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0103",
+    "texto": "Péricles",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0104",
+    "texto": "Ferrugem",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0105",
+    "texto": "Dilsinho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0106",
+    "texto": "Mumuzinho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0107",
+    "texto": "Diogo Nogueira",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0108",
+    "texto": "Martinho da Vila",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0109",
+    "texto": "Paulinho da Viola",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0110",
+    "texto": "Beth Carvalho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0111",
+    "texto": "Clara Nunes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0112",
+    "texto": "Nara Leão",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0113",
+    "texto": "Baden Powell",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0114",
+    "texto": "Heitor Villa-Lobos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0115",
+    "texto": "Chiquinha Gonzaga",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0116",
+    "texto": "Carlos Gomes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0117",
+    "texto": "Maysa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0118",
+    "texto": "Dolores Duran",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0119",
+    "texto": "Nélson Gonçalves",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0120",
+    "texto": "Orlando Silva",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Brasileira",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0121",
+    "texto": "Michael Jackson",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0122",
+    "texto": "Madonna",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0123",
+    "texto": "Beyoncé",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0124",
+    "texto": "Rihanna",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0125",
+    "texto": "Taylor Swift",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0126",
+    "texto": "Lady Gaga",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0127",
+    "texto": "Adele",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0128",
+    "texto": "Shakira",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0129",
+    "texto": "Jennifer Lopez",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0130",
+    "texto": "Britney Spears",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0131",
+    "texto": "Christina Aguilera",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0132",
+    "texto": "Whitney Houston",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0133",
+    "texto": "Mariah Carey",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0134",
+    "texto": "Celine Dion",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0135",
+    "texto": "Elton John",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0136",
+    "texto": "Freddie Mercury",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0137",
+    "texto": "David Bowie",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0138",
+    "texto": "Prince",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0139",
+    "texto": "Stevie Wonder",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0140",
+    "texto": "Bob Marley",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0141",
+    "texto": "Bob Dylan",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0142",
+    "texto": "Elvis Presley",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0143",
+    "texto": "Frank Sinatra",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0144",
+    "texto": "Paul McCartney",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0145",
+    "texto": "John Lennon",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0146",
+    "texto": "George Harrison",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0147",
+    "texto": "Ringo Starr",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0148",
+    "texto": "Mick Jagger",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0149",
+    "texto": "Keith Richards",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0150",
+    "texto": "Kurt Cobain",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0151",
+    "texto": "Eddie Vedder",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0152",
+    "texto": "Axl Rose",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0153",
+    "texto": "Slash",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0154",
+    "texto": "Ozzy Osbourne",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0155",
+    "texto": "Bruce Dickinson",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0156",
+    "texto": "James Hetfield",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0157",
+    "texto": "Chester Bennington",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0158",
+    "texto": "Chris Martin",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0159",
+    "texto": "Bono Vox",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0160",
+    "texto": "Ed Sheeran",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0161",
+    "texto": "Justin Bieber",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0162",
+    "texto": "Bruno Mars",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0163",
+    "texto": "The Weeknd",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0164",
+    "texto": "Drake",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0165",
+    "texto": "Eminem",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0166",
+    "texto": "Snoop Dogg",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0167",
+    "texto": "Jay-Z",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0168",
+    "texto": "Kanye West",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0169",
+    "texto": "Kendrick Lamar",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0170",
+    "texto": "Billie Eilish",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0171",
+    "texto": "Dua Lipa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0172",
+    "texto": "Ariana Grande",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0173",
+    "texto": "Selena Gomez",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0174",
+    "texto": "Miley Cyrus",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0175",
+    "texto": "Katy Perry",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0176",
+    "texto": "Olivia Rodrigo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0177",
+    "texto": "Harry Styles",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0178",
+    "texto": "Shawn Mendes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0179",
+    "texto": "Post Malone",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0180",
+    "texto": "Coldplay",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0181",
+    "texto": "Amy Winehouse",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0182",
+    "texto": "Nina Simone",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0183",
+    "texto": "Aretha Franklin",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0184",
+    "texto": "Ray Charles",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0185",
+    "texto": "Louis Armstrong",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0186",
+    "texto": "Miles Davis",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0187",
+    "texto": "Beethoven",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0188",
+    "texto": "Mozart",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0189",
+    "texto": "Bach",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0190",
+    "texto": "Chopin",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0191",
+    "texto": "Vivaldi",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0192",
+    "texto": "Tchaikovsky",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0193",
+    "texto": "Pavarotti",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0194",
+    "texto": "Andrea Bocelli",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0195",
+    "texto": "Julio Iglesias",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0196",
+    "texto": "Ricky Martin",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0197",
+    "texto": "Luis Miguel",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0198",
+    "texto": "Bad Bunny",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0199",
+    "texto": "Karol G",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0200",
+    "texto": "J Balvin",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0201",
+    "texto": "Rosalía",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0202",
+    "texto": "Maluma",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0203",
+    "texto": "Anuel AA",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0204",
+    "texto": "Daddy Yankee",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0205",
+    "texto": "BTS",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0206",
+    "texto": "Blackpink",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0207",
+    "texto": "PSY",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0208",
+    "texto": "Björk",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0209",
+    "texto": "Enya",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0210",
+    "texto": "Sting",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0211",
+    "texto": "Phil Collins",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0212",
+    "texto": "Rod Stewart",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0213",
+    "texto": "Tina Turner",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0214",
+    "texto": "Cher",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0215",
+    "texto": "Cyndi Lauper",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0216",
+    "texto": "Annie Lennox",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0217",
+    "texto": "George Michael",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0218",
+    "texto": "Robbie Williams",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0219",
+    "texto": "Liam Gallagher",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0220",
+    "texto": "Noel Gallagher",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0221",
+    "texto": "Thom Yorke",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0222",
+    "texto": "Dave Grohl",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0223",
+    "texto": "Anthony Kiedis",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0224",
+    "texto": "Flea",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0225",
+    "texto": "Steven Tyler",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0226",
+    "texto": "Jon Bon Jovi",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0227",
+    "texto": "Bruce Springsteen",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0228",
+    "texto": "Billy Joel",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0229",
+    "texto": "Eric Clapton",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0230",
+    "texto": "Jimi Hendrix",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0231",
+    "texto": "Janis Joplin",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0232",
+    "texto": "Jim Morrison",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0233",
+    "texto": "Carlos Santana",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Música Internacional",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0234",
+    "texto": "Silvio Santos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0235",
+    "texto": "Faustão",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0236",
+    "texto": "Luciano Huck",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0237",
+    "texto": "Ana Maria Braga",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0238",
+    "texto": "Maisa Silva",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0239",
+    "texto": "Larissa Manoela",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0240",
+    "texto": "Bruna Marquezine",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0241",
+    "texto": "Marina Ruy Barbosa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0242",
+    "texto": "Paolla Oliveira",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0243",
+    "texto": "Juliana Paes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0244",
+    "texto": "Giovanna Antonelli",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0245",
+    "texto": "Taís Araújo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0246",
+    "texto": "Lázaro Ramos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0247",
+    "texto": "Wagner Moura",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0248",
+    "texto": "Selton Mello",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0249",
+    "texto": "Rodrigo Santoro",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0250",
+    "texto": "Cauã Reymond",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0251",
+    "texto": "Reynaldo Gianecchini",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0252",
+    "texto": "Tony Ramos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0253",
+    "texto": "Antônio Fagundes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0254",
+    "texto": "Lima Duarte",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0255",
+    "texto": "Tarcísio Meira",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0256",
+    "texto": "Glória Menezes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0257",
+    "texto": "Fernanda Montenegro",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0258",
+    "texto": "Fernanda Torres",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0259",
+    "texto": "Marieta Severo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0260",
+    "texto": "Susana Vieira",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0261",
+    "texto": "Vera Fischer",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0262",
+    "texto": "Regina Duarte",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0263",
+    "texto": "Malu Mader",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0264",
+    "texto": "Cláudia Raia",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0265",
+    "texto": "Glória Pires",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0266",
+    "texto": "Adriana Esteves",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0267",
+    "texto": "Débora Falabella",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0268",
+    "texto": "Murilo Benício",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0269",
+    "texto": "Fábio Assunção",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0270",
+    "texto": "Mateus Solano",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0271",
+    "texto": "Vladimir Brichta",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0272",
+    "texto": "Ingrid Guimarães",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0273",
+    "texto": "Tatá Werneck",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0274",
+    "texto": "Fábio Porchat",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0275",
+    "texto": "Paulo Gustavo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0276",
+    "texto": "Leandro Hassum",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0277",
+    "texto": "Renato Aragão",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0278",
+    "texto": "Dedé Santana",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0279",
+    "texto": "Mussum",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0280",
+    "texto": "Zacarias",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0281",
+    "texto": "Chico Anysio",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0282",
+    "texto": "Jô Soares",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0283",
+    "texto": "Golias",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0284",
+    "texto": "Hebe Camargo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0285",
+    "texto": "Marília Gabriela",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0286",
+    "texto": "Pedro Bial",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0287",
+    "texto": "William Bonner",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0288",
+    "texto": "Fátima Bernardes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0289",
+    "texto": "Galvão Bueno",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0290",
+    "texto": "Tiago Leifert",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0291",
+    "texto": "Marcos Mion",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0292",
+    "texto": "Tadeu Schmidt",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0293",
+    "texto": "Ratinho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0294",
+    "texto": "Gugu Liberato",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0295",
+    "texto": "Celso Portiolli",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0296",
+    "texto": "Rodrigo Faro",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0297",
+    "texto": "Sabrina Sato",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0298",
+    "texto": "Serginho Groisman",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0299",
+    "texto": "Danilo Gentili",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0300",
+    "texto": "Rafinha Bastos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0301",
+    "texto": "Whindersson Nunes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0302",
+    "texto": "Tirullipa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0303",
+    "texto": "Carlinhos Maia",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0304",
+    "texto": "Gkay",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0305",
+    "texto": "Camila Loures",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0306",
+    "texto": "Virginia Fonseca",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0307",
+    "texto": "Felipe Neto",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0308",
+    "texto": "Luccas Neto",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0309",
+    "texto": "Casimiro",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0310",
+    "texto": "Gaules",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0311",
+    "texto": "Nobru",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0312",
+    "texto": "Alanzoka",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0313",
+    "texto": "Cellbit",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0314",
+    "texto": "Maicon Küster",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0315",
+    "texto": "Jovem Nerd",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0316",
+    "texto": "Azaghal",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0317",
+    "texto": "Porta dos Fundos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0318",
+    "texto": "Gregório Duvivier",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0319",
+    "texto": "Clarice Falcão",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0320",
+    "texto": "Kéfera",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0321",
+    "texto": "Boca Rosa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0322",
+    "texto": "Juliette",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0323",
+    "texto": "Gil do Vigor",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0324",
+    "texto": "Babu Santana",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0325",
+    "texto": "Grazi Massafera",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0326",
+    "texto": "Camila Queiroz",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0327",
+    "texto": "Klebber Toledo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0328",
+    "texto": "Chay Suede",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0329",
+    "texto": "Ísis Valverde",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0330",
+    "texto": "Alice Braga",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0331",
+    "texto": "Sônia Braga",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0332",
+    "texto": "Carmen Miranda",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0333",
+    "texto": "Grande Otelo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0334",
+    "texto": "Oscarito",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0335",
+    "texto": "Mazzaropi",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e TV Brasil",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0336",
+    "texto": "Leonardo DiCaprio",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0337",
+    "texto": "Brad Pitt",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0338",
+    "texto": "Tom Cruise",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0339",
+    "texto": "Tom Hanks",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0340",
+    "texto": "Johnny Depp",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0341",
+    "texto": "Robert Downey Jr",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0342",
+    "texto": "Chris Evans",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0343",
+    "texto": "Chris Hemsworth",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0344",
+    "texto": "Scarlett Johansson",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0345",
+    "texto": "Angelina Jolie",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0346",
+    "texto": "Jennifer Aniston",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0347",
+    "texto": "Meryl Streep",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0348",
+    "texto": "Julia Roberts",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0349",
+    "texto": "Sandra Bullock",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0350",
+    "texto": "Nicole Kidman",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0351",
+    "texto": "Charlize Theron",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0352",
+    "texto": "Natalie Portman",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0353",
+    "texto": "Emma Stone",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0354",
+    "texto": "Emma Watson",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0355",
+    "texto": "Jennifer Lawrence",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0356",
+    "texto": "Margot Robbie",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0357",
+    "texto": "Anne Hathaway",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0358",
+    "texto": "Zendaya",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0359",
+    "texto": "Timothée Chalamet",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0360",
+    "texto": "Tom Holland",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0361",
+    "texto": "Robert Pattinson",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0362",
+    "texto": "Keanu Reeves",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0363",
+    "texto": "Will Smith",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0364",
+    "texto": "Denzel Washington",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0365",
+    "texto": "Morgan Freeman",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0366",
+    "texto": "Samuel L Jackson",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0367",
+    "texto": "Eddie Murphy",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0368",
+    "texto": "Jim Carrey",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0369",
+    "texto": "Adam Sandler",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0370",
+    "texto": "Ben Stiller",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0371",
+    "texto": "Owen Wilson",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0372",
+    "texto": "Jack Black",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0373",
+    "texto": "Steve Carell",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0374",
+    "texto": "Ryan Reynolds",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0375",
+    "texto": "Dwayne Johnson",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0376",
+    "texto": "Vin Diesel",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0377",
+    "texto": "Jason Statham",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0378",
+    "texto": "Arnold Schwarzenegger",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0379",
+    "texto": "Sylvester Stallone",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0380",
+    "texto": "Bruce Willis",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0381",
+    "texto": "Jackie Chan",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0382",
+    "texto": "Jet Li",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0383",
+    "texto": "Bruce Lee",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0384",
+    "texto": "Chuck Norris",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0385",
+    "texto": "Harrison Ford",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0386",
+    "texto": "Al Pacino",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0387",
+    "texto": "Robert De Niro",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0388",
+    "texto": "Marlon Brando",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0389",
+    "texto": "Clint Eastwood",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0390",
+    "texto": "Sean Connery",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0391",
+    "texto": "Anthony Hopkins",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0392",
+    "texto": "Ian McKellen",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0393",
+    "texto": "Patrick Stewart",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0394",
+    "texto": "Hugh Jackman",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0395",
+    "texto": "Christian Bale",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0396",
+    "texto": "Heath Ledger",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0397",
+    "texto": "Joaquin Phoenix",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0398",
+    "texto": "Matt Damon",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0399",
+    "texto": "Ben Affleck",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0400",
+    "texto": "George Clooney",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0401",
+    "texto": "Mark Ruffalo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0402",
+    "texto": "Jeremy Renner",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0403",
+    "texto": "Paul Rudd",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0404",
+    "texto": "Benedict Cumberbatch",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0405",
+    "texto": "Martin Freeman",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0406",
+    "texto": "Daniel Radcliffe",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0407",
+    "texto": "Rupert Grint",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0408",
+    "texto": "Elijah Wood",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0409",
+    "texto": "Viggo Mortensen",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0410",
+    "texto": "Orlando Bloom",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0411",
+    "texto": "Pedro Pascal",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0412",
+    "texto": "Oscar Isaac",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0413",
+    "texto": "Diego Luna",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0414",
+    "texto": "Gael García Bernal",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0415",
+    "texto": "Salma Hayek",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0416",
+    "texto": "Penélope Cruz",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0417",
+    "texto": "Javier Bardem",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0418",
+    "texto": "Antonio Banderas",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0419",
+    "texto": "Sophia Loren",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0420",
+    "texto": "Audrey Hepburn",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0421",
+    "texto": "Marilyn Monroe",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0422",
+    "texto": "Charlie Chaplin",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0423",
+    "texto": "Walt Disney",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0424",
+    "texto": "Steven Spielberg",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0425",
+    "texto": "Martin Scorsese",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0426",
+    "texto": "Quentin Tarantino",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0427",
+    "texto": "Christopher Nolan",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0428",
+    "texto": "James Cameron",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0429",
+    "texto": "George Lucas",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0430",
+    "texto": "Alfred Hitchcock",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0431",
+    "texto": "Stanley Kubrick",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0432",
+    "texto": "Guillermo del Toro",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0433",
+    "texto": "Tim Burton",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0434",
+    "texto": "Pedro Almodóvar",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0435",
+    "texto": "Glauber Rocha",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0436",
+    "texto": "Fernando Meirelles",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0437",
+    "texto": "Walter Salles",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0438",
+    "texto": "José Padilha",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Cinema e Hollywood",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "pessoas-famosas-0439",
+    "texto": "Pelé",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0440",
+    "texto": "Neymar",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0441",
+    "texto": "Ronaldinho Gaúcho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0442",
+    "texto": "Ronaldo Fenômeno",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0443",
+    "texto": "Romário",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0444",
+    "texto": "Zico",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0445",
+    "texto": "Sócrates",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0446",
+    "texto": "Garrincha",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0447",
+    "texto": "Rivelino",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0448",
+    "texto": "Tostão",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0449",
+    "texto": "Cafu",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0450",
+    "texto": "Roberto Carlos Lateral",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0451",
+    "texto": "Kaká",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0452",
+    "texto": "Adriano Imperador",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0453",
+    "texto": "Robinho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0454",
+    "texto": "Vinícius Júnior",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0455",
+    "texto": "Rodrygo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0456",
+    "texto": "Endrick",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0457",
+    "texto": "Marta",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0458",
+    "texto": "Formiga",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0459",
+    "texto": "Cristiane",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0460",
+    "texto": "Ayrton Senna",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0461",
+    "texto": "Nelson Piquet",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0462",
+    "texto": "Emerson Fittipaldi",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0463",
+    "texto": "Rubens Barrichello",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0464",
+    "texto": "Felipe Massa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0465",
+    "texto": "Gabriel Medina",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0466",
+    "texto": "Ítalo Ferreira",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0467",
+    "texto": "Filipe Toledo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0468",
+    "texto": "Rayssa Leal",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0469",
+    "texto": "Bob Burnquist",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0470",
+    "texto": "Gustavo Kuerten",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0471",
+    "texto": "Beatriz Haddad Maia",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0472",
+    "texto": "Maria Esther Bueno",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0473",
+    "texto": "Oscar Schmidt",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0474",
+    "texto": "Hortência",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0475",
+    "texto": "Magic Paula",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0476",
+    "texto": "Leandrinho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0477",
+    "texto": "Nenê",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0478",
+    "texto": "Giba",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0479",
+    "texto": "Serginho Escadinha",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0480",
+    "texto": "Bruninho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0481",
+    "texto": "Sheilla Castro",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0482",
+    "texto": "Jaqueline Carvalho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0483",
+    "texto": "Bernardinho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0484",
+    "texto": "Zé Roberto Guimarães",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0485",
+    "texto": "César Cielo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0486",
+    "texto": "Gustavo Borges",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0487",
+    "texto": "Fernando Scherer",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0488",
+    "texto": "Thiago Pereira",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0489",
+    "texto": "Rebeca Andrade",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0490",
+    "texto": "Daiane dos Santos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0491",
+    "texto": "Arthur Zanetti",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0492",
+    "texto": "Diego Hypólito",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0493",
+    "texto": "Isaquias Queiroz",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0494",
+    "texto": "Torben Grael",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0495",
+    "texto": "Robert Scheidt",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0496",
+    "texto": "Adhemar Ferreira da Silva",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0497",
+    "texto": "Joaquim Cruz",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0498",
+    "texto": "Vanderlei Cordeiro",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0499",
+    "texto": "Maurren Maggi",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0500",
+    "texto": "Acelino Popó",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0501",
+    "texto": "Anderson Silva",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0502",
+    "texto": "José Aldo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0503",
+    "texto": "Rodrigo Minotauro",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0504",
+    "texto": "Charles do Bronx",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0505",
+    "texto": "Alex Poatan",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0506",
+    "texto": "Amanda Nunes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0507",
+    "texto": "Rafaela Silva",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0508",
+    "texto": "Mayra Aguiar",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0509",
+    "texto": "Lionel Messi",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0510",
+    "texto": "Cristiano Ronaldo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0511",
+    "texto": "Diego Maradona",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0512",
+    "texto": "Zinedine Zidane",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0513",
+    "texto": "Kylian Mbappé",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0514",
+    "texto": "Erling Haaland",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0515",
+    "texto": "Jude Bellingham",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0516",
+    "texto": "Luka Modrić",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0517",
+    "texto": "Iniesta",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0518",
+    "texto": "Xavi",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0519",
+    "texto": "Thierry Henry",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0520",
+    "texto": "David Beckham",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0521",
+    "texto": "Johan Cruyff",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0522",
+    "texto": "Franz Beckenbauer",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0523",
+    "texto": "Gerd Müller",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0524",
+    "texto": "Lev Yashin",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0525",
+    "texto": "Buffon",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0526",
+    "texto": "Neuer",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0527",
+    "texto": "Michael Jordan",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0528",
+    "texto": "LeBron James",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0529",
+    "texto": "Kobe Bryant",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0530",
+    "texto": "Shaquille ONeal",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0531",
+    "texto": "Stephen Curry",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0532",
+    "texto": "Magic Johnson",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0533",
+    "texto": "Larry Bird",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0534",
+    "texto": "Usain Bolt",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0535",
+    "texto": "Michael Phelps",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0536",
+    "texto": "Simone Biles",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0537",
+    "texto": "Nadia Comăneci",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0538",
+    "texto": "Serena Williams",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0539",
+    "texto": "Venus Williams",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0540",
+    "texto": "Roger Federer",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0541",
+    "texto": "Rafael Nadal",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0542",
+    "texto": "Novak Djokovic",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0543",
+    "texto": "Tiger Woods",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0544",
+    "texto": "Muhammad Ali",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0545",
+    "texto": "Mike Tyson",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0546",
+    "texto": "Lewis Hamilton",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0547",
+    "texto": "Michael Schumacher",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0548",
+    "texto": "Max Verstappen",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0549",
+    "texto": "Valentino Rossi",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0550",
+    "texto": "Tony Hawk",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0551",
+    "texto": "Kelly Slater",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0552",
+    "texto": "Niki Lauda",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0553",
+    "texto": "Alain Prost",
+    "tema": "Pessoas famosas",
+    "subcategoria": "Esportes",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "pessoas-famosas-0554",
+    "texto": "Albert Einstein",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0555",
+    "texto": "Isaac Newton",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0556",
+    "texto": "Marie Curie",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0557",
+    "texto": "Galileu Galilei",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0558",
+    "texto": "Nicolau Copérnico",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0559",
+    "texto": "Charles Darwin",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0560",
+    "texto": "Nikola Tesla",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0561",
+    "texto": "Thomas Edison",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0562",
+    "texto": "Alexander Graham Bell",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0563",
+    "texto": "Santos Dumont",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0564",
+    "texto": "Irmãos Wright",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0565",
+    "texto": "Stephen Hawking",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0566",
+    "texto": "Carl Sagan",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0567",
+    "texto": "Alan Turing",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0568",
+    "texto": "Ada Lovelace",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0569",
+    "texto": "Grace Hopper",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0570",
+    "texto": "Tim Berners-Lee",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0571",
+    "texto": "Steve Jobs",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0572",
+    "texto": "Bill Gates",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0573",
+    "texto": "Elon Musk",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0574",
+    "texto": "Mark Zuckerberg",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0575",
+    "texto": "Jeff Bezos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0576",
+    "texto": "Leonardo da Vinci",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0577",
+    "texto": "Michelangelo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0578",
+    "texto": "Rafael Sanzio",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0579",
+    "texto": "Donatello",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0580",
+    "texto": "Van Gogh",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0581",
+    "texto": "Pablo Picasso",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0582",
+    "texto": "Salvador Dalí",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0583",
+    "texto": "Claude Monet",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0584",
+    "texto": "Frida Kahlo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0585",
+    "texto": "Tarsila do Amaral",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0586",
+    "texto": "Candido Portinari",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0587",
+    "texto": "Anita Malfatti",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0588",
+    "texto": "Di Cavalcanti",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0589",
+    "texto": "Romero Britto",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0590",
+    "texto": "Aleijadinho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0591",
+    "texto": "Oscar Niemeyer",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0592",
+    "texto": "Lúcio Costa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0593",
+    "texto": "Burle Marx",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0594",
+    "texto": "Machado de Assis",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0595",
+    "texto": "Clarice Lispector",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0596",
+    "texto": "Carlos Drummond",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0597",
+    "texto": "Monteiro Lobato",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0598",
+    "texto": "Cecília Meireles",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0599",
+    "texto": "Graciliano Ramos",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0600",
+    "texto": "Jorge Amado",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0601",
+    "texto": "Guimarães Rosa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0602",
+    "texto": "Paulo Coelho",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0603",
+    "texto": "Ariano Suassuna",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0604",
+    "texto": "Ziraldo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0605",
+    "texto": "Mauricio de Sousa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0606",
+    "texto": "William Shakespeare",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0607",
+    "texto": "Miguel de Cervantes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0608",
+    "texto": "Dante Alighieri",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0609",
+    "texto": "J K Rowling",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0610",
+    "texto": "J R R Tolkien",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0611",
+    "texto": "George R R Martin",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0612",
+    "texto": "Agatha Christie",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0613",
+    "texto": "Stephen King",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0614",
+    "texto": "Isaac Asimov",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0615",
+    "texto": "Julio Verne",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0616",
+    "texto": "Edgar Allan Poe",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0617",
+    "texto": "Franz Kafka",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0618",
+    "texto": "Fiódor Dostoiévski",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0619",
+    "texto": "Liev Tolstói",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0620",
+    "texto": "Sócrates Filósofo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0621",
+    "texto": "Platão",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0622",
+    "texto": "Aristóteles",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0623",
+    "texto": "Descartes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0624",
+    "texto": "Immanuel Kant",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0625",
+    "texto": "Nietzsche",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0626",
+    "texto": "Karl Marx",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0627",
+    "texto": "Sigmund Freud",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0628",
+    "texto": "Carl Jung",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0629",
+    "texto": "Dom Pedro I",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0630",
+    "texto": "Dom Pedro II",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0631",
+    "texto": "Princesa Isabel",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0632",
+    "texto": "Tiradentes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0633",
+    "texto": "Zumbi dos Palmares",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0634",
+    "texto": "Dandara",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0635",
+    "texto": "Marechal Deodoro",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0636",
+    "texto": "Getúlio Vargas",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0637",
+    "texto": "Juscelino Kubitschek",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0638",
+    "texto": "Chico Mendes",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0639",
+    "texto": "Irmã Dulce",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0640",
+    "texto": "Padre Cícero",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0641",
+    "texto": "Lampião",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0642",
+    "texto": "Maria Bonita",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0643",
+    "texto": "Cleópatra",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0644",
+    "texto": "Júlio César",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0645",
+    "texto": "Alexandre o Grande",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0646",
+    "texto": "Napoleão Bonaparte",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0647",
+    "texto": "Joana dArc",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0648",
+    "texto": "Rainha Elizabeth II",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0649",
+    "texto": "Princesa Diana",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0650",
+    "texto": "Nelson Mandela",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0651",
+    "texto": "Martin Luther King",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0652",
+    "texto": "Mahatma Gandhi",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0653",
+    "texto": "Madre Teresa",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0654",
+    "texto": "Papa Francisco",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0655",
+    "texto": "Dalai Lama",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0656",
+    "texto": "Malala Yousafzai",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0657",
+    "texto": "Barack Obama",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0658",
+    "texto": "Abraham Lincoln",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0659",
+    "texto": "George Washington",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0660",
+    "texto": "Neil Armstrong",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0661",
+    "texto": "Yuri Gagarin",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0662",
+    "texto": "Cristóvão Colombo",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0663",
+    "texto": "Pedro Álvares Cabral",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "pessoas-famosas-0664",
+    "texto": "Vasco da Gama",
+    "tema": "Pessoas famosas",
+    "subcategoria": "História, Ciência e Arte",
+    "dificuldade": "dificil"
+  }
+]

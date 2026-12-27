@@ -1,0 +1,3621 @@
+[
+  {
+    "id": "comidas-0001",
+    "texto": "Feijoada",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0002",
+    "texto": "Arroz e Feijão",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0003",
+    "texto": "Farofa",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0004",
+    "texto": "Pão de Queijo",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0005",
+    "texto": "Coxinha",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0006",
+    "texto": "Pastel",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0007",
+    "texto": "Kibe",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0008",
+    "texto": "Esfiha",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0009",
+    "texto": "Empada",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0010",
+    "texto": "Empadão",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0011",
+    "texto": "Bolinho de Bacalhau",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0012",
+    "texto": "Bolinho de Chuva",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0013",
+    "texto": "Acarajé",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0014",
+    "texto": "Vatapá",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0015",
+    "texto": "Caruru",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0016",
+    "texto": "Moqueca",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0017",
+    "texto": "Bobó de Camarão",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0018",
+    "texto": "Baião de Dois",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0019",
+    "texto": "Carne de Sol",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0020",
+    "texto": "Mandioca Frita",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0021",
+    "texto": "Pamonha",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0022",
+    "texto": "Curau",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0023",
+    "texto": "Canjica",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0024",
+    "texto": "Cuscuz",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0025",
+    "texto": "Tapioca",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0026",
+    "texto": "Beiju",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0027",
+    "texto": "Tacacá",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0028",
+    "texto": "Pato no Tucupi",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0029",
+    "texto": "Açaí",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0030",
+    "texto": "Barreado",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0031",
+    "texto": "Vaca Atolada",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0032",
+    "texto": "Galinhada",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0033",
+    "texto": "Arroz Carreteiro",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0034",
+    "texto": "Churrasco",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0035",
+    "texto": "Picanha",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0036",
+    "texto": "Fraldinha",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0037",
+    "texto": "Costela",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0038",
+    "texto": "Linguiça",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0039",
+    "texto": "Pão de Alho",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0040",
+    "texto": "Vinagrete",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0041",
+    "texto": "Tropeiro",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0042",
+    "texto": "Feijão Tropeiro",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0043",
+    "texto": "Tutu de Feijão",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0044",
+    "texto": "Torresmo",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0045",
+    "texto": "Polenta",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0046",
+    "texto": "Angu",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0047",
+    "texto": "Quiabo",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0048",
+    "texto": "Jiló",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0049",
+    "texto": "Mandioca Cozida",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0050",
+    "texto": "Virado à Paulista",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0051",
+    "texto": "Cuscuz Paulista",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0052",
+    "texto": "Bauru",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0053",
+    "texto": "Misto Quente",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0054",
+    "texto": "Pão Francês",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0055",
+    "texto": "Pão na Chapa",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0056",
+    "texto": "Requeijão",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0057",
+    "texto": "Catupiry",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0058",
+    "texto": "Queijo Minas",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0059",
+    "texto": "Queijo Coalho",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0060",
+    "texto": "Rapadura",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0061",
+    "texto": "Doce de Leite",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0062",
+    "texto": "Brigadeiro",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0063",
+    "texto": "Beijinho",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0064",
+    "texto": "Cajuzinho",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0065",
+    "texto": "Pé de Moleque",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0066",
+    "texto": "Paçoca",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0067",
+    "texto": "Cocada",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0068",
+    "texto": "Quindim",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0069",
+    "texto": "Pudim de Leite",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0070",
+    "texto": "Romeu e Julieta",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0071",
+    "texto": "Goiabada",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0072",
+    "texto": "Bolo de Fubá",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0073",
+    "texto": "Bolo de Cenoura",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0074",
+    "texto": "Bolo de Milho",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0075",
+    "texto": "Manjar Branco",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0076",
+    "texto": "Arroz Doce",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0077",
+    "texto": "Maria-mole",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0078",
+    "texto": "Suspiro",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0079",
+    "texto": "Brigadeiro de Colher",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0080",
+    "texto": "Bolo de Rolo",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0081",
+    "texto": "Cartola",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0082",
+    "texto": "Caldo de Cana",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0083",
+    "texto": "Guaraná",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0084",
+    "texto": "Mate Gelado",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0085",
+    "texto": "Caipirinha",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0086",
+    "texto": "Batida",
+    "tema": "Comidas",
+    "subcategoria": "Comidas Brasileiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0087",
+    "texto": "Pizza",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0088",
+    "texto": "Hambúrguer",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0089",
+    "texto": "Cheeseburger",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0090",
+    "texto": "Cachorro-quente",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0091",
+    "texto": "Sanduíche",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0092",
+    "texto": "Batata Frita",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0093",
+    "texto": "Nuggets",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0094",
+    "texto": "Anéis de Cebola",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0095",
+    "texto": "Lasanha",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0096",
+    "texto": "Espaguete",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0097",
+    "texto": "Macarrão",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0098",
+    "texto": "Nhoque",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0099",
+    "texto": "Ravióli",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0100",
+    "texto": "Talharim",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0101",
+    "texto": "Penne",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0102",
+    "texto": "Carbonara",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0103",
+    "texto": "Bolonhesa",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0104",
+    "texto": "Risoto",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0105",
+    "texto": "Strogonoff",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0106",
+    "texto": "Bife à Parmegiana",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0107",
+    "texto": "Bife Acebolado",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0108",
+    "texto": "Filé Mignon",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0109",
+    "texto": "Frango Assado",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0110",
+    "texto": "Frango Frito",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0111",
+    "texto": "Frango Xadrez",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0112",
+    "texto": "Peixe Frito",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0113",
+    "texto": "Salmão Grelhado",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0114",
+    "texto": "Camarão Empanado",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0115",
+    "texto": "Omelete",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0116",
+    "texto": "Ovo Mexido",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0117",
+    "texto": "Ovo Frito",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0118",
+    "texto": "Ovo Cozido",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0119",
+    "texto": "Panqueca",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0120",
+    "texto": "Crepe",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0121",
+    "texto": "Waffle",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0122",
+    "texto": "Torrada",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0123",
+    "texto": "Croissant",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0124",
+    "texto": "Brioche",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0125",
+    "texto": "Baguete",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0126",
+    "texto": "Pão Integral",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0127",
+    "texto": "Pão de Forma",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0128",
+    "texto": "Bisnaguinha",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0129",
+    "texto": "Sonho",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0130",
+    "texto": "Donut",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0131",
+    "texto": "Rosquinha",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0132",
+    "texto": "Churros",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0133",
+    "texto": "Pipoca",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0134",
+    "texto": "Salgadinho",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0135",
+    "texto": "Amendoim",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0136",
+    "texto": "Castanha",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0137",
+    "texto": "Torta Salgada",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0138",
+    "texto": "Torta de Frango",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0139",
+    "texto": "Quiche",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0140",
+    "texto": "Suflê",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0141",
+    "texto": "Sopa",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0142",
+    "texto": "Caldo Verde",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0143",
+    "texto": "Canja",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0144",
+    "texto": "Sopa de Cebola",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0145",
+    "texto": "Salada Caesar",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0146",
+    "texto": "Salada de Frutas",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0147",
+    "texto": "Purê de Batata",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0148",
+    "texto": "Batata Recheada",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0149",
+    "texto": "Escondidinho",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0150",
+    "texto": "Almondega",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0151",
+    "texto": "Hambúrguer Vegano",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0152",
+    "texto": "Wrap",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0153",
+    "texto": "Burrito",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0154",
+    "texto": "Taco",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0155",
+    "texto": "Nachos",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0156",
+    "texto": "Guacamole",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0157",
+    "texto": "Quesadilla",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0158",
+    "texto": "Chili",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0159",
+    "texto": "Hot Roll",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0160",
+    "texto": "Temaki",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0161",
+    "texto": "Sushi",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0162",
+    "texto": "Sashimi",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0163",
+    "texto": "Yakisoba",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0164",
+    "texto": "Rolinho Primavera",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0165",
+    "texto": "Gyoza",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0166",
+    "texto": "Lámen",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0167",
+    "texto": "Pad Thai",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0168",
+    "texto": "Paella",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0169",
+    "texto": "Ceviche",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0170",
+    "texto": "Empanada",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0171",
+    "texto": "Choripán",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0172",
+    "texto": "Fondue",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0173",
+    "texto": "Raclette",
+    "tema": "Comidas",
+    "subcategoria": "Pratos e Lanches",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0174",
+    "texto": "Banana",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0175",
+    "texto": "Maçã",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0176",
+    "texto": "Laranja",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0177",
+    "texto": "Mexerica",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0178",
+    "texto": "Limão",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0179",
+    "texto": "Abacaxi",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0180",
+    "texto": "Melancia",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0181",
+    "texto": "Melão",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0182",
+    "texto": "Mamão",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0183",
+    "texto": "Manga",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0184",
+    "texto": "Uva",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0185",
+    "texto": "Morango",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0186",
+    "texto": "Framboesa",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0187",
+    "texto": "Amora",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0188",
+    "texto": "Mirtilo",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0189",
+    "texto": "Cereja",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0190",
+    "texto": "Pêssego",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0191",
+    "texto": "Ameixa",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0192",
+    "texto": "Pera",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0193",
+    "texto": "Kiwi",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0194",
+    "texto": "Maracujá",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0195",
+    "texto": "Goiaba",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0196",
+    "texto": "Caju",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0197",
+    "texto": "Jabuticaba",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0198",
+    "texto": "Pitanga",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0199",
+    "texto": "Acerola",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0200",
+    "texto": "Graviola",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0201",
+    "texto": "Cupuaçu",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0202",
+    "texto": "Carambola",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0203",
+    "texto": "Figo",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0204",
+    "texto": "Romã",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0205",
+    "texto": "Caqui",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0206",
+    "texto": "Coco",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0207",
+    "texto": "Abacate",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0208",
+    "texto": "Tamara",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0209",
+    "texto": "Damasco",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0210",
+    "texto": "Lichia",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0211",
+    "texto": "Jaca",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0212",
+    "texto": "Pitaya",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0213",
+    "texto": "Tomate",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0214",
+    "texto": "Alface",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0215",
+    "texto": "Rúcula",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0216",
+    "texto": "Agrião",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0217",
+    "texto": "Espinafre",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0218",
+    "texto": "Couve",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0219",
+    "texto": "Repolho",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0220",
+    "texto": "Brócolis",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0221",
+    "texto": "Couve-flor",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0222",
+    "texto": "Cenoura",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0223",
+    "texto": "Beterraba",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0224",
+    "texto": "Batata",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0225",
+    "texto": "Batata-doce",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0226",
+    "texto": "Inhame",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0227",
+    "texto": "Cará",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0228",
+    "texto": "Mandioquinha",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0229",
+    "texto": "Abóbora",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0230",
+    "texto": "Abobrinha",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0231",
+    "texto": "Berinjela",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0232",
+    "texto": "Pepino",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0233",
+    "texto": "Pimentão",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0234",
+    "texto": "Cebola",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0235",
+    "texto": "Alho",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0236",
+    "texto": "Alho-poró",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0237",
+    "texto": "Gengibre",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0238",
+    "texto": "Pimenta",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0239",
+    "texto": "Milho Verde",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0240",
+    "texto": "Ervilha",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0241",
+    "texto": "Vagem",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0242",
+    "texto": "Grão-de-bico",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0243",
+    "texto": "Lentilha",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0244",
+    "texto": "Soja",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0245",
+    "texto": "Rabanete",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0246",
+    "texto": "Nabo",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0247",
+    "texto": "Palmito",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0248",
+    "texto": "Aspargo",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0249",
+    "texto": "Alcachofra",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0250",
+    "texto": "Cogumelo",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0251",
+    "texto": "Champignon",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0252",
+    "texto": "Shiitake",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0253",
+    "texto": "Azeitona",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0254",
+    "texto": "Coentro",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0255",
+    "texto": "Salsinha",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0256",
+    "texto": "Cebolinha",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0257",
+    "texto": "Manjericão",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0258",
+    "texto": "Orégano",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0259",
+    "texto": "Alecrim",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0260",
+    "texto": "Hortelã",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0261",
+    "texto": "Canela",
+    "tema": "Comidas",
+    "subcategoria": "Frutas e Verduras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0262",
+    "texto": "Chocolate",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0263",
+    "texto": "Chocolate Branco",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0264",
+    "texto": "Chocolate Amargo",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0265",
+    "texto": "Bombom",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0266",
+    "texto": "Trufa",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0267",
+    "texto": "Sorvete",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0268",
+    "texto": "Picolé",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0269",
+    "texto": "Milk-shake",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0270",
+    "texto": "Sundae",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0271",
+    "texto": "Banana Split",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0272",
+    "texto": "Açaí na Tigela",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0273",
+    "texto": "Gelatina",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0274",
+    "texto": "Mousse de Maracujá",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0275",
+    "texto": "Mousse de Chocolate",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0276",
+    "texto": "Torta de Limão",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0277",
+    "texto": "Torta de Morango",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0278",
+    "texto": "Torta Holandesa",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0279",
+    "texto": "Cheesecake",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0280",
+    "texto": "Pavê",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0281",
+    "texto": "Tiramisù",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0282",
+    "texto": "Brownie",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0283",
+    "texto": "Cookie",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0284",
+    "texto": "Cupcake",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0285",
+    "texto": "Muffin",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0286",
+    "texto": "Macaron",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0287",
+    "texto": "Éclair",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0288",
+    "texto": "Bomba de Chocolate",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0289",
+    "texto": "Mil-folhas",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0290",
+    "texto": "Apfelstrudel",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0291",
+    "texto": "Petit Gateau",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0292",
+    "texto": "Bolo de Chocolate",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0293",
+    "texto": "Bolo Red Velvet",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0294",
+    "texto": "Bolo Prestígio",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0295",
+    "texto": "Bolo Formigueiro",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0296",
+    "texto": "Chantilly",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0297",
+    "texto": "Merengue",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0298",
+    "texto": "Algodão-doce",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0299",
+    "texto": "Maçã do Amor",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0300",
+    "texto": "Pirulito",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0301",
+    "texto": "Bala de Goma",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0302",
+    "texto": "Jujuba",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0303",
+    "texto": "Chiclete",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0304",
+    "texto": "Marshmallows",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0305",
+    "texto": "Pipoca Doce",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0306",
+    "texto": "Pé de Moça",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0307",
+    "texto": "Canjiquinha Doce",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0308",
+    "texto": "Ambrosia",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0309",
+    "texto": "Sagu",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0310",
+    "texto": "Baba de Moça",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0311",
+    "texto": "Camafeu de Nozes",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0312",
+    "texto": "Bem-casado",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0313",
+    "texto": "Pão de Mel",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0314",
+    "texto": "Alfajor",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0315",
+    "texto": "Palha Italiana",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0316",
+    "texto": "Cuca",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0317",
+    "texto": "Rabanada",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0318",
+    "texto": "Panetone",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0319",
+    "texto": "Chocotone",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0320",
+    "texto": "Ovo de Páscoa",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0321",
+    "texto": "Barra de Cereal",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0322",
+    "texto": "Granola",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0323",
+    "texto": "Mel",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0324",
+    "texto": "Geleia",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0325",
+    "texto": "Creme de Avelã",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0326",
+    "texto": "Caramelo",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0327",
+    "texto": "Calda de Chocolate",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0328",
+    "texto": "Casquinha de Sorvete",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0329",
+    "texto": "Picolé de Fruta",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0330",
+    "texto": "Raspadinha",
+    "tema": "Comidas",
+    "subcategoria": "Doces e Sobremesas",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "comidas-0331",
+    "texto": "Água",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0332",
+    "texto": "Água com Gás",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0333",
+    "texto": "Água de Coco",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0334",
+    "texto": "Suco de Laranja",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0335",
+    "texto": "Suco de Limão",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0336",
+    "texto": "Limonada",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0337",
+    "texto": "Suco de Uva",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0338",
+    "texto": "Vitamina de Banana",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0339",
+    "texto": "Leite",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0340",
+    "texto": "Leite Condensado",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0341",
+    "texto": "Creme de Leite",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0342",
+    "texto": "Iogurte",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0343",
+    "texto": "Kefir",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0344",
+    "texto": "Café",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0345",
+    "texto": "Café com Leite",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0346",
+    "texto": "Cappuccino",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0347",
+    "texto": "Espresso",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0348",
+    "texto": "Chá Verde",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0349",
+    "texto": "Chá de Camomila",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0350",
+    "texto": "Chá Matte",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0351",
+    "texto": "Chimarrão",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0352",
+    "texto": "Tereré",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0353",
+    "texto": "Chocolate Quente",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0354",
+    "texto": "Refrigerante",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0355",
+    "texto": "Soda",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0356",
+    "texto": "Energético",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0357",
+    "texto": "Isotônico",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0358",
+    "texto": "Cerveja",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0359",
+    "texto": "Chopp",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0360",
+    "texto": "Vinho Tinto",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0361",
+    "texto": "Vinho Branco",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0362",
+    "texto": "Espumante",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0363",
+    "texto": "Champanhe",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0364",
+    "texto": "Whisky",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0365",
+    "texto": "Vodka",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0366",
+    "texto": "Gim",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0367",
+    "texto": "Rum",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0368",
+    "texto": "Tequila",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0369",
+    "texto": "Cachaça",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0370",
+    "texto": "Licor",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0371",
+    "texto": "Mojito",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0372",
+    "texto": "Margarita",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0373",
+    "texto": "Piña Colada",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0374",
+    "texto": "Aperol",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0375",
+    "texto": "Sake",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0376",
+    "texto": "Manteiga",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0377",
+    "texto": "Margarina",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0378",
+    "texto": "Azeite",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0379",
+    "texto": "Óleo",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0380",
+    "texto": "Vinagre",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0381",
+    "texto": "Shoyu",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0382",
+    "texto": "Ketchup",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0383",
+    "texto": "Mostarda",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0384",
+    "texto": "Maionese",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0385",
+    "texto": "Molho Barbecue",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0386",
+    "texto": "Molho Pesto",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0387",
+    "texto": "Molho Branco",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0388",
+    "texto": "Molho de Tomate",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0389",
+    "texto": "Farinha de Trigo",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0390",
+    "texto": "Farinha de Mandioca",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0391",
+    "texto": "Fubá",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0392",
+    "texto": "Aveia",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0393",
+    "texto": "Fermento",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0394",
+    "texto": "Açúcar",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0395",
+    "texto": "Sal",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0396",
+    "texto": "Pimenta-do-reino",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0397",
+    "texto": "Cominho",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0398",
+    "texto": "Açafrão",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0399",
+    "texto": "Páprica",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0400",
+    "texto": "Noz-moscada",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0401",
+    "texto": "Cravo",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0402",
+    "texto": "Baunilha",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0403",
+    "texto": "Gelatina em Pó",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0404",
+    "texto": "Polvilho",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0405",
+    "texto": "Amido de Milho",
+    "tema": "Comidas",
+    "subcategoria": "Bebidas e Ingredientes",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0406",
+    "texto": "Filé Oswaldo Aranha",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0407",
+    "texto": "Boeuf Bourguignon",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0408",
+    "texto": "Ratatouille",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0409",
+    "texto": "Coq au Vin",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0410",
+    "texto": "Confit de Pato",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0411",
+    "texto": "Tartare de Salmão",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0412",
+    "texto": "Carpaccio",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0413",
+    "texto": "Bruschetta",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0414",
+    "texto": "Focaccia",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0415",
+    "texto": "Ciabatta",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0416",
+    "texto": "Gnocchi",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0417",
+    "texto": "Ossobuco",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0418",
+    "texto": "Bistecca alla Fiorentina",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0419",
+    "texto": "Polenta Cremosa",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0420",
+    "texto": "Panna Cotta",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0421",
+    "texto": "Cannoli",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0422",
+    "texto": "Gelato",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0423",
+    "texto": "Ceviche Peruano",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0424",
+    "texto": "Tiradito",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0425",
+    "texto": "Lomo Saltado",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0426",
+    "texto": "Causas Rellenas",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0427",
+    "texto": "Arepas",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0428",
+    "texto": "Feijão-de-corda",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0429",
+    "texto": "Sarapatel",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0430",
+    "texto": "Buchada de Bode",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0431",
+    "texto": "Dobradinha",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0432",
+    "texto": "Rabada",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0433",
+    "texto": "Mocotó",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0434",
+    "texto": "Galinha Cabidela",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0435",
+    "texto": "Arroz de Pato",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0436",
+    "texto": "Bacalhau à Brás",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0437",
+    "texto": "Bacalhau com Natas",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0438",
+    "texto": "Pastel de Belém",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0439",
+    "texto": "Francesinha",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0440",
+    "texto": "Caldo de Mocotó",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0441",
+    "texto": "Costela no Bafo",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0442",
+    "texto": "Cupim",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0443",
+    "texto": "Maminha",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0444",
+    "texto": "Alcatra",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0445",
+    "texto": "Contrafilé",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0446",
+    "texto": "Ancho",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0447",
+    "texto": "Chorizo",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0448",
+    "texto": "T-Bone",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0449",
+    "texto": "Tomahawk",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0450",
+    "texto": "Barriga de Porco",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0451",
+    "texto": "Joelho de Porco",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0452",
+    "texto": "Cordon Bleu",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0453",
+    "texto": "Steak Tartare",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0454",
+    "texto": "Foie Gras",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0455",
+    "texto": "Escargot",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0456",
+    "texto": "Caviar",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0457",
+    "texto": "Ostras Gratinadas",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0458",
+    "texto": "Lagosta na Manteiga",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0459",
+    "texto": "Polvo à Lagareiro",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0460",
+    "texto": "Paella Valenciana",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0461",
+    "texto": "Gazpacho",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0462",
+    "texto": "Jamón Ibérico",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0463",
+    "texto": "Churrasco Grego",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0464",
+    "texto": "Kebab",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0465",
+    "texto": "Falafel",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0466",
+    "texto": "Homus",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0467",
+    "texto": "Babaganuche",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0468",
+    "texto": "Tabule",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0469",
+    "texto": "Coalhada Seca",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0470",
+    "texto": "Baklava",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0471",
+    "texto": "Moussaka",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0472",
+    "texto": "Bibimbap",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0473",
+    "texto": "Bulgogi",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0474",
+    "texto": "Kimchi",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0475",
+    "texto": "Okonomiyaki",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0476",
+    "texto": "Takoyaki",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0477",
+    "texto": "Udon",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0478",
+    "texto": "Tempura",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0479",
+    "texto": "Missoshiru",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0480",
+    "texto": "Onigiri",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0481",
+    "texto": "Curry Indiano",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0482",
+    "texto": "Naan",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0483",
+    "texto": "Samosa",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0484",
+    "texto": "Tandoori",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0485",
+    "texto": "Biryani",
+    "tema": "Comidas",
+    "subcategoria": "Gastronomia e Cortes",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "comidas-0486",
+    "texto": "Pão de Batata",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0487",
+    "texto": "Pão Australiano",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0488",
+    "texto": "Pão Sírio",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0489",
+    "texto": "Pão de Milho",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0490",
+    "texto": "Pão Sovado",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0491",
+    "texto": "Pão Doce",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0492",
+    "texto": "Rosca Doce",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0493",
+    "texto": "Sonho de Creme",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0494",
+    "texto": "Sonho de Goiabada",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0495",
+    "texto": "Bomba de Creme",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0496",
+    "texto": "Torta de Maçã",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0497",
+    "texto": "Torta de Banana",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0498",
+    "texto": "Torta de Frango com Catupiry",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0499",
+    "texto": "Empada de Palmito",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0500",
+    "texto": "Empada de Camarão",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0501",
+    "texto": "Quiche Lorraine",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0502",
+    "texto": "Folhado de Frango",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0503",
+    "texto": "Croissant de Chocolate",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0504",
+    "texto": "Joelho de Queijo e Presunto",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0505",
+    "texto": "Enroladinho de Salsicha",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0506",
+    "texto": "Pão com Mortadela",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0507",
+    "texto": "Sanduíche de Pernil",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0508",
+    "texto": "Beirute",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0509",
+    "texto": "X-Tudo",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0510",
+    "texto": "X-Bacon",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0511",
+    "texto": "X-Salada",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0512",
+    "texto": "X-Egg",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0513",
+    "texto": "Hot Dog Prensa",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0514",
+    "texto": "Batata Rústica",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0515",
+    "texto": "Batata Canoa",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0516",
+    "texto": "Polenta Frita",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "comidas-0517",
+    "texto": "Mandioca na Manteiga",
+    "tema": "Comidas",
+    "subcategoria": "Padaria e Lanches",
+    "dificuldade": "medio"
+  }
+]

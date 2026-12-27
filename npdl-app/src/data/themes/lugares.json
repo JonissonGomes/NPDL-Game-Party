@@ -1,0 +1,3670 @@
+[
+  {
+    "id": "lugares-0001",
+    "texto": "Padaria",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0002",
+    "texto": "Açougue",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0003",
+    "texto": "Supermercado",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0004",
+    "texto": "Mercadinho",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0005",
+    "texto": "Feira Livre",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0006",
+    "texto": "Farmácia",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0007",
+    "texto": "Hospital",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0008",
+    "texto": "Posto de Saúde",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0009",
+    "texto": "Consultório",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0010",
+    "texto": "Dentista",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0011",
+    "texto": "Escola",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0012",
+    "texto": "Creche",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0013",
+    "texto": "Faculdade",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0014",
+    "texto": "Universidade",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0015",
+    "texto": "Biblioteca",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0016",
+    "texto": "Livraria",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0017",
+    "texto": "Papelaria",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0018",
+    "texto": "Banco",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0019",
+    "texto": "Lotérica",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0020",
+    "texto": "Correios",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0021",
+    "texto": "Cartório",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0022",
+    "texto": "Delegacia",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0023",
+    "texto": "Corpo de Bombeiros",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0024",
+    "texto": "Prefeitura",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0025",
+    "texto": "Fórum",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0026",
+    "texto": "Igreja",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0027",
+    "texto": "Catedral",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0028",
+    "texto": "Templo",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0029",
+    "texto": "Mesquita",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0030",
+    "texto": "Sinagoga",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0031",
+    "texto": "Cemitério",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0032",
+    "texto": "Restaurante",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0033",
+    "texto": "Lanchonete",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0034",
+    "texto": "Pizzaria",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0035",
+    "texto": "Hamburgueria",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0036",
+    "texto": "Sorveteria",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0037",
+    "texto": "Cafeteria",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0038",
+    "texto": "Bar",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0039",
+    "texto": "Boteco",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0040",
+    "texto": "Churrascaria",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0041",
+    "texto": "Shopping",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0042",
+    "texto": "Loja de Roupas",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0043",
+    "texto": "Sapataria",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0044",
+    "texto": "Joalheria",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0045",
+    "texto": "Ótica",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0046",
+    "texto": "Barbearia",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0047",
+    "texto": "Salão de Beleza",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0048",
+    "texto": "Academia",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0049",
+    "texto": "Estúdio de Tatuagem",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0050",
+    "texto": "Pet Shop",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0051",
+    "texto": "Veterinário",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0052",
+    "texto": "Oficina Mecânica",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0053",
+    "texto": "Borracharia",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0054",
+    "texto": "Posto de Gasolina",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0055",
+    "texto": "Lava-rápido",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0056",
+    "texto": "Estacionamento",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0057",
+    "texto": "Hotel",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0058",
+    "texto": "Pousada",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0059",
+    "texto": "Hostel",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0060",
+    "texto": "Motel",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0061",
+    "texto": "Cinema",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0062",
+    "texto": "Teatro",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0063",
+    "texto": "Museu",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0064",
+    "texto": "Galeria de Arte",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0065",
+    "texto": "Circo",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0066",
+    "texto": "Parque de Diversões",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0067",
+    "texto": "Zoológico",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0068",
+    "texto": "Aquário",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0069",
+    "texto": "Jardim Botânico",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0070",
+    "texto": "Praça",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0071",
+    "texto": "Parque",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0072",
+    "texto": "Estádio",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0073",
+    "texto": "Ginásio",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0074",
+    "texto": "Quadra",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0075",
+    "texto": "Piscina Pública",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0076",
+    "texto": "Clube",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0077",
+    "texto": "Boate",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0078",
+    "texto": "Casa de Shows",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0079",
+    "texto": "Rodoviária",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0080",
+    "texto": "Estação de Trem",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0081",
+    "texto": "Estação de Metrô",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0082",
+    "texto": "Aeroporto",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0083",
+    "texto": "Porto",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0084",
+    "texto": "Marina",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0085",
+    "texto": "Favela",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0086",
+    "texto": "Condomínio",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0087",
+    "texto": "Prédio",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0088",
+    "texto": "Sobrado",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0089",
+    "texto": "Fazenda",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0090",
+    "texto": "Sítio",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0091",
+    "texto": "Chácara",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0092",
+    "texto": "Rancho",
+    "tema": "Lugares",
+    "subcategoria": "Cidades e Bairros",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0093",
+    "texto": "Praia",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0094",
+    "texto": "Mar",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0095",
+    "texto": "Oceano",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0096",
+    "texto": "Ilha",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0097",
+    "texto": "Arquipélago",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0098",
+    "texto": "Península",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0099",
+    "texto": "Baía",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0100",
+    "texto": "Enseada",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0101",
+    "texto": "Recife de Coral",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0102",
+    "texto": "Duna",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0103",
+    "texto": "Falésia",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0104",
+    "texto": "Manguezal",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0105",
+    "texto": "Floresta",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0106",
+    "texto": "Mata Atlântica",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0107",
+    "texto": "Floresta Amazônica",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0108",
+    "texto": "Cerrado",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0109",
+    "texto": "Caatinga",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0110",
+    "texto": "Pantanal",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0111",
+    "texto": "Pampa",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0112",
+    "texto": "Selva",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0113",
+    "texto": "Bosque",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0114",
+    "texto": "Savana",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0115",
+    "texto": "Deserto",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0116",
+    "texto": "Oásis",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0117",
+    "texto": "Tundra",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0118",
+    "texto": "Taiga",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0119",
+    "texto": "Montanha",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0120",
+    "texto": "Serra",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0121",
+    "texto": "Morro",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0122",
+    "texto": "Colina",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0123",
+    "texto": "Pico",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0124",
+    "texto": "Cordilheira",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0125",
+    "texto": "Vulcão",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0126",
+    "texto": "Cratera",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0127",
+    "texto": "Vale",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0128",
+    "texto": "Cânion",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0129",
+    "texto": "Desfiladeiro",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0130",
+    "texto": "Caverna",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0131",
+    "texto": "Gruta",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0132",
+    "texto": "Rio",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0133",
+    "texto": "Riacho",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0134",
+    "texto": "Córrego",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0135",
+    "texto": "Lago",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0136",
+    "texto": "Lagoa",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0137",
+    "texto": "Represa",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0138",
+    "texto": "Cachoeira",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0139",
+    "texto": "Queda dÁgua",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0140",
+    "texto": "Corredeira",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0141",
+    "texto": "Pântano",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0142",
+    "texto": "Geleira",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0143",
+    "texto": "Iceberg",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0144",
+    "texto": "Polo Norte",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0145",
+    "texto": "Polo Sul",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0146",
+    "texto": "Pequena Ilha",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0147",
+    "texto": "Praia Deserta",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0148",
+    "texto": "Toca",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0149",
+    "texto": "Ninho",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0150",
+    "texto": "Fundo do Mar",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0151",
+    "texto": "Abismo Oceânico",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0152",
+    "texto": "Fonte Termal",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0153",
+    "texto": "Gêiser",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0154",
+    "texto": "Planície",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0155",
+    "texto": "Planalto",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0156",
+    "texto": "Chapada",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0157",
+    "texto": "Várzea",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0158",
+    "texto": "Estuário",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0159",
+    "texto": "Delta",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0160",
+    "texto": "Foz",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0161",
+    "texto": "Nascente",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0162",
+    "texto": "Borda do Penhasco",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0163",
+    "texto": "Trilha",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0164",
+    "texto": "Clareira",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0165",
+    "texto": "Mirante",
+    "tema": "Lugares",
+    "subcategoria": "Natureza",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "lugares-0166",
+    "texto": "Rio de Janeiro",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0167",
+    "texto": "São Paulo",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0168",
+    "texto": "Belo Horizonte",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0169",
+    "texto": "Salvador",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0170",
+    "texto": "Brasília",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0171",
+    "texto": "Curitiba",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0172",
+    "texto": "Porto Alegre",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0173",
+    "texto": "Recife",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0174",
+    "texto": "Fortaleza",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0175",
+    "texto": "Manaus",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0176",
+    "texto": "Belém",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0177",
+    "texto": "Goiânia",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0178",
+    "texto": "Florianópolis",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0179",
+    "texto": "Vitória",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0180",
+    "texto": "Natal",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0181",
+    "texto": "João Pessoa",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0182",
+    "texto": "Maceió",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0183",
+    "texto": "Aracaju",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0184",
+    "texto": "Teresina",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0185",
+    "texto": "São Luís",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0186",
+    "texto": "Cuiabá",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0187",
+    "texto": "Campo Grande",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0188",
+    "texto": "Palmas",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0189",
+    "texto": "Porto Velho",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0190",
+    "texto": "Rio Branco",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0191",
+    "texto": "Macapá",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0192",
+    "texto": "Boa Vista",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0193",
+    "texto": "Copacabana",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0194",
+    "texto": "Ipanema",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0195",
+    "texto": "Cristo Redentor",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0196",
+    "texto": "Pão de Açúcar",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0197",
+    "texto": "Maracanã",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0198",
+    "texto": "Avenida Paulista",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0199",
+    "texto": "Parque Ibirapuera",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0200",
+    "texto": "Pelourinho",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0201",
+    "texto": "Ouro Preto",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0202",
+    "texto": "Tiradentes",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0203",
+    "texto": "Paraty",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0204",
+    "texto": "Búzios",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0205",
+    "texto": "Angra dos Reis",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0206",
+    "texto": "Ilhabela",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0207",
+    "texto": "Campos do Jordão",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0208",
+    "texto": "Gramado",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0209",
+    "texto": "Canela",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0210",
+    "texto": "Foz do Iguaçu",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0211",
+    "texto": "Cataratas do Iguaçu",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0212",
+    "texto": "Bonito",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0213",
+    "texto": "Fernando de Noronha",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0214",
+    "texto": "Jericoacoara",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0215",
+    "texto": "Lençóis Maranhenses",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0216",
+    "texto": "Porto de Galinhas",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0217",
+    "texto": "Maragogi",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0218",
+    "texto": "Chapada Diamantina",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0219",
+    "texto": "Chapada dos Veadeiros",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0220",
+    "texto": "Chapada dos Guimarães",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0221",
+    "texto": "Alter do Chão",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0222",
+    "texto": "Jalapão",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0223",
+    "texto": "Aparados da Serra",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0224",
+    "texto": "Monte Roraima",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0225",
+    "texto": "Pico da Neblina",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0226",
+    "texto": "Ilha do Mel",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0227",
+    "texto": "Ilha Grande",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0228",
+    "texto": "Praia do Forte",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0229",
+    "texto": "Praia da Pipa",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0230",
+    "texto": "Balneário Camboriú",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0231",
+    "texto": "Blumenau",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0232",
+    "texto": "Petrópolis",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0233",
+    "texto": "Holambra",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0234",
+    "texto": "Aparecida",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0235",
+    "texto": "Juazeiro do Norte",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0236",
+    "texto": "Olinda",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0237",
+    "texto": "São João del-Rei",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0238",
+    "texto": "Congonhas",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0239",
+    "texto": "Beto Carrero",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0240",
+    "texto": "Hopi Hari",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0241",
+    "texto": "Santuário do Caraça",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0242",
+    "texto": "Inhotim",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0243",
+    "texto": "MASP",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0244",
+    "texto": "Teatro Amazonas",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0245",
+    "texto": "Elevador Lacerda",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0246",
+    "texto": "Ponte Rio-Niterói",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0247",
+    "texto": "Estádio do Morumbi",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0248",
+    "texto": "Arena Corinthians",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0249",
+    "texto": "Mineirão",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0250",
+    "texto": "Beira-Rio",
+    "tema": "Lugares",
+    "subcategoria": "Brasil",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0251",
+    "texto": "Nova York",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0252",
+    "texto": "Los Angeles",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0253",
+    "texto": "Miami",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0254",
+    "texto": "Orlando",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0255",
+    "texto": "Las Vegas",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0256",
+    "texto": "Chicago",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0257",
+    "texto": "San Francisco",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0258",
+    "texto": "Washington",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0259",
+    "texto": "Toronto",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0260",
+    "texto": "Vancouver",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0261",
+    "texto": "Cidade do México",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0262",
+    "texto": "Cancún",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0263",
+    "texto": "Buenos Aires",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0264",
+    "texto": "Bariloche",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0265",
+    "texto": "Santiago",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0266",
+    "texto": "Montevidéu",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0267",
+    "texto": "Lima",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0268",
+    "texto": "Cusco",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0269",
+    "texto": "Machu Picchu",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0270",
+    "texto": "Bogotá",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0271",
+    "texto": "Cartagena",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0272",
+    "texto": "Havana",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0273",
+    "texto": "Paris",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0274",
+    "texto": "Londres",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0275",
+    "texto": "Madri",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0276",
+    "texto": "Barcelona",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0277",
+    "texto": "Lisboa",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0278",
+    "texto": "Roma",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0279",
+    "texto": "Veneza",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0280",
+    "texto": "Florença",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0281",
+    "texto": "Milão",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0282",
+    "texto": "Berlim",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0283",
+    "texto": "Munique",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0284",
+    "texto": "Amsterdã",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0285",
+    "texto": "Bruxelas",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0286",
+    "texto": "Zurique",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0287",
+    "texto": "Genebra",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0288",
+    "texto": "Viena",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0289",
+    "texto": "Praga",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0290",
+    "texto": "Budapeste",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0291",
+    "texto": "Atenas",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0292",
+    "texto": "Istambul",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0293",
+    "texto": "Moscou",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0294",
+    "texto": "São Petersburgo",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0295",
+    "texto": "Cairo",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0296",
+    "texto": "Marraquexe",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0297",
+    "texto": "Cidade do Cabo",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0298",
+    "texto": "Nairobi",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0299",
+    "texto": "Tóquio",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0300",
+    "texto": "Quioto",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0301",
+    "texto": "Osaka",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0302",
+    "texto": "Seul",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0303",
+    "texto": "Pequim",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0304",
+    "texto": "Xangai",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0305",
+    "texto": "Hong Kong",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0306",
+    "texto": "Bangkok",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0307",
+    "texto": "Singapura",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0308",
+    "texto": "Bali",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0309",
+    "texto": "Nova Déli",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0310",
+    "texto": "Mumbai",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0311",
+    "texto": "Dubai",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0312",
+    "texto": "Abu Dhabi",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0313",
+    "texto": "Jerusalém",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0314",
+    "texto": "Sydney",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0315",
+    "texto": "Melbourne",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0316",
+    "texto": "Auckland",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0317",
+    "texto": "Torre Eiffel",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0318",
+    "texto": "Coliseu",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0319",
+    "texto": "Estátua da Liberdade",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0320",
+    "texto": "Big Ben",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0321",
+    "texto": "Torre de Pisa",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0322",
+    "texto": "Sagrada Família",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0323",
+    "texto": "Acrópole",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0324",
+    "texto": "Pirâmides do Egito",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0325",
+    "texto": "Esfinge",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0326",
+    "texto": "Taj Mahal",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0327",
+    "texto": "Muralha da China",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0328",
+    "texto": "Petra",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0329",
+    "texto": "Stonehenge",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0330",
+    "texto": "Angkor Wat",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0331",
+    "texto": "Monte Fuji",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0332",
+    "texto": "Monte Everest",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0333",
+    "texto": "Grand Canyon",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0334",
+    "texto": "Cataratas do Niágara",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0335",
+    "texto": "Disneylândia",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0336",
+    "texto": "Louvre",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0337",
+    "texto": "Times Square",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0338",
+    "texto": "Central Park",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0339",
+    "texto": "Ponte Golden Gate",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0340",
+    "texto": "Hollywood",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0341",
+    "texto": "Casa Branca",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0342",
+    "texto": "Vaticano",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0343",
+    "texto": "Muro de Berlim",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0344",
+    "texto": "Chichén Itzá",
+    "tema": "Lugares",
+    "subcategoria": "Mundo e Monumentos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0345",
+    "texto": "Brasil",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0346",
+    "texto": "Argentina",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0347",
+    "texto": "Uruguai",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0348",
+    "texto": "Paraguai",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0349",
+    "texto": "Chile",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0350",
+    "texto": "Bolívia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0351",
+    "texto": "Peru",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0352",
+    "texto": "Equador",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0353",
+    "texto": "Colômbia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0354",
+    "texto": "Venezuela",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0355",
+    "texto": "Estados Unidos",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0356",
+    "texto": "Canadá",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0357",
+    "texto": "México",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0358",
+    "texto": "Cuba",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0359",
+    "texto": "Jamaica",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0360",
+    "texto": "Costa Rica",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0361",
+    "texto": "Panamá",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0362",
+    "texto": "Portugal",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0363",
+    "texto": "Espanha",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0364",
+    "texto": "França",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0365",
+    "texto": "Itália",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0366",
+    "texto": "Alemanha",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0367",
+    "texto": "Reino Unido",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0368",
+    "texto": "Inglaterra",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0369",
+    "texto": "Escócia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0370",
+    "texto": "Irlanda",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0371",
+    "texto": "Holanda",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0372",
+    "texto": "Bélgica",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0373",
+    "texto": "Suíça",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0374",
+    "texto": "Áustria",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0375",
+    "texto": "Polônia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0376",
+    "texto": "República Tcheca",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0377",
+    "texto": "Hungria",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0378",
+    "texto": "Grécia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0379",
+    "texto": "Turquia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0380",
+    "texto": "Rússia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0381",
+    "texto": "Ucrânia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0382",
+    "texto": "Suécia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0383",
+    "texto": "Noruega",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0384",
+    "texto": "Dinamarca",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0385",
+    "texto": "Finlândia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0386",
+    "texto": "Islândia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0387",
+    "texto": "Marrocos",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0388",
+    "texto": "Egito",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0389",
+    "texto": "África do Sul",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0390",
+    "texto": "Nigéria",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0391",
+    "texto": "Quênia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0392",
+    "texto": "Angola",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0393",
+    "texto": "Moçambique",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0394",
+    "texto": "Cabo Verde",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0395",
+    "texto": "Japão",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0396",
+    "texto": "China",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0397",
+    "texto": "Coreia do Sul",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0398",
+    "texto": "Índia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0399",
+    "texto": "Tailândia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0400",
+    "texto": "Vietnã",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0401",
+    "texto": "Indonésia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0402",
+    "texto": "Filipinas",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0403",
+    "texto": "Austrália",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0404",
+    "texto": "Nova Zelândia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0405",
+    "texto": "Israel",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0406",
+    "texto": "Arábia Saudita",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0407",
+    "texto": "Emirados Árabes",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0408",
+    "texto": "Irã",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0409",
+    "texto": "Catar",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0410",
+    "texto": "Antártida",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0411",
+    "texto": "Groenlândia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0412",
+    "texto": "Havaí",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0413",
+    "texto": "Alasca",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0414",
+    "texto": "Califórnia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0415",
+    "texto": "Texas",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0416",
+    "texto": "Flórida",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0417",
+    "texto": "Toscana",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0418",
+    "texto": "Patagônia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0419",
+    "texto": "Sibéria",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0420",
+    "texto": "Saara",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0421",
+    "texto": "Caribe",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0422",
+    "texto": "Mediterrâneo",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0423",
+    "texto": "Escandinávia",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0424",
+    "texto": "Balcãs",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0425",
+    "texto": "Oriente Médio",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0426",
+    "texto": "Sudeste Asiático",
+    "tema": "Lugares",
+    "subcategoria": "Países e Regiões",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0427",
+    "texto": "Lua",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0428",
+    "texto": "Sol",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0429",
+    "texto": "Marte",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0430",
+    "texto": "Vênus",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0431",
+    "texto": "Mercúrio",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0432",
+    "texto": "Júpiter",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0433",
+    "texto": "Saturno",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0434",
+    "texto": "Urano",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0435",
+    "texto": "Netuno",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0436",
+    "texto": "Plutão",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0437",
+    "texto": "Via Láctea",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0438",
+    "texto": "Buraco Negro",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0439",
+    "texto": "Estação Espacial",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0440",
+    "texto": "Nave Espacial",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0441",
+    "texto": "Fábrica",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0442",
+    "texto": "Usina",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0443",
+    "texto": "Porto Espacial",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0444",
+    "texto": "Castelo",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0445",
+    "texto": "Masmorra",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0446",
+    "texto": "Torre do Mago",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0447",
+    "texto": "Laboratório Secreto",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0448",
+    "texto": "Bunker",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0449",
+    "texto": "Submarino",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0450",
+    "texto": "Navio Pirata",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0451",
+    "texto": "Ilha do Tesouro",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0452",
+    "texto": "Cidade Submersa",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0453",
+    "texto": "Atlântida",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0454",
+    "texto": "Terra do Nunca",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0455",
+    "texto": "País das Maravilhas",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0456",
+    "texto": "Hogwarts",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0457",
+    "texto": "Nárnia",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0458",
+    "texto": "Terra Média",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0459",
+    "texto": "Olimpo",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0460",
+    "texto": "Valhalla",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0461",
+    "texto": "Asgard",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0462",
+    "texto": "Wakanda",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0463",
+    "texto": "Gotham City",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0464",
+    "texto": "Metrópolis",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0465",
+    "texto": "Bikini Bottom",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0466",
+    "texto": "Springfield",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0467",
+    "texto": "Cabana na Floresta",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0468",
+    "texto": "Casa na Árvore",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0469",
+    "texto": "Casa Assombrada",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0470",
+    "texto": "Farol Isolado",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0471",
+    "texto": "Estação de Esqui",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0472",
+    "texto": "Plataforma de Petróleo",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0473",
+    "texto": "Mina Subterrânea",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0474",
+    "texto": "Túnel do Metrô",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0475",
+    "texto": "Sótão",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0476",
+    "texto": "Porão",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0477",
+    "texto": "Garagem",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0478",
+    "texto": "Quintal",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0479",
+    "texto": "Terraço",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0480",
+    "texto": "Varanda",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0481",
+    "texto": "Elevador",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0482",
+    "texto": "Escada Rolante",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0483",
+    "texto": "Sala de Aula",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0484",
+    "texto": "Sala de Cirurgia",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0485",
+    "texto": "Palco",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0486",
+    "texto": "Camarim",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0487",
+    "texto": "Bastidores",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0488",
+    "texto": "Cabine de Rádio",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0489",
+    "texto": "Torre de Controle",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0490",
+    "texto": "Pista de Pouso",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0491",
+    "texto": "Convés",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0492",
+    "texto": "Cabine do Capitão",
+    "tema": "Lugares",
+    "subcategoria": "Espaço e Fantasia",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "lugares-0493",
+    "texto": "Mirante do Pôr do Sol",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0494",
+    "texto": "Calçadão",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0495",
+    "texto": "Ciclovia",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0496",
+    "texto": "Passarela",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0497",
+    "texto": "Viaduto",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0498",
+    "texto": "Rotatória",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0499",
+    "texto": "Túnel",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0500",
+    "texto": "Pedágio",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0501",
+    "texto": "Posto Policial",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0502",
+    "texto": "Base Aérea",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0503",
+    "texto": "Porto Pesqueiro",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0504",
+    "texto": "Cais do Porto",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0505",
+    "texto": "Farol da Barra",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0506",
+    "texto": "Píer",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0507",
+    "texto": "Trapiche",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0508",
+    "texto": "Deck de Madeira",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0509",
+    "texto": "Quiosque de Praia",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0510",
+    "texto": "Barraca de Pastel",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0511",
+    "texto": "Banca de Jornal",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0512",
+    "texto": "Loja de Conveniência",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0513",
+    "texto": "Galeria Comercial",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0514",
+    "texto": "Calçadão do Centro",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0515",
+    "texto": "Feira de Artesanato",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0516",
+    "texto": "Mercado Municipal",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0517",
+    "texto": "Ceasa",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0518",
+    "texto": "Rodoviária Interestadual",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0519",
+    "texto": "Terminal de Ônibus",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0520",
+    "texto": "Ponto de Táxi",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0521",
+    "texto": "Heliponto",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0522",
+    "texto": "Autódromo",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0523",
+    "texto": "Kartódromo",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "lugares-0524",
+    "texto": "Hipódromo",
+    "tema": "Lugares",
+    "subcategoria": "Locais e Pontos",
+    "dificuldade": "medio"
+  }
+]

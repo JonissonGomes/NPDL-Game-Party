@@ -1,0 +1,3621 @@
+[
+  {
+    "id": "profissoes-0001",
+    "texto": "Médico",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0002",
+    "texto": "Enfermeiro",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0003",
+    "texto": "Técnico de Enfermagem",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0004",
+    "texto": "Dentista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0005",
+    "texto": "Ortodontista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0006",
+    "texto": "Fisioterapeuta",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0007",
+    "texto": "Psicólogo",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0008",
+    "texto": "Psiquiatra",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0009",
+    "texto": "Nutricionista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0010",
+    "texto": "Fonoaudiólogo",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0011",
+    "texto": "Farmacêutico",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0012",
+    "texto": "Biomédico",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0013",
+    "texto": "Veterinário",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0014",
+    "texto": "Paramédico",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0015",
+    "texto": "Socorrista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0016",
+    "texto": "Parteira",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0017",
+    "texto": "Doula",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0018",
+    "texto": "Cardiologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0019",
+    "texto": "Pediatra",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0020",
+    "texto": "Dermatologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0021",
+    "texto": "Oftalmologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0022",
+    "texto": "Ortopedista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0023",
+    "texto": "Neurologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0024",
+    "texto": "Cirurgião",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0025",
+    "texto": "Anestesista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0026",
+    "texto": "Ginecologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0027",
+    "texto": "Urologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0028",
+    "texto": "Oncologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0029",
+    "texto": "Geriatra",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0030",
+    "texto": "Endocrinologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0031",
+    "texto": "Radiologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0032",
+    "texto": "Patologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0033",
+    "texto": "Quiropraxista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0034",
+    "texto": "Acupunturista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0035",
+    "texto": "Terapeuta Ocupacional",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0036",
+    "texto": "Optometrista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0037",
+    "texto": "Podólogo",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0038",
+    "texto": "Massoterapeuta",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0039",
+    "texto": "Instrumentador Cirúrgico",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0040",
+    "texto": "Maqueiro",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0041",
+    "texto": "Agente Comunitário",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0042",
+    "texto": "Sanitarista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0043",
+    "texto": "Toxicologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0044",
+    "texto": "Geneticista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0045",
+    "texto": "Imunologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0046",
+    "texto": "Infectologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0047",
+    "texto": "Nefrologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0048",
+    "texto": "Pneumologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0049",
+    "texto": "Reumatologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0050",
+    "texto": "Hematologista",
+    "tema": "Profissões",
+    "subcategoria": "Saúde",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0051",
+    "texto": "Professor",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0052",
+    "texto": "Pedagogo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0053",
+    "texto": "Diretor Escolar",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0054",
+    "texto": "Coordenador",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0055",
+    "texto": "Orientador Educacional",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0056",
+    "texto": "Monitor",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0057",
+    "texto": "Bibliotecário",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0058",
+    "texto": "Arquivista",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0059",
+    "texto": "Historiador",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0060",
+    "texto": "Geógrafo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0061",
+    "texto": "Biólogo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0062",
+    "texto": "Químico",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0063",
+    "texto": "Físico",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0064",
+    "texto": "Matemático",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0065",
+    "texto": "Astrônomo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0066",
+    "texto": "Geólogo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0067",
+    "texto": "Paleontólogo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0068",
+    "texto": "Arqueólogo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0069",
+    "texto": "Antropólogo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0070",
+    "texto": "Sociólogo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0071",
+    "texto": "Filósofo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0072",
+    "texto": "Linguista",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0073",
+    "texto": "Tradutor",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0074",
+    "texto": "Intérprete",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0075",
+    "texto": "Pesquisador",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0076",
+    "texto": "Cientista",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0077",
+    "texto": "Meteorologista",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0078",
+    "texto": "Oceanógrafo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0079",
+    "texto": "Ecólogo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0080",
+    "texto": "Botânico",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0081",
+    "texto": "Zoólogo",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0082",
+    "texto": "Microbiologista",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0083",
+    "texto": "Astrofísico",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0084",
+    "texto": "Estatístico",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0085",
+    "texto": "Economista",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0086",
+    "texto": "Cientista Político",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0087",
+    "texto": "Professor de Educação Física",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0088",
+    "texto": "Professor de Música",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0089",
+    "texto": "Professor de Inglês",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0090",
+    "texto": "Instrutor de Auto-escola",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0091",
+    "texto": "Tutor",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0092",
+    "texto": "Reitor",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0093",
+    "texto": "Inspetor Escolar",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0094",
+    "texto": "Merendeira",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0095",
+    "texto": "Bedel",
+    "tema": "Profissões",
+    "subcategoria": "Educação e Ciência",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0096",
+    "texto": "Programador",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0097",
+    "texto": "Desenvolvedor",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0098",
+    "texto": "Engenheiro de Software",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0099",
+    "texto": "Analista de Sistemas",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0100",
+    "texto": "Cientista de Dados",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0101",
+    "texto": "Engenheiro de Dados",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0102",
+    "texto": "DevOps",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0103",
+    "texto": "Designer UX",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0104",
+    "texto": "Designer UI",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0105",
+    "texto": "Web Designer",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0106",
+    "texto": "Administrador de Redes",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0107",
+    "texto": "Técnico de Informática",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0108",
+    "texto": "Suporte Técnico",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0109",
+    "texto": "Testador de Software",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0110",
+    "texto": "Arquiteto de Soluções",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0111",
+    "texto": "Gerente de Produto",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0112",
+    "texto": "Scrum Master",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0113",
+    "texto": "Especialista em Segurança",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0114",
+    "texto": "Hacker Ético",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0115",
+    "texto": "Engenheiro Civil",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0116",
+    "texto": "Engenheiro Elétrico",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0117",
+    "texto": "Engenheiro Mecânico",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0118",
+    "texto": "Engenheiro Químico",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0119",
+    "texto": "Engenheiro de Produção",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0120",
+    "texto": "Engenheiro Ambiental",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0121",
+    "texto": "Engenheiro Agrônomo",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0122",
+    "texto": "Engenheiro Florestal",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0123",
+    "texto": "Engenheiro Naval",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0124",
+    "texto": "Engenheiro Aeronáutico",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0125",
+    "texto": "Engenheiro de Minas",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0126",
+    "texto": "Engenheiro de Materiais",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0127",
+    "texto": "Engenheiro Mecatrônico",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0128",
+    "texto": "Engenheiro Biomédico",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0129",
+    "texto": "Arquiteto",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0130",
+    "texto": "Urbanista",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0131",
+    "texto": "Paisagista",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0132",
+    "texto": "Topógrafo",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0133",
+    "texto": "Desenhista Técnico",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0134",
+    "texto": "Agrimensor",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0135",
+    "texto": "Técnico em Eletrônica",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0136",
+    "texto": "Técnico em Telecomunicações",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0137",
+    "texto": "Operador de Drone",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0138",
+    "texto": "Desenvolvedor de Jogos",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0139",
+    "texto": "Animador 3D",
+    "tema": "Profissões",
+    "subcategoria": "Tecnologia e Engenharia",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0140",
+    "texto": "Vendedor",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0141",
+    "texto": "Caixa",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0142",
+    "texto": "Repositor",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0143",
+    "texto": "Gerente de Loja",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0144",
+    "texto": "Atendente",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0145",
+    "texto": "Recepcionista",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0146",
+    "texto": "Secretário",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0147",
+    "texto": "Auxiliar Administrativo",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0148",
+    "texto": "Assistente Financeiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0149",
+    "texto": "Contador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0150",
+    "texto": "Auditor",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0151",
+    "texto": "Bancário",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0152",
+    "texto": "Corretor de Imóveis",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0153",
+    "texto": "Corretor de Seguros",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0154",
+    "texto": "Leiloeiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0155",
+    "texto": "Despachante",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0156",
+    "texto": "Agente de Viagens",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0157",
+    "texto": "Guia Turístico",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0158",
+    "texto": "Hoteleiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0159",
+    "texto": "Camareira",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0160",
+    "texto": "Concierge",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0161",
+    "texto": "Porteiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0162",
+    "texto": "Zelador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0163",
+    "texto": "Síndico",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0164",
+    "texto": "Faxineiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0165",
+    "texto": "Diarista",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0166",
+    "texto": "Jardineiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0167",
+    "texto": "Piscineiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0168",
+    "texto": "Lavador de Carros",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0169",
+    "texto": "Frentista",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0170",
+    "texto": "Manobrista",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0171",
+    "texto": "Motorista",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0172",
+    "texto": "Motorista de Aplicativo",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0173",
+    "texto": "Taxista",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0174",
+    "texto": "Caminhoneiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0175",
+    "texto": "Motoboy",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0176",
+    "texto": "Entregador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0177",
+    "texto": "Carteiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0178",
+    "texto": "Cobrador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0179",
+    "texto": "Maquinista",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0180",
+    "texto": "Piloto de Avião",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0181",
+    "texto": "Comissário de Bordo",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0182",
+    "texto": "Controlador de Voo",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0183",
+    "texto": "Capitão de Navio",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0184",
+    "texto": "Marinheiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0185",
+    "texto": "Pescador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0186",
+    "texto": "Estivador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0187",
+    "texto": "Pedreiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0188",
+    "texto": "Servente",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0189",
+    "texto": "Pintor",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0190",
+    "texto": "Eletricista",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0191",
+    "texto": "Encanador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0192",
+    "texto": "Marceneiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0193",
+    "texto": "Carpinteiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0194",
+    "texto": "Serralheiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0195",
+    "texto": "Vidraceiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0196",
+    "texto": "Gesseiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0197",
+    "texto": "Azulejista",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0198",
+    "texto": "Soldador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0199",
+    "texto": "Mecânico",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0200",
+    "texto": "Funileiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0201",
+    "texto": "Borracheiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0202",
+    "texto": "Chaveiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0203",
+    "texto": "Sapateiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0204",
+    "texto": "Alfaiate",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0205",
+    "texto": "Costureira",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0206",
+    "texto": "Bordadeira",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0207",
+    "texto": "Lavadeira",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0208",
+    "texto": "Passadeira",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0209",
+    "texto": "Cabeleireiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0210",
+    "texto": "Barbeiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0211",
+    "texto": "Manicure",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0212",
+    "texto": "Pedicure",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0213",
+    "texto": "Maquiador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0214",
+    "texto": "Esteticista",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0215",
+    "texto": "Depiladora",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0216",
+    "texto": "Tatuador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0217",
+    "texto": "Body Piercer",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0218",
+    "texto": "Dog Walker",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0219",
+    "texto": "Adestrador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0220",
+    "texto": "Tosador",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0221",
+    "texto": "Coveiro",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0222",
+    "texto": "Florista",
+    "tema": "Profissões",
+    "subcategoria": "Comércio, Serviços e Ofícios",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0223",
+    "texto": "Chef de Cozinha",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0224",
+    "texto": "Cozinheiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0225",
+    "texto": "Auxiliar de Cozinha",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0226",
+    "texto": "Padeiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0227",
+    "texto": "Confeiteiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0228",
+    "texto": "Chocolatier",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0229",
+    "texto": "Pizzaiolo",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0230",
+    "texto": "Sushiman",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0231",
+    "texto": "Churrasqueiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0232",
+    "texto": "Açougueiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0233",
+    "texto": "Peixeiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0234",
+    "texto": "Bartender",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0235",
+    "texto": "Barista",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0236",
+    "texto": "Sommelier",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0237",
+    "texto": "Garçom",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0238",
+    "texto": "Garçonete",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0239",
+    "texto": "Maître",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0240",
+    "texto": "Copeiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0241",
+    "texto": "Salgadeiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0242",
+    "texto": "Doceiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0243",
+    "texto": "Sorveteiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0244",
+    "texto": "Agricultor",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0245",
+    "texto": "Lavrador",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0246",
+    "texto": "Fazendeiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0247",
+    "texto": "Pecuarista",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0248",
+    "texto": "Vaqueiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0249",
+    "texto": "Peão",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0250",
+    "texto": "Apicultor",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0251",
+    "texto": "Horticultor",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0252",
+    "texto": "Floricultor",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0253",
+    "texto": "Cafeicultor",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0254",
+    "texto": "Viticultor",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0255",
+    "texto": "Tratorista",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0256",
+    "texto": "Zootecnista",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0257",
+    "texto": "Técnico Agrícola",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0258",
+    "texto": "Madeireiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0259",
+    "texto": "Seringueiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0260",
+    "texto": "Garimpeiro",
+    "tema": "Profissões",
+    "subcategoria": "Gastronomia e Agro",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "profissoes-0261",
+    "texto": "Ator",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0262",
+    "texto": "Atriz",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0263",
+    "texto": "Diretor de Cinema",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0264",
+    "texto": "Roteirista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0265",
+    "texto": "Produtor Cultural",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0266",
+    "texto": "Cinegrafista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0267",
+    "texto": "Fotógrafo",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0268",
+    "texto": "Editor de Vídeo",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0269",
+    "texto": "Sonoplasta",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0270",
+    "texto": "Iluminador",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0271",
+    "texto": "Cenógrafo",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0272",
+    "texto": "Figurinista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0273",
+    "texto": "Maquiador Artístico",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0274",
+    "texto": "Dublê",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0275",
+    "texto": "Dublador",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0276",
+    "texto": "Locutor",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0277",
+    "texto": "Radialista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0278",
+    "texto": "Jornalista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0279",
+    "texto": "Repórter",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0280",
+    "texto": "Apresentador",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0281",
+    "texto": "Âncora",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0282",
+    "texto": "Colunista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0283",
+    "texto": "Crítico de Arte",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0284",
+    "texto": "Escritor",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0285",
+    "texto": "Poeta",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0286",
+    "texto": "Romancista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0287",
+    "texto": "Cartunista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0288",
+    "texto": "Ilustrador",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0289",
+    "texto": "Pintor Artístico",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0290",
+    "texto": "Escultor",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0291",
+    "texto": "Grafiteiro",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0292",
+    "texto": "Músico",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0293",
+    "texto": "Cantor",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0294",
+    "texto": "Compositor",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0295",
+    "texto": "Maestro",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0296",
+    "texto": "DJ",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0297",
+    "texto": "Baterista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0298",
+    "texto": "Guitarrista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0299",
+    "texto": "Pianista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0300",
+    "texto": "Violinista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0301",
+    "texto": "Dançarino",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0302",
+    "texto": "Coreógrafo",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0303",
+    "texto": "Bailarino",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0304",
+    "texto": "Malabarista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0305",
+    "texto": "Palhaço",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0306",
+    "texto": "Mágico",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0307",
+    "texto": "Trapezista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0308",
+    "texto": "Equilibrista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0309",
+    "texto": "Publicitário",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0310",
+    "texto": "Redator",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0311",
+    "texto": "Social Media",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0312",
+    "texto": "Influenciador Digital",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0313",
+    "texto": "Streamer",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0314",
+    "texto": "Youtuber",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0315",
+    "texto": "Modelo",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0316",
+    "texto": "Estilista",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0317",
+    "texto": "Personal Stylist",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0318",
+    "texto": "Advogado",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0319",
+    "texto": "Juiz",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0320",
+    "texto": "Promotor",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0321",
+    "texto": "Defensor Público",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0322",
+    "texto": "Delegado",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0323",
+    "texto": "Escrivão",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0324",
+    "texto": "Oficial de Justiça",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0325",
+    "texto": "Perito Criminal",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0326",
+    "texto": "Policial Militar",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0327",
+    "texto": "Policial Civil",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0328",
+    "texto": "Policial Federal",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0329",
+    "texto": "Bombeiro",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0330",
+    "texto": "Guarda Municipal",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0331",
+    "texto": "Vigilante",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0332",
+    "texto": "Segurança",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0333",
+    "texto": "Detetive Particular",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0334",
+    "texto": "Salva-vidas",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0335",
+    "texto": "Soldado",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0336",
+    "texto": "Sargento",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0337",
+    "texto": "Capitão",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0338",
+    "texto": "General",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0339",
+    "texto": "Almirante",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0340",
+    "texto": "Brigadeiro Militar",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0341",
+    "texto": "Diplomata",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0342",
+    "texto": "Embaixador",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0343",
+    "texto": "Vereador",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0344",
+    "texto": "Prefeito",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0345",
+    "texto": "Deputado",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0346",
+    "texto": "Senador",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0347",
+    "texto": "Governador",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0348",
+    "texto": "Presidente",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0349",
+    "texto": "Ministro",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0350",
+    "texto": "Padre",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0351",
+    "texto": "Pastor",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0352",
+    "texto": "Freira",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0353",
+    "texto": "Rabino",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0354",
+    "texto": "Imã",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0355",
+    "texto": "Monge",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0356",
+    "texto": "Babalaô",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0357",
+    "texto": "Astrólogo",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0358",
+    "texto": "Tarólogo",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0359",
+    "texto": "Árbitro",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0360",
+    "texto": "Técnico Esportivo",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0361",
+    "texto": "Preparador Físico",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0362",
+    "texto": "Personal Trainer",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0363",
+    "texto": "Caddie",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0364",
+    "texto": "Pescador Esportivo",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0365",
+    "texto": "Instrutor de Mergulho",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0366",
+    "texto": "Instrutor de Paraquedismo",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0367",
+    "texto": "Guia de Montanha",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0368",
+    "texto": "Espeleólogo",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0369",
+    "texto": "Mergulhador Profissional",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0370",
+    "texto": "Limpa-vidros de Prédio",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0371",
+    "texto": "Operador de Guindaste",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0372",
+    "texto": "Lixeiro",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0373",
+    "texto": "Gari",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0374",
+    "texto": "Reciclador",
+    "tema": "Profissões",
+    "subcategoria": "Arte, Mídia, Direito e Segurança",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0375",
+    "texto": "Analista de Marketing",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0376",
+    "texto": "Gestor de Tráfego",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0377",
+    "texto": "Copywriter",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0378",
+    "texto": "Community Manager",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0379",
+    "texto": "Produtor de Conteúdo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0380",
+    "texto": "Podcaster",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0381",
+    "texto": "Videomaker",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0382",
+    "texto": "Motion Designer",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0383",
+    "texto": "Colorista",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0384",
+    "texto": "Mixador de Áudio",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0385",
+    "texto": "Técnico de Som",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0386",
+    "texto": "Operador de Câmera",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0387",
+    "texto": "Diretor de Fotografia",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0388",
+    "texto": "Diretor de Arte",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0389",
+    "texto": "Diretor Executivo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0390",
+    "texto": "CEO",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0391",
+    "texto": "CFO",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0392",
+    "texto": "CTO",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0393",
+    "texto": "Gerente de Projetos",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0394",
+    "texto": "Analista de RH",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0395",
+    "texto": "Recrutador",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0396",
+    "texto": "Headhunter",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0397",
+    "texto": "Coach de Carreira",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0398",
+    "texto": "Consultor Financeiro",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0399",
+    "texto": "Planejador Financeiro",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0400",
+    "texto": "Assessor de Investimentos",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0401",
+    "texto": "Corretor da Bolsa",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0402",
+    "texto": "Trader",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0403",
+    "texto": "Econometrista",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0404",
+    "texto": "Atuário",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0405",
+    "texto": "Perito Contábil",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0406",
+    "texto": "Analista Fiscal",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0407",
+    "texto": "Despachante Aduaneiro",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0408",
+    "texto": "Comissário de Despacho",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0409",
+    "texto": "Agente Marítimo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0410",
+    "texto": "Prático de Navio",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0411",
+    "texto": "Comandante de Navio",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0412",
+    "texto": "Imediato",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0413",
+    "texto": "Chefe de Máquinas",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0414",
+    "texto": "Oficial de Náutica",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0415",
+    "texto": "Aeromoça",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0416",
+    "texto": "Despachante de Voo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0417",
+    "texto": "Mecânico de Aeronaves",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0418",
+    "texto": "Engenheiro de Voo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0419",
+    "texto": "Astronauta",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0420",
+    "texto": "Cosmonauta",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0421",
+    "texto": "Controlador de Tráfego",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0422",
+    "texto": "Guarda de Trânsito",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0423",
+    "texto": "Agente Penitenciário",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0424",
+    "texto": "Carcereiro",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0425",
+    "texto": "Investigador de Polícia",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0426",
+    "texto": "Papiloscopista",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0427",
+    "texto": "Médico Legista",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0428",
+    "texto": "Auxiliar de Necropsia",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0429",
+    "texto": "Tanatopraxista",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0430",
+    "texto": "Embalsamador",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0431",
+    "texto": "Agente Funerário",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0432",
+    "texto": "Paisagista Urbano",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0433",
+    "texto": "Arborista",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0434",
+    "texto": "Botânico de Campo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0435",
+    "texto": "Guarda Florestal",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0436",
+    "texto": "Bombeiro Florestal",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0437",
+    "texto": "Guia de Ecoturismo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0438",
+    "texto": "Guia de Safari",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0439",
+    "texto": "Instrutor de Surf",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0440",
+    "texto": "Instrutor de Skate",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0441",
+    "texto": "Instrutor de Yoga",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0442",
+    "texto": "Instrutor de Pilates",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0443",
+    "texto": "Professor de Dança",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0444",
+    "texto": "Coreógrafo de Teatro",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0445",
+    "texto": "Diretor Musical",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0446",
+    "texto": "Regente de Coral",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0447",
+    "texto": "Afinador de Piano",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0448",
+    "texto": "Luthier",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0449",
+    "texto": "Restaurador de Arte",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0450",
+    "texto": "Conservador de Museu",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0451",
+    "texto": "Curador de Exposição",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0452",
+    "texto": "Leiloeiro de Arte",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0453",
+    "texto": "Avaliador de Imóveis",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0454",
+    "texto": "Vistoriador",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0455",
+    "texto": "Inspetor de Qualidade",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0456",
+    "texto": "Técnico de Segurança do Trabalho",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0457",
+    "texto": "Engenheiro de Segurança",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0458",
+    "texto": "Ergonomista",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0459",
+    "texto": "Fonoaudiólogo Clínico",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0460",
+    "texto": "Terapeuta Familiar",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0461",
+    "texto": "Psicopedagogo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0462",
+    "texto": "Neuropsicólogo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0463",
+    "texto": "Arteterapeuta",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0464",
+    "texto": "Musicoterapeuta",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0465",
+    "texto": "Equoterapeuta",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0466",
+    "texto": "Doula de Parto",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0467",
+    "texto": "Consultora de Amamentação",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0468",
+    "texto": "Cuidador de Idosos",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0469",
+    "texto": "Babá",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0470",
+    "texto": "Governanta",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0471",
+    "texto": "Mordomo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0472",
+    "texto": "Chofer",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0473",
+    "texto": "Motorista Particular",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0474",
+    "texto": "Segurança Pessoal",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0475",
+    "texto": "Guarda-costas",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0476",
+    "texto": "Bombeiro Civil",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0477",
+    "texto": "Brigadista",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0478",
+    "texto": "Socorrista do SAMU",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0479",
+    "texto": "Condutor de Ambulância",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0480",
+    "texto": "Operador de Telemarketing",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0481",
+    "texto": "Atendente de SAC",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0482",
+    "texto": "Ouvidor",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0483",
+    "texto": "Mediador de Conflitos",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0484",
+    "texto": "Árbitro Comercial",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0485",
+    "texto": "Tabelião",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0486",
+    "texto": "Escrevente",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0487",
+    "texto": "Registrador Civil",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0488",
+    "texto": "Tradutor Juramentado",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0489",
+    "texto": "Intérprete de Libras",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0490",
+    "texto": "Audiodescritor",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0491",
+    "texto": "Legendador",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0492",
+    "texto": "Revisor de Texto",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0493",
+    "texto": "Editor de Livros",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0494",
+    "texto": "Diagramador",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0495",
+    "texto": "Tipógrafo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0496",
+    "texto": "Encadernador",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0497",
+    "texto": "Impressor Gráfico",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0498",
+    "texto": "Serígrafo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0499",
+    "texto": "Operador de CNC",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0500",
+    "texto": "Torneiro Mecânico",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0501",
+    "texto": "Fresador",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0502",
+    "texto": "Caldeireiro",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0503",
+    "texto": "Encanador Industrial",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0504",
+    "texto": "Eletricista de Alta Tensão",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0505",
+    "texto": "Instalador de Painel Solar",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0506",
+    "texto": "Técnico em Refrigeração",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0507",
+    "texto": "Técnico de Ar-condicionado",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0508",
+    "texto": "Montador de Móveis",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0509",
+    "texto": "Instalador de Drywall",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0510",
+    "texto": "Vidraceiro Automotivo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0511",
+    "texto": "Funileiro Automotivo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0512",
+    "texto": "Pintor Automotivo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0513",
+    "texto": "Eletricista Automotivo",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0514",
+    "texto": "Alinhador de Direção",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0515",
+    "texto": "Lavador de Estofados",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0516",
+    "texto": "Dedetizador",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "profissoes-0517",
+    "texto": "Desentupidor",
+    "tema": "Profissões",
+    "subcategoria": "Diversas Áreas",
+    "dificuldade": "medio"
+  }
+]

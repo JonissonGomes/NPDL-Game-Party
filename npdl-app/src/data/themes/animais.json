@@ -1,0 +1,3852 @@
+[
+  {
+    "id": "animais-0001",
+    "texto": "Cachorro",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0002",
+    "texto": "Gato",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0003",
+    "texto": "Leão",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0004",
+    "texto": "Tigre",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0005",
+    "texto": "Elefante",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0006",
+    "texto": "Girafa",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0007",
+    "texto": "Zebra",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0008",
+    "texto": "Hipopótamo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0009",
+    "texto": "Rinoceronte",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0010",
+    "texto": "Macaco",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0011",
+    "texto": "Gorila",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0012",
+    "texto": "Chimpanzé",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0013",
+    "texto": "Orangotango",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0014",
+    "texto": "Urso Polar",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0015",
+    "texto": "Urso Panda",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0016",
+    "texto": "Urso Pardo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0017",
+    "texto": "Lobo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0018",
+    "texto": "Raposa",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0019",
+    "texto": "Coiote",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0020",
+    "texto": "Chacal",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0021",
+    "texto": "Hiena",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0022",
+    "texto": "Onça-pintada",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0023",
+    "texto": "Puma",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0024",
+    "texto": "Leopardo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0025",
+    "texto": "Guepardo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0026",
+    "texto": "Lince",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0027",
+    "texto": "Cavalo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0028",
+    "texto": "Égua",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0029",
+    "texto": "Potro",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0030",
+    "texto": "Burro",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0031",
+    "texto": "Jumento",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0032",
+    "texto": "Mula",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0033",
+    "texto": "Vaca",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0034",
+    "texto": "Boi",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0035",
+    "texto": "Touro",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0036",
+    "texto": "Bezerro",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0037",
+    "texto": "Búfalo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0038",
+    "texto": "Porco",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0039",
+    "texto": "Javali",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0040",
+    "texto": "Ovelha",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0041",
+    "texto": "Carneiro",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0042",
+    "texto": "Cabra",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0043",
+    "texto": "Bode",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0044",
+    "texto": "Coelho",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0045",
+    "texto": "Lebre",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0046",
+    "texto": "Hamster",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0047",
+    "texto": "Porquinho-da-índia",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0048",
+    "texto": "Rato",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0049",
+    "texto": "Camundongo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0050",
+    "texto": "Esquilo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0051",
+    "texto": "Castor",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0052",
+    "texto": "Capivara",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0053",
+    "texto": "Paca",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0054",
+    "texto": "Cutia",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0055",
+    "texto": "Tamanduá-bandeira",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0056",
+    "texto": "Tatu",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0057",
+    "texto": "Bicho-preguiça",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0058",
+    "texto": "Preguiça",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0059",
+    "texto": "Canguru",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0060",
+    "texto": "Coala",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0061",
+    "texto": "Ornitorrinco",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0062",
+    "texto": "Gambá",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0063",
+    "texto": "Ouriço",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0064",
+    "texto": "Porco-espinho",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0065",
+    "texto": "Morcego",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0066",
+    "texto": "Foca",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0067",
+    "texto": "Leão-marinho",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0068",
+    "texto": "Morsa",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0069",
+    "texto": "Baleia Azul",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0070",
+    "texto": "Baleia Jubarte",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0071",
+    "texto": "Orca",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0072",
+    "texto": "Golfinho",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0073",
+    "texto": "Boto-cor-de-rosa",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0074",
+    "texto": "Peixe-boi",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0075",
+    "texto": "Camelo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0076",
+    "texto": "Dromedário",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0077",
+    "texto": "Lhama",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0078",
+    "texto": "Alpaca",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0079",
+    "texto": "Veado",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0080",
+    "texto": "Cervo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0081",
+    "texto": "Alce",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0082",
+    "texto": "Rena",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0083",
+    "texto": "Antílope",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0084",
+    "texto": "Gazela",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0085",
+    "texto": "Gnu",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0086",
+    "texto": "Suricato",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0087",
+    "texto": "Mangusto",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0088",
+    "texto": "Furão",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0089",
+    "texto": "Texugo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0090",
+    "texto": "Lontra",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0091",
+    "texto": "Ariranha",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0092",
+    "texto": "Guaxinim",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0093",
+    "texto": "Mico-leão-dourado",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0094",
+    "texto": "Bugio",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0095",
+    "texto": "Sagui",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0096",
+    "texto": "Babuíno",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0097",
+    "texto": "Mandril",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0098",
+    "texto": "Lêmure",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0099",
+    "texto": "Anta",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0100",
+    "texto": "Quati",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0101",
+    "texto": "Jaguatirica",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0102",
+    "texto": "Gato-maracajá",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0103",
+    "texto": "Cachorro-do-mato",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0104",
+    "texto": "Lobo-guará",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0105",
+    "texto": "Vombate",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0106",
+    "texto": "Diabo-da-tasmânia",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0107",
+    "texto": "Tamanduá-mirim",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0108",
+    "texto": "Tatu-bola",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0109",
+    "texto": "Toupeira",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0110",
+    "texto": "Musaranho",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0111",
+    "texto": "Chinchila",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0112",
+    "texto": "Gerbil",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0113",
+    "texto": "Marmota",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0114",
+    "texto": "Doninha",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0115",
+    "texto": "Marta",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0116",
+    "texto": "Visom",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0117",
+    "texto": "Glutão",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0118",
+    "texto": "Okapi",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0119",
+    "texto": "Íbex",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0120",
+    "texto": "Camurça",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0121",
+    "texto": "Iaques",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0122",
+    "texto": "Bisão",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0123",
+    "texto": "Javali-africano",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0124",
+    "texto": "Facóquero",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0125",
+    "texto": "Pangolim",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0126",
+    "texto": "Tarsius",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0127",
+    "texto": "Aie-aie",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0128",
+    "texto": "Narval",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0129",
+    "texto": "Beluga",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0130",
+    "texto": "Cachalote",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0131",
+    "texto": "Marsopa",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0132",
+    "texto": "Dugongo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0133",
+    "texto": "Foca-leopardo",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0134",
+    "texto": "Elefante-marinho",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0135",
+    "texto": "Cão-da-pradaria",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0136",
+    "texto": "Lebre-ártica",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0137",
+    "texto": "Raposa-do-ártico",
+    "tema": "Animais",
+    "subcategoria": "Mamíferos",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0138",
+    "texto": "Águia",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0139",
+    "texto": "Falcão",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0140",
+    "texto": "Gavião",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0141",
+    "texto": "Coruja",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0142",
+    "texto": "Urubu",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0143",
+    "texto": "Condor",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0144",
+    "texto": "Abutre",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0145",
+    "texto": "Pombo",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0146",
+    "texto": "Rolinha",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0147",
+    "texto": "Pardal",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0148",
+    "texto": "Canário",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0149",
+    "texto": "Calopsita",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0150",
+    "texto": "Periquito",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0151",
+    "texto": "Papagaio",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0152",
+    "texto": "Arara-azul",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0153",
+    "texto": "Arara-vermelha",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0154",
+    "texto": "Tucano",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0155",
+    "texto": "Pica-pau",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0156",
+    "texto": "Beija-flor",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0157",
+    "texto": "Andorinha",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0158",
+    "texto": "Sabiá",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0159",
+    "texto": "Bem-te-vi",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0160",
+    "texto": "João-de-barro",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0161",
+    "texto": "Quero-quero",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0162",
+    "texto": "Garça",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0163",
+    "texto": "Flamingo",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0164",
+    "texto": "Cegonha",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0165",
+    "texto": "Pelicano",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0166",
+    "texto": "Gaivota",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0167",
+    "texto": "Albatroz",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0168",
+    "texto": "Pinguim",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0169",
+    "texto": "Avestruz",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0170",
+    "texto": "Ema",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0171",
+    "texto": "Casuar",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0172",
+    "texto": "Kiwi",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0173",
+    "texto": "Galinha",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0174",
+    "texto": "Galo",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0175",
+    "texto": "Pintinho",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0176",
+    "texto": "Pato",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0177",
+    "texto": "Marreco",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0178",
+    "texto": "Ganso",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0179",
+    "texto": "Cisne",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0180",
+    "texto": "Peru",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0181",
+    "texto": "Pavão",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0182",
+    "texto": "Faisão",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0183",
+    "texto": "Codorna",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0184",
+    "texto": "Perdiz",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0185",
+    "texto": "Fura-barreira",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0186",
+    "texto": "Corvo",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0187",
+    "texto": "Gralha",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0188",
+    "texto": "Pega",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0189",
+    "texto": "Estorninho",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0190",
+    "texto": "Tordo",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0191",
+    "texto": "Pintassilgo",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0192",
+    "texto": "Cardeal",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0193",
+    "texto": "Curió",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0194",
+    "texto": "Trinca-ferro",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0195",
+    "texto": "Coleirinho",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0196",
+    "texto": "Tico-tico",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0197",
+    "texto": "Sanhaço",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0198",
+    "texto": "Saíra",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0199",
+    "texto": "Guará",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0200",
+    "texto": "Colhereiro",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0201",
+    "texto": "Socó",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0202",
+    "texto": "Biguá",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0203",
+    "texto": "Fragata",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0204",
+    "texto": "Atobá",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0205",
+    "texto": "Puffin",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0206",
+    "texto": "Alca",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0207",
+    "texto": "Mergulhão",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0208",
+    "texto": "Jaçanã",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0209",
+    "texto": "Frango-dágua",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0210",
+    "texto": "Grou",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0211",
+    "texto": "Seriema",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0212",
+    "texto": "Uirapuru",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0213",
+    "texto": "Araponga",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0214",
+    "texto": "Galo-da-serra",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0215",
+    "texto": "Anu-preto",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0216",
+    "texto": "Carcará",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0217",
+    "texto": "Suindara",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0218",
+    "texto": "Mocho",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0219",
+    "texto": "Coruja-buraqueira",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0220",
+    "texto": "Harpias",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0221",
+    "texto": "Águia-careca",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0222",
+    "texto": "Falcão-peregrino",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0223",
+    "texto": "Martin-pescador",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0224",
+    "texto": "Abelha-abelharuco",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0225",
+    "texto": "Poupa",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0226",
+    "texto": "Cuco",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0227",
+    "texto": "Noitibó",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0228",
+    "texto": "Bacurau",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0229",
+    "texto": "Mãe-da-lua",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0230",
+    "texto": "Mutum",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0231",
+    "texto": "Jacu",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0232",
+    "texto": "Inhambu",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0233",
+    "texto": "Pato-mergulhão",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0234",
+    "texto": "Cisne-negro",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0235",
+    "texto": "Pinguim-imperador",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0236",
+    "texto": "Cacatua",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0237",
+    "texto": "Agapornis",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0238",
+    "texto": "Diamante-de-gould",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0239",
+    "texto": "Canário-da-terra",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0240",
+    "texto": "Patativa",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0241",
+    "texto": "Azulão",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0242",
+    "texto": "Bico-de-lacre",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0243",
+    "texto": "Tangará",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0244",
+    "texto": "Soldadinho",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0245",
+    "texto": "Rouxinol",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0246",
+    "texto": "Melro",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0247",
+    "texto": "Cotovia",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0248",
+    "texto": "Tentilhão",
+    "tema": "Animais",
+    "subcategoria": "Aves",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "animais-0249",
+    "texto": "Jacaré",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0250",
+    "texto": "Crocodilo",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0251",
+    "texto": "Gavial",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0252",
+    "texto": "Cobra",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0253",
+    "texto": "Serpente",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0254",
+    "texto": "Cascavel",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0255",
+    "texto": "Jararaca",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0256",
+    "texto": "Sucuri",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0257",
+    "texto": "Jiboia",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0258",
+    "texto": "Coral-verdadeira",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0259",
+    "texto": "Naja",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0260",
+    "texto": "Mamba-negra",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0261",
+    "texto": "Píton",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0262",
+    "texto": "Víbora",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0263",
+    "texto": "Cobra-cega",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0264",
+    "texto": "Tartaruga",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0265",
+    "texto": "Cágado",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0266",
+    "texto": "Jabuti",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0267",
+    "texto": "Tartaruga-marinha",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0268",
+    "texto": "Tartaruga-de-galápagos",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0269",
+    "texto": "Iguana",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0270",
+    "texto": "Camaleão",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0271",
+    "texto": "Lagartixa",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0272",
+    "texto": "Lagarto",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0273",
+    "texto": "Teiú",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0274",
+    "texto": "Dragão-de-komodo",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0275",
+    "texto": "Monstro-de-gila",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0276",
+    "texto": "Gecko",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0277",
+    "texto": "Calango",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0278",
+    "texto": "Basilisco",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0279",
+    "texto": "Dragão-barbudo",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0280",
+    "texto": "Sapo",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0281",
+    "texto": "Sapo-cururu",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0282",
+    "texto": "Rã",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0283",
+    "texto": "Perereca",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0284",
+    "texto": "Rã-touro",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0285",
+    "texto": "Salamandra",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0286",
+    "texto": "Axolote",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0287",
+    "texto": "Tritão",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0288",
+    "texto": "Cecília",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0289",
+    "texto": "Sapo-boi",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0290",
+    "texto": "Sapo-parteiro",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0291",
+    "texto": "Sapo-ponta-de-flecha",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0292",
+    "texto": "Jararacuçu",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0293",
+    "texto": "Surucucu",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0294",
+    "texto": "Caninana",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0295",
+    "texto": "Cobra-cipó",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0296",
+    "texto": "Cobra-dágua",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0297",
+    "texto": "Muçurana",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0298",
+    "texto": "Taipan",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0299",
+    "texto": "Cobra-real",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0300",
+    "texto": "Víbora-do-gabão",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0301",
+    "texto": "Anaconda",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0302",
+    "texto": "Jacaré-açu",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0303",
+    "texto": "Jacaré-do-papo-amarelo",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0304",
+    "texto": "Crocodilo-do-nilo",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0305",
+    "texto": "Crocodilo-de-água-salgada",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0306",
+    "texto": "Cágado-de-barbicha",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0307",
+    "texto": "Jabuti-piranga",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0308",
+    "texto": "Tartaruga-de-couro",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0309",
+    "texto": "Tartaruga-verde",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0310",
+    "texto": "Tartaruga-pente",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0311",
+    "texto": "Lagarto-de-colar",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0312",
+    "texto": "Tuatara",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0313",
+    "texto": "Escinco",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0314",
+    "texto": "Anfisbena",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0315",
+    "texto": "Sapo-pipa",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0316",
+    "texto": "Sapo-vidro",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0317",
+    "texto": "Rã-arborícola",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0318",
+    "texto": "Salamandra-de-fogo",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0319",
+    "texto": "Proteu",
+    "tema": "Animais",
+    "subcategoria": "Répteis e Anfíbios",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0320",
+    "texto": "Tubarão-branco",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0321",
+    "texto": "Tubarão-martelo",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0322",
+    "texto": "Tubarão-baleia",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0323",
+    "texto": "Tubarão-tigre",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0324",
+    "texto": "Raia",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0325",
+    "texto": "Arraia-manta",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0326",
+    "texto": "Peixe-palhaço",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0327",
+    "texto": "Peixe-espada",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0328",
+    "texto": "Peixe-leão",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0329",
+    "texto": "Peixe-pedra",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0330",
+    "texto": "Peixe-boi-marinho",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0331",
+    "texto": "Cavalo-marinho",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0332",
+    "texto": "Enguia",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0333",
+    "texto": "Moreia",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0334",
+    "texto": "Piranha",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0335",
+    "texto": "Pacu",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0336",
+    "texto": "Tambaqui",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0337",
+    "texto": "Pintado",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0338",
+    "texto": "Dourado",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0339",
+    "texto": "Tucunaré",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0340",
+    "texto": "Pirarucu",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0341",
+    "texto": "Traíra",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0342",
+    "texto": "Lambari",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0343",
+    "texto": "Tilápia",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0344",
+    "texto": "Salmão",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0345",
+    "texto": "Atum",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0346",
+    "texto": "Bacalhau",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0347",
+    "texto": "Sardinha",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0348",
+    "texto": "Anchova",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0349",
+    "texto": "Robalo",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0350",
+    "texto": "Garoupa",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0351",
+    "texto": "Linguado",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0352",
+    "texto": "Baiacu",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0353",
+    "texto": "Peixe-voador",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0354",
+    "texto": "Peixe-lua",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0355",
+    "texto": "Peixe-gato",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0356",
+    "texto": "Bagre",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0357",
+    "texto": "Cascudo",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0358",
+    "texto": "Beta",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0359",
+    "texto": "Carpa",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0360",
+    "texto": "Kinguio",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0361",
+    "texto": "Acará-bandeira",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0362",
+    "texto": "Neon",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0363",
+    "texto": "Guppy",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0364",
+    "texto": "Polvo",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0365",
+    "texto": "Lula",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0366",
+    "texto": "Lula-colossal",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0367",
+    "texto": "Siba",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0368",
+    "texto": "Náutilo",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0369",
+    "texto": "Água-viva",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0370",
+    "texto": "Caravela-portuguesa",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0371",
+    "texto": "Estrela-do-mar",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0372",
+    "texto": "Ouriço-do-mar",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0373",
+    "texto": "Pepino-do-mar",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0374",
+    "texto": "Anêmona-do-mar",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0375",
+    "texto": "Coral",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0376",
+    "texto": "Esponja-do-mar",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0377",
+    "texto": "Caranguejo",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0378",
+    "texto": "Siri",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0379",
+    "texto": "Lagosta",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0380",
+    "texto": "Lagostim",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0381",
+    "texto": "Camarão",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0382",
+    "texto": "Pitu",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0383",
+    "texto": "Craca",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0384",
+    "texto": "Ostra",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0385",
+    "texto": "Mexilhão",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0386",
+    "texto": "Marisco",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0387",
+    "texto": "Vieira",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0388",
+    "texto": "Vôngole",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0389",
+    "texto": "Berbigão",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0390",
+    "texto": "Caracol-marinho",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0391",
+    "texto": "Tubarão-duende",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0392",
+    "texto": "Peixe-serra",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0393",
+    "texto": "Peixe-elétrico",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0394",
+    "texto": "Poraquê",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0395",
+    "texto": "Peixe-agulha",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0396",
+    "texto": "Peixe-borboleta",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0397",
+    "texto": "Cirurgião-patela",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0398",
+    "texto": "Peixe-mandarim",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0399",
+    "texto": "Peixe-dragão",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0400",
+    "texto": "Peixe-abissal",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0401",
+    "texto": "Celacanto",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0402",
+    "texto": "Esturjão",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0403",
+    "texto": "Truta",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0404",
+    "texto": "Perca",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0405",
+    "texto": "Lúcio",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0406",
+    "texto": "Barracuda",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0407",
+    "texto": "Marlim",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0408",
+    "texto": "Mero",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0409",
+    "texto": "Pargo",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0410",
+    "texto": "Badejo",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0411",
+    "texto": "Cavala",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0412",
+    "texto": "Arenque",
+    "tema": "Animais",
+    "subcategoria": "Peixes e Marinhos",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "animais-0413",
+    "texto": "Abelha",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0414",
+    "texto": "Vespa",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0415",
+    "texto": "Marimbondo",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0416",
+    "texto": "Mamangava",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0417",
+    "texto": "Formiga",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0418",
+    "texto": "Saúva",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0419",
+    "texto": "Cupim",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0420",
+    "texto": "Borboleta",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0421",
+    "texto": "Mariposa",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0422",
+    "texto": "Libélula",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0423",
+    "texto": "Donzelinha",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0424",
+    "texto": "Mosca",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0425",
+    "texto": "Mosquito",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0426",
+    "texto": "Pernilongo",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0427",
+    "texto": "Muriçoca",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0428",
+    "texto": "Dengue",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0429",
+    "texto": "Mutuca",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0430",
+    "texto": "Barata",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0431",
+    "texto": "Besouro",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0432",
+    "texto": "Joaninha",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0433",
+    "texto": "Escaravelho",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0434",
+    "texto": "Vaga-lume",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0435",
+    "texto": "Rola-bosta",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0436",
+    "texto": "Louva-a-deus",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0437",
+    "texto": "Grilo",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0438",
+    "texto": "Gafanhoto",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0439",
+    "texto": "Esperança",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0440",
+    "texto": "Cigarra",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0441",
+    "texto": "Percevejo",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0442",
+    "texto": "Barbeiro",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0443",
+    "texto": "Maria-fedida",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0444",
+    "texto": "Pulgão",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0445",
+    "texto": "Cochonilha",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0446",
+    "texto": "Pulga",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0447",
+    "texto": "Piolho",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0448",
+    "texto": "Carrapato",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0449",
+    "texto": "Ácaro",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0450",
+    "texto": "Aranha",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0451",
+    "texto": "Caranguejeira",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0452",
+    "texto": "Viúva-negra",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0453",
+    "texto": "Aranha-marrom",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0454",
+    "texto": "Armadeira",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0455",
+    "texto": "Escorpião",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0456",
+    "texto": "Lacraia",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0457",
+    "texto": "Centopeia",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0458",
+    "texto": "Piolho-de-cobra",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0459",
+    "texto": "Minhoca",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0460",
+    "texto": "Sanguessuga",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0461",
+    "texto": "Lesma",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0462",
+    "texto": "Caramujo",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0463",
+    "texto": "Caracol",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0464",
+    "texto": "Tatuzinho-de-jardim",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0465",
+    "texto": "Bicho-pau",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0466",
+    "texto": "Bicho-folha",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0467",
+    "texto": "Bicho-da-seda",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0468",
+    "texto": "Lagarta",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0469",
+    "texto": "Taturana",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0470",
+    "texto": "Traça",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0471",
+    "texto": "Tesourinha",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0472",
+    "texto": "Mosca-varejeira",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0473",
+    "texto": "Mosca-das-frutas",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0474",
+    "texto": "Zangão",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0475",
+    "texto": "Formiga-cortadeira",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0476",
+    "texto": "Formiga-de-fogo",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0477",
+    "texto": "Formiga-cabeçuda",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0478",
+    "texto": "Besouro-rinoceronte",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0479",
+    "texto": "Besouro-hércules",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0480",
+    "texto": "Serrador",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0481",
+    "texto": "Moscão",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0482",
+    "texto": "Tavão",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0483",
+    "texto": "Perna-longa",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0484",
+    "texto": "Opilião",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0485",
+    "texto": "Escorpião-amarelo",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0486",
+    "texto": "Escorpião-imperador",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0487",
+    "texto": "Tarântula",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0488",
+    "texto": "Nautilus",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0489",
+    "texto": "Planária",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0490",
+    "texto": "Tardígrado",
+    "tema": "Animais",
+    "subcategoria": "Insetos e Invertebrados",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0491",
+    "texto": "Poodle",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0492",
+    "texto": "Labrador",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0493",
+    "texto": "Golden Retriever",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0494",
+    "texto": "Bulldog",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0495",
+    "texto": "Pastor Alemão",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0496",
+    "texto": "Pug",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0497",
+    "texto": "Shih Tzu",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0498",
+    "texto": "Yorkshire",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0499",
+    "texto": "Chihuahua",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0500",
+    "texto": "Dálmata",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0501",
+    "texto": "Beagle",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0502",
+    "texto": "Husky Siberiano",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0503",
+    "texto": "Rottweiler",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0504",
+    "texto": "Doberman",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0505",
+    "texto": "Boxer",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0506",
+    "texto": "Pincher",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0507",
+    "texto": "Vira-lata Caramelo",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0508",
+    "texto": "Salsicha",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0509",
+    "texto": "Basset Hound",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0510",
+    "texto": "Cocker Spaniel",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0511",
+    "texto": "Border Collie",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0512",
+    "texto": "São Bernardo",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0513",
+    "texto": "Lulu da Pomerânia",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0514",
+    "texto": "Akita",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0515",
+    "texto": "Chow Chow",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0516",
+    "texto": "Pitbull",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0517",
+    "texto": "Maltês",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0518",
+    "texto": "Schnauzer",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0519",
+    "texto": "Galgo",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0520",
+    "texto": "Whippet",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0521",
+    "texto": "Gato Siamês",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0522",
+    "texto": "Gato Persa",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0523",
+    "texto": "Maine Coon",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0524",
+    "texto": "Sphynx",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0525",
+    "texto": "Angorá",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0526",
+    "texto": "Bengal",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0527",
+    "texto": "Ragdoll",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0528",
+    "texto": "Dinossauro",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0529",
+    "texto": "Tiranossauro Rex",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0530",
+    "texto": "Tricerátops",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0531",
+    "texto": "Velociraptor",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0532",
+    "texto": "Estegossauro",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0533",
+    "texto": "Braquiossauro",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0534",
+    "texto": "Pterodáctilo",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0535",
+    "texto": "Mamute",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0536",
+    "texto": "Tigre-dentes-de-sabre",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0537",
+    "texto": "Dodô",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0538",
+    "texto": "Dragão",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0539",
+    "texto": "Unicórnio",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0540",
+    "texto": "Grifo",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0541",
+    "texto": "Fênix",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0542",
+    "texto": "Pégaso",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0543",
+    "texto": "Lobisomem",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0544",
+    "texto": "Sereia",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0545",
+    "texto": "Minotauro",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0546",
+    "texto": "Centauro",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0547",
+    "texto": "Kraken",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0548",
+    "texto": "Yeti",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0549",
+    "texto": "Pé-grande",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  },
+  {
+    "id": "animais-0550",
+    "texto": "Monstro do Lago Ness",
+    "tema": "Animais",
+    "subcategoria": "Raças e Curiosidades",
+    "dificuldade": "dificil"
+  }
+]

@@ -1,0 +1,3719 @@
+[
+  {
+    "id": "infantil-0001",
+    "texto": "Bola",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0002",
+    "texto": "Boneca",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0003",
+    "texto": "Carrinho",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0004",
+    "texto": "Ursinho de Pelúcia",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0005",
+    "texto": "Quebra-cabeça",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0006",
+    "texto": "Lego",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0007",
+    "texto": "Blocos de Montar",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0008",
+    "texto": "Massinha de Modelar",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0009",
+    "texto": "Slime",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0010",
+    "texto": "Amoeba",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0011",
+    "texto": "Pipa",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0012",
+    "texto": "Pião",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0013",
+    "texto": "Ioiô",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0014",
+    "texto": "Bolinha de Gude",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0015",
+    "texto": "Pega-pega",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0016",
+    "texto": "Esconde-esconde",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0017",
+    "texto": "Amarelinha",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0018",
+    "texto": "Pular Corda",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0019",
+    "texto": "Cabo de Guerra",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0020",
+    "texto": "Dança das Cadeiras",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0021",
+    "texto": "Estátua",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0022",
+    "texto": "Cabra-cega",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0023",
+    "texto": "Queimada",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0024",
+    "texto": "Batata Quente",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0025",
+    "texto": "Telefone Sem Fio",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0026",
+    "texto": "Passa Anel",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0027",
+    "texto": "Corre Cutia",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0028",
+    "texto": "Ciranda",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0029",
+    "texto": "Bambolê",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0030",
+    "texto": "Patinete",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0031",
+    "texto": "Bicicleta de Rodinha",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0032",
+    "texto": "Triciclo",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0033",
+    "texto": "Patins",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0034",
+    "texto": "Skate Infantil",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0035",
+    "texto": "Gangorra",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0036",
+    "texto": "Escorregador",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0037",
+    "texto": "Balanço",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0038",
+    "texto": "Pula-pula",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0039",
+    "texto": "Cama Elástica",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0040",
+    "texto": "Piscina de Bolinhas",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0041",
+    "texto": "Castelo de Areia",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0042",
+    "texto": "Baldinho de Praia",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0043",
+    "texto": "Pazinha",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0044",
+    "texto": "Bolha de Sabão",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0045",
+    "texto": "Pistola de Água",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0046",
+    "texto": "Cata-vento",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0047",
+    "texto": "Fantoche",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0048",
+    "texto": "Dedoche",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0049",
+    "texto": "Teatro de Bonecos",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0050",
+    "texto": "Casinha de Boneca",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0051",
+    "texto": "Cozinha de Brinquedo",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0052",
+    "texto": "Kit Médico",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0053",
+    "texto": "Dinossauro de Brinquedo",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0054",
+    "texto": "Robô de Brinquedo",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0055",
+    "texto": "Trem de Brinquedo",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0056",
+    "texto": "Aviãozinho",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0057",
+    "texto": "Barquinho de Papel",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0058",
+    "texto": "Avião de Papel",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0059",
+    "texto": "Origami",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0060",
+    "texto": "Giz de Cera",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0061",
+    "texto": "Lápis de Colorir",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0062",
+    "texto": "Livro de Colorir",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0063",
+    "texto": "Adesivo",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0064",
+    "texto": "Carimbo Divertido",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0065",
+    "texto": "Jogo da Memória",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0066",
+    "texto": "Dominó Infantil",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0067",
+    "texto": "Ludo",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0068",
+    "texto": "Banco Imobiliário",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0069",
+    "texto": "Detetive",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0070",
+    "texto": "Cara a Cara",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0071",
+    "texto": "Pula Pirata",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0072",
+    "texto": "Torta na Cara",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0073",
+    "texto": "Adivinha",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0074",
+    "texto": "Mímica Infantil",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0075",
+    "texto": "Caça ao Tesouro",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0076",
+    "texto": "Acampamento na Sala",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0077",
+    "texto": "Cabana de Lençol",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0078",
+    "texto": "Guerra de Travesseiro",
+    "tema": "Infantil",
+    "subcategoria": "Brinquedos e Brincadeiras",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0079",
+    "texto": "Chapeuzinho Vermelho",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0080",
+    "texto": "Lobo Mau",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0081",
+    "texto": "Três Porquinhos",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0082",
+    "texto": "Branca de Neve",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0083",
+    "texto": "Sete Anões",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0084",
+    "texto": "Cinderela",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0085",
+    "texto": "Fada Madrinha",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0086",
+    "texto": "Bela Adormecida",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0087",
+    "texto": "Rapunzel",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0088",
+    "texto": "João e Maria",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0089",
+    "texto": "Bruxa da Floresta",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0090",
+    "texto": "Gato de Botas",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0091",
+    "texto": "Patinho Feio",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0092",
+    "texto": "Pinóquio",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0093",
+    "texto": "Grilo Falante",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0094",
+    "texto": "Peter Pan",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0095",
+    "texto": "Sininho",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0096",
+    "texto": "Capitão Gancho",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0097",
+    "texto": "Alice no País das Maravilhas",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0098",
+    "texto": "Chapeleiro Maluco",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0099",
+    "texto": "Coelho Branco",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0100",
+    "texto": "Rainha de Copas",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0101",
+    "texto": "O Pequeno Príncipe",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0102",
+    "texto": "Mágico de Oz",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0103",
+    "texto": "Espantalho",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0104",
+    "texto": "Homem de Lata",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0105",
+    "texto": "Leão Covarde",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0106",
+    "texto": "Saci-Pererê",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0107",
+    "texto": "Cuca",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0108",
+    "texto": "Curupira",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0109",
+    "texto": "Emília",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0110",
+    "texto": "Visconde de Sabugosa",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0111",
+    "texto": "Narizinho",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0112",
+    "texto": "Pedrinho",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0113",
+    "texto": "Dona Benta",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0114",
+    "texto": "Tia Nastácia",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0115",
+    "texto": "Turma da Mônica",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0116",
+    "texto": "Mônica",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0117",
+    "texto": "Cebolinha",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0118",
+    "texto": "Cascão",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0119",
+    "texto": "Magali",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0120",
+    "texto": "Chico Bento",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0121",
+    "texto": "Bidu",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0122",
+    "texto": "Sansão",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0123",
+    "texto": "Papa-Capim",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0124",
+    "texto": "Astronauta",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0125",
+    "texto": "Pica-Pau",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0126",
+    "texto": "Pernalonga",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0127",
+    "texto": "Patolino",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0128",
+    "texto": "Piu-piu",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0129",
+    "texto": "Frajola",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0130",
+    "texto": "Scooby-Doo",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0131",
+    "texto": "Salsicha",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0132",
+    "texto": "Tom",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0133",
+    "texto": "Jerry",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0134",
+    "texto": "Mickey Mouse",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0135",
+    "texto": "Minnie",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0136",
+    "texto": "Pato Donald",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0137",
+    "texto": "Pateta",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0138",
+    "texto": "Pluto",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0139",
+    "texto": "Bob Esponja",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0140",
+    "texto": "Patrick Estrela",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0141",
+    "texto": "Lula Molusco",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0142",
+    "texto": "Garfield",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0143",
+    "texto": "Snoopy",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0144",
+    "texto": "Charlie Brown",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0145",
+    "texto": "Peppa Pig",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0146",
+    "texto": "George Pig",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0147",
+    "texto": "Patrulha Canina",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0148",
+    "texto": "Chase",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0149",
+    "texto": "Marshall",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0150",
+    "texto": "Skye",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0151",
+    "texto": "Galinha Pintadinha",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0152",
+    "texto": "Pintinho Amarelinho",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0153",
+    "texto": "Mundo Bita",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0154",
+    "texto": "Baby Shark",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0155",
+    "texto": "Pocoyo",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0156",
+    "texto": "Masha e o Urso",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0157",
+    "texto": "Ladybug",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0158",
+    "texto": "Cat Noir",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0159",
+    "texto": "Sonic",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0160",
+    "texto": "Super Mario",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0161",
+    "texto": "Luigi",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0162",
+    "texto": "Princesa Peach",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0163",
+    "texto": "Pikachu",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0164",
+    "texto": "Ash",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0165",
+    "texto": "Ben 10",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0166",
+    "texto": "Meninas Superpoderosas",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0167",
+    "texto": "Florzinha",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0168",
+    "texto": "Lindinha",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0169",
+    "texto": "Docinho",
+    "tema": "Infantil",
+    "subcategoria": "Contos e Personagens",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0170",
+    "texto": "Cachorrinho",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0171",
+    "texto": "Gatinho",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0172",
+    "texto": "Pintinho",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0173",
+    "texto": "Patinho",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0174",
+    "texto": "Vaquinha",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0175",
+    "texto": "Cavalinho",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0176",
+    "texto": "Porquinho",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0177",
+    "texto": "Ovelhinha",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0178",
+    "texto": "Coelhinho",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0179",
+    "texto": "Tartaruguinha",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0180",
+    "texto": "Sapo Cururu",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0181",
+    "texto": "Perereca",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0182",
+    "texto": "Borboleta Azul",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0183",
+    "texto": "Joaninha Vermelha",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0184",
+    "texto": "Abelha Zum-zum",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0185",
+    "texto": "Formiguinha",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0186",
+    "texto": "Minhoca",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0187",
+    "texto": "Caracol",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0188",
+    "texto": "Estrela do Mar",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0189",
+    "texto": "Peixinho Dourado",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0190",
+    "texto": "Baleia Amiga",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0191",
+    "texto": "Golfinho Saltitante",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0192",
+    "texto": "Tubarão Bebê",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0193",
+    "texto": "Pinguim Fofo",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0194",
+    "texto": "Urso Panda",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0195",
+    "texto": "Leãozinho",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0196",
+    "texto": "Elefantinho",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0197",
+    "texto": "Girafa Pescoçuda",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0198",
+    "texto": "Macaco Travesso",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0199",
+    "texto": "Zebra Listrada",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0200",
+    "texto": "Hipopótamo",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0201",
+    "texto": "Canguru",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0202",
+    "texto": "Corujinha",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0203",
+    "texto": "Tucano Colorido",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0204",
+    "texto": "Papagaio Falante",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0205",
+    "texto": "Flamingo Rosa",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0206",
+    "texto": "Sol Brilhante",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0207",
+    "texto": "Lua Cheia",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0208",
+    "texto": "Estrela Cadente",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0209",
+    "texto": "Arco-íris",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0210",
+    "texto": "Nuvem Fofa",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0211",
+    "texto": "Chuva Cai",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0212",
+    "texto": "Gota de Água",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0213",
+    "texto": "Margarida",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0214",
+    "texto": "Girassol",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0215",
+    "texto": "Rosa",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0216",
+    "texto": "Árvore Grande",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0217",
+    "texto": "Folha Seca",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0218",
+    "texto": "Grama Verde",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0219",
+    "texto": "Montanha Alta",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0220",
+    "texto": "Praia de Areia",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0221",
+    "texto": "Conchinha",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0222",
+    "texto": "Onda do Mar",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0223",
+    "texto": "Vento Forte",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0224",
+    "texto": "Neve Branca",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0225",
+    "texto": "Boneco de Neve",
+    "tema": "Infantil",
+    "subcategoria": "Bichos e Natureza Kids",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0226",
+    "texto": "Mochila Escolar",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0227",
+    "texto": "Lancheira",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0228",
+    "texto": "Estojo Colorido",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0229",
+    "texto": "Caderno de Desenho",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0230",
+    "texto": "Lápis de Cor",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0231",
+    "texto": "Borracha Cheirosa",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0232",
+    "texto": "Apontador",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0233",
+    "texto": "Tesoura Sem Ponta",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0234",
+    "texto": "Cola Bastão",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0235",
+    "texto": "Tinta Dedo",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0236",
+    "texto": "Pincel Macio",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0237",
+    "texto": "Recreio",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0238",
+    "texto": "Parquinho",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0239",
+    "texto": "Sala de Aula",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0240",
+    "texto": "Professora",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0241",
+    "texto": "Amiguinho",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0242",
+    "texto": "Merenda",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0243",
+    "texto": "Suco de Caixinha",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0244",
+    "texto": "Bisnaguinha com Queijo",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0245",
+    "texto": "Maçã Vermelha",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0246",
+    "texto": "Banana Amarela",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0247",
+    "texto": "Pipoca na Panela",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0248",
+    "texto": "Brigadeiro de Festa",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0249",
+    "texto": "Bolo de Aniversário",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0250",
+    "texto": "Vela de Aniversário",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0251",
+    "texto": "Bexiga",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0252",
+    "texto": "Balão de Festa",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0253",
+    "texto": "Chapéu de Festa",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0254",
+    "texto": "Lembrancinha",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0255",
+    "texto": "Presente",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0256",
+    "texto": "Laço de Fita",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0257",
+    "texto": "Pijama de Estrelinha",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0258",
+    "texto": "Pantufa de Bichinho",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0259",
+    "texto": "Escova de Dentes",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0260",
+    "texto": "Pasta de Dente",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0261",
+    "texto": "Banho de Espuma",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0262",
+    "texto": "Pato de Borracha",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0263",
+    "texto": "Toalha com Capuz",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0264",
+    "texto": "História Antes de Dormir",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0265",
+    "texto": "Lanterna Mágica",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0266",
+    "texto": "Travesseiro Macio",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0267",
+    "texto": "Cobertor Quentinho",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0268",
+    "texto": "Berço",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0269",
+    "texto": "Chupeta",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0270",
+    "texto": "Mamadeira",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0271",
+    "texto": "Fralda",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0272",
+    "texto": "Carrinho de Bebê",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0273",
+    "texto": "Andador",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0274",
+    "texto": "Cadeirinha de Carro",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0275",
+    "texto": "Cinto de Segurança",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0276",
+    "texto": "Faixa de Pedestre",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0277",
+    "texto": "Semáforo Colorido",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0278",
+    "texto": "Ônibus Escolar",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0279",
+    "texto": "Caminhão de Bombeiro",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0280",
+    "texto": "Carro de Polícia",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0281",
+    "texto": "Ambulância",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0282",
+    "texto": "Trator Amarelo",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0283",
+    "texto": "Escavadeira",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0284",
+    "texto": "Trem Maria Fumaça",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0285",
+    "texto": "Foguete Espacial",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0286",
+    "texto": "Planeta Terra",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0287",
+    "texto": "Telescópio",
+    "tema": "Infantil",
+    "subcategoria": "Escola e Dia a Dia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0288",
+    "texto": "Sorvete de Casquinha",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0289",
+    "texto": "Picolé de Morango",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0290",
+    "texto": "Algodão Doce",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0291",
+    "texto": "Pirulito Colorido",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0292",
+    "texto": "Bala de Ursinho",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0293",
+    "texto": "Gelatina Colorida",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0294",
+    "texto": "Bolo de Chocolate",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0295",
+    "texto": "Cupcake com Granulado",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0296",
+    "texto": "Panqueca de Banana",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0297",
+    "texto": "Waffle com Mel",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0298",
+    "texto": "Pizza de Queijo",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0299",
+    "texto": "Batata Sorriso",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0300",
+    "texto": "Nuggets de Frango",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0301",
+    "texto": "Macarrão com Queijo",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0302",
+    "texto": "Sopa de Letrinhas",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0303",
+    "texto": "Purê de Batata",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0304",
+    "texto": "Milho Cozido",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0305",
+    "texto": "Pão de Queijo Quentinho",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0306",
+    "texto": "Sanduíche Natural",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0307",
+    "texto": "Salada de Frutas",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0308",
+    "texto": "Melancia Doce",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0309",
+    "texto": "Uva Sem Semente",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0310",
+    "texto": "Morango com Leite Condensado",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0311",
+    "texto": "Vitamina de Morango",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0312",
+    "texto": "Achocolatado",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0313",
+    "texto": "Leite Morno",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0314",
+    "texto": "Água Fresquinha",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0315",
+    "texto": "Dragão Amigável",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0316",
+    "texto": "Unicórnio Colorido",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0317",
+    "texto": "Sereia Cantora",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0318",
+    "texto": "Fada dos Dentes",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0319",
+    "texto": "Duende da Floresta",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0320",
+    "texto": "Gnomo de Jardim",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0321",
+    "texto": "Pirata Bonzinho",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0322",
+    "texto": "Mapa do Tesouro",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0323",
+    "texto": "Baú de Moedas",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0324",
+    "texto": "Coroa de Rei",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0325",
+    "texto": "Coroa de Princesa",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0326",
+    "texto": "Varinha Mágica",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0327",
+    "texto": "Capa de Super-herói",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0328",
+    "texto": "Escudo de Herói",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0329",
+    "texto": "Máscara de Carnaval",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0330",
+    "texto": "Espada de Espuma",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0331",
+    "texto": "Castelo de Princesa",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0332",
+    "texto": "Nave de Alienígena",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0333",
+    "texto": "ET Amigável",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0334",
+    "texto": "Robô Dançarino",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0335",
+    "texto": "Monstro Bobo",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0336",
+    "texto": "Fantasma Camará",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0337",
+    "texto": "Bruxinha Boa",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0338",
+    "texto": "Caldeirão Mágico",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0339",
+    "texto": "Vassoura Voadora",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0340",
+    "texto": "Tapete Voador",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0341",
+    "texto": "Lâmpada Mágica",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0342",
+    "texto": "Gênio da Lâmpada",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0343",
+    "texto": "Bota de Sete Léguas",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0344",
+    "texto": "Chapéu de Mágico",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0345",
+    "texto": "Coelho na Cartola",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0346",
+    "texto": "Trenó do Papai Noel",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0347",
+    "texto": "Rena do Nariz Vermelho",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0348",
+    "texto": "Coelhinho da Páscoa",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0349",
+    "texto": "Ovo de Chocolate",
+    "tema": "Infantil",
+    "subcategoria": "Comidinhas e Fantasia Kids",
+    "dificuldade": "medio"
+  },
+  {
+    "id": "infantil-0350",
+    "texto": "Patati Patatá",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0351",
+    "texto": "Turma do Pagode Kids",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0352",
+    "texto": "Xuxa Só Para Baixos",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0353",
+    "texto": "Palavra Cantada",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0354",
+    "texto": "Tiquequê",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0355",
+    "texto": "Bita e os Animais",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0356",
+    "texto": "Sítio do Seu Lobato",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0357",
+    "texto": "Dona Aranha",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0358",
+    "texto": "A Barata Diz que Tem",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0359",
+    "texto": "Atirei o Pau no Gato",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0360",
+    "texto": "Marcha Soldado",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0361",
+    "texto": "Ciranda Cirandinha",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0362",
+    "texto": "Cai Cai Balão",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0363",
+    "texto": "Pirulito que Bate Bate",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0364",
+    "texto": "Escravos de Jó",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0365",
+    "texto": "Fui Morar numa Casinha",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0366",
+    "texto": "Borboletinha",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0367",
+    "texto": "O Sapo Não Lava o Pé",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0368",
+    "texto": "Pintinho Piu",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0369",
+    "texto": "Cinco Patinhos",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0370",
+    "texto": "A Dona Aranha",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0371",
+    "texto": "Alecrím Dourado",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0372",
+    "texto": "Brilha Brilha Estrelinha",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0373",
+    "texto": "Nana Neném",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0374",
+    "texto": "Boi da Cara Preta",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0375",
+    "texto": "Se Essa Rua Fosse Minha",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0376",
+    "texto": "Peixe Vivo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0377",
+    "texto": "Caranguejo Não é Peixe",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0378",
+    "texto": "Sambalelê",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0379",
+    "texto": "A Canoa Virou",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0380",
+    "texto": "Terezinha de Jesus",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0381",
+    "texto": "Capelinha de Melão",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0382",
+    "texto": "O Cravo Brigou com a Rosa",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0383",
+    "texto": "Meu Limão Meu Limoeiro",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0384",
+    "texto": "Pomar do Bita",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0385",
+    "texto": "Fazendinha",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0386",
+    "texto": "Trem das Cores",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0387",
+    "texto": "Fundo do Mar",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0388",
+    "texto": "Safari das Letras",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0389",
+    "texto": "Alfabeto Mágico",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0390",
+    "texto": "Números Divertidos",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0391",
+    "texto": "Formas Geométricas",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0392",
+    "texto": "Círculo Azul",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0393",
+    "texto": "Quadrado Amarelo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0394",
+    "texto": "Triângulo Verde",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0395",
+    "texto": "Estrela Dourada",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0396",
+    "texto": "Coração Vermelho",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0397",
+    "texto": "Lua Minguante",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0398",
+    "texto": "Sol Nascente",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0399",
+    "texto": "Arco-íris Colorido",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0400",
+    "texto": "Nuvem de Algodão",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0401",
+    "texto": "Chuva de Verão",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0402",
+    "texto": "Poça d Água",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0403",
+    "texto": "Galocha Amarela",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0404",
+    "texto": "Guarda-chuva de Sapo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0405",
+    "texto": "Capa de Chuva",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0406",
+    "texto": "Boneca de Pano",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0407",
+    "texto": "Urso Carinhoso",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0408",
+    "texto": "Coelhinho Felpudo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0409",
+    "texto": "Cachorrinho Latindo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0410",
+    "texto": "Gatinho Miando",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0411",
+    "texto": "Patinho Nadando",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0412",
+    "texto": "Vaca Mugindo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0413",
+    "texto": "Cavalo Galopando",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0414",
+    "texto": "Porquinho na Lama",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0415",
+    "texto": "Ovelha Macia",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0416",
+    "texto": "Pintinho Amarelo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0417",
+    "texto": "Sapo Saltitante",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0418",
+    "texto": "Peixinho Colorido",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0419",
+    "texto": "Tartaruga Lenta",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0420",
+    "texto": "Caracol Lento",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0421",
+    "texto": "Joaninha Pintada",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0422",
+    "texto": "Borboleta Colorida",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0423",
+    "texto": "Abelha Mel",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0424",
+    "texto": "Formiga Trabalhadora",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0425",
+    "texto": "Cigarra Cantora",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0426",
+    "texto": "Grilo Saltador",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0427",
+    "texto": "Vaga-lume Brilhante",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0428",
+    "texto": "Coruja Sábia",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0429",
+    "texto": "Papagaio Repetidor",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0430",
+    "texto": "Tucano Bico Grande",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0431",
+    "texto": "Arara Colorida",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0432",
+    "texto": "Flamingo numa Perna",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0433",
+    "texto": "Pinguim Escorregando",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0434",
+    "texto": "Foca Batendo Palma",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0435",
+    "texto": "Golfinho Pulando",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0436",
+    "texto": "Baleia Esguichando",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0437",
+    "texto": "Tubarão Dentuço",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0438",
+    "texto": "Polvo Oito Braços",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0439",
+    "texto": "Estrela do Mar Rosa",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0440",
+    "texto": "Cavalo-marinho Pequeno",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0441",
+    "texto": "Caranguejo Andando de Lado",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0442",
+    "texto": "Dinossauro Pescoçudo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0443",
+    "texto": "Tiranossauro",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0444",
+    "texto": "Tricerátops",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0445",
+    "texto": "Pterodáctilo Voando",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0446",
+    "texto": "Dragão Soltando Fogo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0447",
+    "texto": "Unicórnio Mágico",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0448",
+    "texto": "Fada das Flores",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0449",
+    "texto": "Duende Travesso",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0450",
+    "texto": "Sereia no Mar",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0451",
+    "texto": "Pirata do Navio",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0452",
+    "texto": "Tesouro Escondido",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0453",
+    "texto": "Luneta de Pirata",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0454",
+    "texto": "Papagaio no Ombro",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0455",
+    "texto": "Mapa Antigo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0456",
+    "texto": "Ilha dos Piratas",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0457",
+    "texto": "Castelo de Pedra",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0458",
+    "texto": "Ponte Levadiça",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0459",
+    "texto": "Cavaleiro de Armadura",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0460",
+    "texto": "Escudo Brilhante",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0461",
+    "texto": "Espada de Madeira",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0462",
+    "texto": "Princesa Dançando",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0463",
+    "texto": "Príncipe Valente",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0464",
+    "texto": "Rei Bondoso",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0465",
+    "texto": "Rainha Elegante",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0466",
+    "texto": "Bobo da Corte",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0467",
+    "texto": "Mágico do Circo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0468",
+    "texto": "Palhaço Nariz Vermelho",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0469",
+    "texto": "Malabarista de Bolinhas",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0470",
+    "texto": "Trapezista Voando",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0471",
+    "texto": "Equilibrista na Corda",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0472",
+    "texto": "Pipoca do Circo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0473",
+    "texto": "Algodão Doce Rosa",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0474",
+    "texto": "Maçã Caramelada",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0475",
+    "texto": "Roda Gigante",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0476",
+    "texto": "Carrossel de Cavalinhos",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0477",
+    "texto": "Montanha Russa Infantil",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0478",
+    "texto": "Barco Viking",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0479",
+    "texto": "Bate-bate",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0480",
+    "texto": "Trem Fantasma Bobo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0481",
+    "texto": "Casa dos Espelhos",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0482",
+    "texto": "Pescaria de Brinquedo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0483",
+    "texto": "Argola na Garrafa",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0484",
+    "texto": "Boca do Palhaço",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0485",
+    "texto": "Barraca do Beijo Kids",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0486",
+    "texto": "Festa Junina",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0487",
+    "texto": "Bandeirinha Colorida",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0488",
+    "texto": "Fogueira de Papel",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0489",
+    "texto": "Chapéu de Palha",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0490",
+    "texto": "Bigode Pintado",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0491",
+    "texto": "Trança de Fita",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0492",
+    "texto": "Vestido Caipira",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0493",
+    "texto": "Camisa Xadrez",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0494",
+    "texto": "Paçoca Doce",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0495",
+    "texto": "Pé de Moleque",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0496",
+    "texto": "Milho na Espiga",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0497",
+    "texto": "Bolo de Fubá",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0498",
+    "texto": "Quentão Sem Álcool",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0499",
+    "texto": "Pula Fogueira",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0500",
+    "texto": "Correio Elegante",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0501",
+    "texto": "Cadeia do Amor",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0502",
+    "texto": "Bingo Divertido",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0503",
+    "texto": "Gincana na Escola",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0504",
+    "texto": "Corrida de Saco",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0505",
+    "texto": "Corrida do Ovo na Colher",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0506",
+    "texto": "Dança da Laranja",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0507",
+    "texto": "Estoura Bexiga",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0508",
+    "texto": "Cabana de Camping",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0509",
+    "texto": "Lanterna no Escuro",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0510",
+    "texto": "Contar Estrelas",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0511",
+    "texto": "Piquenique no Parque",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0512",
+    "texto": "Toalha Xadrez",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0513",
+    "texto": "Cesta de Vime",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0514",
+    "texto": "Sanduíche de Queijo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0515",
+    "texto": "Suco de Laranja",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0516",
+    "texto": "Bolo de Morango",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0517",
+    "texto": "Fruta Picada",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0518",
+    "texto": "Biscoito de Polvilho",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0519",
+    "texto": "Bolacha Recheada",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0520",
+    "texto": "Iogurte de Morango",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0521",
+    "texto": "Gelatina de Uva",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0522",
+    "texto": "Sorvete de Creme",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0523",
+    "texto": "Picolé de Limão",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0524",
+    "texto": "Brigadeiro Granulado",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0525",
+    "texto": "Beijinho de Coco",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0526",
+    "texto": "Cajuzinho",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0527",
+    "texto": "Bala de Goma",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0528",
+    "texto": "Pirulito de Coração",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0529",
+    "texto": "Chiclete de Morango",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0530",
+    "texto": "Pipoca Salgada",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  },
+  {
+    "id": "infantil-0531",
+    "texto": "Pipoca Caramelo",
+    "tema": "Infantil",
+    "subcategoria": "Desenhos, Jogos e Cotidiano",
+    "dificuldade": "facil"
+  }
+]
