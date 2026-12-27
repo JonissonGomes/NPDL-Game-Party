@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="220" fill="#1558e6"/>
+  <circle cx="180" cy="180" r="24" fill="#ffffff" opacity="0.16"/>
+  <circle cx="512" cy="180" r="24" fill="#ffffff" opacity="0.16"/>
+  <circle cx="844" cy="180" r="24" fill="#ffffff" opacity="0.16"/>
+  <circle cx="180" cy="844" r="24" fill="#ffffff" opacity="0.16"/>
+  <circle cx="844" cy="844" r="24" fill="#ffffff" opacity="0.16"/>
+  <g transform="rotate(-4 512 512)">
+    <rect x="150" y="250" width="724" height="524" rx="90" fill="#0a3db0" transform="translate(0 28)"/>
+    <rect x="150" y="250" width="724" height="524" rx="90" fill="#ffffff"/>
+    <text x="512" y="475" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="170" fill="#d92632">NPDL!</text>
+    <rect x="312" y="555" width="400" height="84" rx="42" fill="#ffcf0a"/>
+    <text x="512" y="612" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="44" fill="#14235c">NA PONTA DA LÍNGUA</text>
+  </g>
+</svg>
+
